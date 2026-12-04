@@ -5,12 +5,44 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/miliardy-euro-polskie-satelity-i-tanie-mieszkania-polska-jest-dla-nas-jednym-z-najwiekszych-rynkow-w-ue-9239540.html",
+      "url": "https://www.bankier.pl/wiadomosc/miliardy-euro-polskie-satelity-i-tanie-mieszkania-polska-jest-dla-nas-jednym-z-najwiekszych-rynkow-w-ue-9239540.html",
+      "title": "Miliardy euro, polskie satelity i tanie mieszkania. \"Polska jest dla nas jednym z największych rynków w UE\"",
+      "content_html": "",
+      "date_published": "2026-12-04T08:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/przydacz-priorytetami-na-szczyt-g20-pokazanie-sukcesu-gospodarczego-polski-bezpieczenstwo-energetyczne-i-demografia-9239539.html",
       "url": "https://www.bankier.pl/wiadomosc/przydacz-priorytetami-na-szczyt-g20-pokazanie-sukcesu-gospodarczego-polski-bezpieczenstwo-energetyczne-i-demografia-9239539.html",
       "title": "Polska jedzie na G20. Trzy główne priorytety i plan na stałą obecność w grupie",
       "content_html": "",
       "date_published": "2026-12-04T07:53:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1812",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1812",
+      "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+      "content_html": "Notowania metali bazowych na London Metal Exchange, uprawnień EUA do emisji CO2, ceny węgla energetycznego ARA na przyszły rok oraz ceny paliw.",
+      "date_published": "2026-12-04T07:49:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1164",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1164",
+      "title": "Rentowności obligacji wybranych państw (tabela)",
+      "content_html": "Poniżej zestawienie rentowności obligacji wybranych państw. W tabeli kolejno rentowność aktualna, rentowność dzień wcześniej, pięć dni wcześniej, miesiąc wcześniej, trzy miesiące wcześniej i dwanaście miesięcy wcześniej (w proc.)\n\nRentowności dla typowych obligacji, podane za agencją Bloomberg.(PAP Biznes)",
+      "date_published": "2026-12-04T07:48:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1622",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1622",
+      "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+      "content_html": "Poniżej zamknięcia i zmiany indeksów w USA. Kanadzie, Meksyku, Brazylii i Kolumbii:",
+      "date_published": "2026-12-04T07:47:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/skansen-i-zbedne-etaty-w-trybunale-konstytucyjnym-ciecia-w-administracji-i-zalegle-sprawy-9239538.html",
@@ -237,30 +269,6 @@
       "source": "PAP Biznes"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/rekomendacje-mc-ws-kryptografii-postkwantowej-dobrym-sygnalem-zagrozenia-hndl",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/rekomendacje-mc-ws-kryptografii-postkwantowej-dobrym-sygnalem-zagrozenia-hndl",
-      "title": "Rekomendacje MC ws. kryptografii postkwantowej dobrym sygnałem; zagrożenia HNDL realne - AI Chamber",
-      "content_html": "Rekomendacje resortu cyfryzacji w sprawie kryptografii postkwantowej są dobrym sygnałem, a zagrożenia związane z hakerskimi strategiami zbieraj teraz, odszyfruj później (harvest now, decrypt later - HNDL) są realne - poinformował PAP Biznes prezes izby gospodarczej AI Chamber, Tomasz Snażyk.\n\n\"Rekomendacja Ministerstwa Cyfryzacji to dobry sygnał. Zagrożenie typu harvest now, decrypt later (HNDL) jest realne - przechwytywane dziś dane mogą zostać odszyfrowane w erze komputerów kwantowych. Dla firm rozwijających AI i pracujących na ogromnych zbiorach danych jest to kwestia bezpieczeństwa, a w dłuższej perspektywie nawet przetrwania\" - powiedział PAP Biznes prezes AI Chamber, Tomasz Snażyk.\n\nHNDL to strategia cyberprzestępców, w której atakujący kradnie lub nagrywa zaszyfrowane dane, choć nie potrafi ich jeszcze odczytać. Trzyma je w pamięci w oczekiwaniu na moment, aż komputery kwantowe będą na tyle mocne, by złamać szyfry.\n\nW ocenie prezesa Snażyka, dodatkową uwagę należy zwrócić na tzw. kryptozwinność (crypto-agility), czyli budowanie systemów gotowych na płynną wymianę algorytmów.\n\n\"Powodzenie migracji będzie jednak zależeć od tego, czy rekomendacje nie pozostaną wyłącznie na papierze w dużych podmiotach KSC, a ich wdrażaniu będzie towarzyszyć praktyczne wsparcie finansowe dla mniejszych i średnich firm technologicznych\" - wskazał.\n\nW czwartek wicepremier, minister cyfryzacji, pełnomocnik rządu ds. cyberbezpieczeństwa, Krzysztof Gawkowski poinformował, że podpisał rekomendację, która wprowadza krajowy plan migracji do kryptografii postkwantowej, które chwilę później zostały opublikowane na stronie resortu cyfryzacji.",
-      "date_published": "2026-12-03T19:57:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/sejm-uchwalil-ustawe-zamrazajaca-ceny-gazu-w-2027-r-min-dla-gospodarstw",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/sejm-uchwalil-ustawe-zamrazajaca-ceny-gazu-w-2027-r-min-dla-gospodarstw",
-      "title": "Sejm uchwalił ustawę zamrażającą ceny gazu w 2027 r. m.in. dla gospodarstw domowych",
-      "content_html": "Sejm uchwalił w czwartek ustawę, która zamraża ceny gazu ziemnego dla odbiorców chronionych, w tym gospodarstw domowych, na poziomie 197,29 zł/MWh w 2027 r., czyli takim jak w 2026 r. Według resortu energii bez mrożenia ceny gospodarstwa domowe zapłaciłby za gaz od 77 zł do ponad 1,8 tys. zł więcej.\n\nZa ustawą głosowało 423 posłów, 12 było przeciw, a 9 wstrzymało się od głosu; teraz trafi ona pod obrady Senatu.\n\nChodzi o ustawę o szczególnej ochronie niektórych odbiorców paliw gazowych w 2027. Przewiduje ona utrzymanie maksymalnej ceny gazu na poziomie 197,29 zł za MWh netto, bez VAT i akcyzy, od 1 stycznia do 31 grudnia 2027 r.\n\nOchroną mają zostać objęte gospodarstwa domowe, wspólnoty i spółdzielnie mieszkaniowe oraz podmioty użyteczności publicznej, m.in. szpitale, przychodnie, szkoły, żłobki, kościoły, organizacje pozarządowe i ochotnicze straże pożarne.\n\nWedług wyliczeń resortu energii, bez mrożenia cen gospodarstwa domowe w skali roku zapłaciłby za gaz od 77 zł (w przypadku tzw. kuchenkowiczów) do ponad 1,8 tys. zł więcej (w przypadku gospodarstw domowych wykorzystujących gaz do celów grzewczych).\n\nLimit wydatków na realizację programu określono na 4,632 mld zł w 2027 r. oraz 1,553 mld zł w 2028 r. Sprzedawcy gazu mają otrzymywać rekompensaty za stosowanie maksymalnej ceny. Wypłaci je Zarządca Rozliczeń ze środków Funduszu Wypłat Różnicy Ceny.\n\nŹródłem finansowania ma być 10-proc. odpis od przychodów ze sprzedaży gazu ziemnego wysokometanowego, uzyskiwanych przez przedsiębiorstwa posiadające koncesję na obrót gazem z zagranicą. Rozwiązanie obejmie przede wszystkim Orlen. Ustawa przewiduje również wzmocnienie uprawnień prezesa Urzędu Regulacji Energetyki w zakresie kontroli taryf.\n\nPosłowie w czwartek nie poparli zgłoszonych wcześniej przez PiS i Rozwój poprawek do ustawy. Dotyczyły one obniżki opłat ponoszonych przez odbiorców ciepła systemowego i dopłat do kosztów zakupu gazu ziemnego odbiorców energochłonnych.\n\nWiceminister energii Konrad Wojnarowski zapowiedział przygotowanie przez resort projektu ustawy wprowadzającej instrumenty wsparcia dla odbiorców ciepła systemowego. Jednym z rozwiązań ma być maksymalna cena ciepła.\n\n\"Będziemy proponować mechanizm osłonowy polegający na ustaleniu maksymalnej ceny ciepła również dla odbiorców ciepłownictwa systemowego dostarczanego przez przedsiębiorstwa energetyczne za pośrednictwem systemów ciepłowniczych i adresowanego do konkretnych grup odbiorców podlegających ochronie\" – mówił w Sejmie Wojnarowski.\n\nWedług przedstawionych przez wiceministra szacunków koszt takiego rozwiązania w 2027 r. może wynieść 5,6 mld zł. (PAP)",
-      "date_published": "2026-12-03T19:35:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/energia/sejm-uchwalil-nowele-uszczelniajaca-system-zapasow-ropy-i-gazu",
-      "url": "https://biznes.pap.pl/wiadomosci/energia/sejm-uchwalil-nowele-uszczelniajaca-system-zapasow-ropy-i-gazu",
-      "title": "Sejm uchwalił nowelę uszczelniającą system zapasów ropy i gazu",
-      "content_html": "Sejm uchwalił w czwartek nowelizację ustawy, która ma na celu uszczelnienie systemu zapasów ropy naftowej i gazu ziemnego oraz usprawnienie zarządzania zapasami interwencyjnymi.\n\nZa ustawą głosowało 426 posłów, dwóch było przeciw, a 14 wstrzymało się od głosu; teraz nowela trafi pod obrady Senatu.\n\nChodzi o nowelizację ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym oraz niektórych innych ustaw. Resort energii wskazał, że ma ona zapewnić ciągłość utrzymywania zapasów, ograniczyć możliwość unikania obowiązków przez przedsiębiorców i usprawnić zarządzanie zapasami interwencyjnymi.\n\nNowela przewiduje ujednolicenie zasad obejmowania przedsiębiorców obowiązkiem tworzenia i utrzymywania zapasów obowiązkowych oraz wnoszenia opłaty zapasowej. Obowiązek będzie dotyczył przedsiębiorców rozpoczynających produkcję paliw lub przywóz ropy naftowej i paliw od pierwszej jednostki produktu.\n\nTe same zasady obejmą firmy wznawiające działalność po przerwie trwającej ponad dwa lata. Zmiana odpowiada na zidentyfikowane w trakcie monitorowania rynku praktyki polegające na rozpoczynaniu i kończeniu działalności przez powiązane podmioty w taki sposób, aby unikać powstania pełnego obowiązku zapasowego, co mogło wpływać na poziom krajowych zapasów i zaburzać konkurencję między przedsiębiorcami.\n\nW ustawie przewidziano też obowiązek utrzymywania wymaganych zapasów przez 12 miesięcy od dnia rozpoczęcia przerwy w działalności albo od dnia wpisania do rejestru informacji o zamiarze jej trwałego zakończenia.\n\nPrzedsiębiorca będzie mógł wystąpić do Rządowej Agencji Rezerw Strategicznych (RARS) z wnioskiem o odkupienie zapasów obowiązkowych lub należących do niego zapasów handlowych. Sejmowa komisja wprowadziła do ustawy poprawkę, która umożliwia prezesowi RARS odmówienie wniosku, jeśli zakup ten nie jest konieczny dla zapewnienia odpowiedniego poziomu zapasów agencyjnych.\n\nNowela przewiduje, że RARS będzie mogła nabywać od przedsiębiorców zapasy obowiązkowe lub handlowe, a na określonych warunkach także wstępować w prawa i obowiązki wynikające z umów związanych z tymi zapasami. Nowe przepisy mają również wzmocnić nadzór RARS nad przedsiębiorcami wpisanymi do Rejestru Systemu Zapasów Interwencyjnych. (PAP)",
-      "date_published": "2026-12-03T19:32:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/bhandlowy-zaklada-ok-18-proc-roe-w-29-chce-nadal-wyplacac-min-75-proc-zysku-na-dywidende-strategia-9239493.html",
       "url": "https://www.bankier.pl/wiadomosc/bhandlowy-zaklada-ok-18-proc-roe-w-29-chce-nadal-wyplacac-min-75-proc-zysku-na-dywidende-strategia-9239493.html",
       "title": "Bank Handlowy ogłasza strategię na lata 2027-2029. Stawia na obronność i energetykę",
@@ -293,17 +301,17 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/lpp-spodziewa-sie-w-202728-r-ok-31-315-mld-zl-przychodow-i-55-56-proc-marzy-brutto-na-sprzedazy-9239443.html",
-      "url": "https://www.bankier.pl/wiadomosc/lpp-spodziewa-sie-w-202728-r-ok-31-315-mld-zl-przychodow-i-55-56-proc-marzy-brutto-na-sprzedazy-9239443.html",
-      "title": "LPP spodziewa się w 2027/28 r. ok. 31-31,5 mld zł przychodów i 55-56 proc. marży brutto na sprzedaży",
+      "id": "https://www.bankier.pl/wiadomosc/wittchen-zaprasza-do-skladania-ofert-sprzedazy-do-1360000-akcji-spolki-w-cenie-11-zlszt-9239468.html",
+      "url": "https://www.bankier.pl/wiadomosc/wittchen-zaprasza-do-skladania-ofert-sprzedazy-do-1360000-akcji-spolki-w-cenie-11-zlszt-9239468.html",
+      "title": "Wittchen zaprasza do składania ofert sprzedaży do 1.360.000 akcji spółki, w cenie 11 zł/szt.",
       "content_html": "",
       "date_published": "2026-12-03T17:55:00+01:00",
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/wittchen-zaprasza-do-skladania-ofert-sprzedazy-do-1360000-akcji-spolki-w-cenie-11-zlszt-9239468.html",
-      "url": "https://www.bankier.pl/wiadomosc/wittchen-zaprasza-do-skladania-ofert-sprzedazy-do-1360000-akcji-spolki-w-cenie-11-zlszt-9239468.html",
-      "title": "Wittchen zaprasza do składania ofert sprzedaży do 1.360.000 akcji spółki, w cenie 11 zł/szt.",
+      "id": "https://www.bankier.pl/wiadomosc/lpp-spodziewa-sie-w-202728-r-ok-31-315-mld-zl-przychodow-i-55-56-proc-marzy-brutto-na-sprzedazy-9239443.html",
+      "url": "https://www.bankier.pl/wiadomosc/lpp-spodziewa-sie-w-202728-r-ok-31-315-mld-zl-przychodow-i-55-56-proc-marzy-brutto-na-sprzedazy-9239443.html",
+      "title": "LPP spodziewa się w 2027/28 r. ok. 31-31,5 mld zł przychodów i 55-56 proc. marży brutto na sprzedaży",
       "content_html": "",
       "date_published": "2026-12-03T17:55:00+01:00",
       "source": "Bankier.pl"
@@ -477,36 +485,12 @@
       "source": "PAP Biznes"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/dzien-na-gpw-nastroje-na-gieldzie-pogorszyly-sie-wraz-z-silna-przecena-kryptowalut",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/dzien-na-gpw-nastroje-na-gieldzie-pogorszyly-sie-wraz-z-silna-przecena-kryptowalut",
-      "title": "DZIEŃ NA GPW: Nastroje na giełdzie pogorszyły się wraz z silną przeceną kryptowalut",
-      "content_html": "W czwartek po południu na warszawskim parkiecie dominują negatywne nastroje, podobnie jak na innych rynkach w Europie. Najsłabszym segmentem są banki, a WIG Energia zawrócił z rekordowych poziomów. Zdaniem analityków, spadki są efektem silnej przeceny kryptowalut, a inwestorzy obawiają się o bezpieczeństwo infrastruktury cyfrowej.\n\nOk. godz. 15.50 WIG20 spada o 1,1 proc. do ok. 4.157 pkt., WIG zniżkuje o 1,2 proc. do ok. 157.162 pkt. mWIG40 idzie w dół o 1,8 proc. do ok. 10.676 pkt., a sWIG80 zyskuje 0,7 proc. i wynosi 29.131 pkt.\n\nWiększość głównych indeksów od początku sesji powoli osuwa się w dół. Podobnie dzieje się na innych rynkach europejskich. W USA indeksy spadają.\n\n\"Europejski rynek oddaje poranne wzrosty na fali pogłębiającej się przeceny kryptowalut. W centrum uwagi ponownie znajduje się sztuczna inteligencja, jednak tym razem obawy inwestorów wykraczają poza rentowność inwestycji w centra danych i obejmują również bezpieczeństwo infrastruktury cyfrowej\" - napisał w komentarzu Kamil Szczepański, analityk rynków finansowych w XTB.\n\n\"Bezpośrednim impulsem do przeceny są doniesienia o potencjalnych zagrożeniach dla kryptografii wynikających z rozwoju AI. Amerykańska NSA wezwała do przyspieszenia migracji systemów bezpieczeństwa narodowego na standardy postkwantowe\" - dodał.\n\nW czwartek kurs Bitcoina spadał o ok. 11 proc. do 52.890 USD, czyli najniższego poziomu od sierpnia 2024 r. Bloomberg podał, że stało się to po tym, jak pojawiły się wypowiedzi na temat wpływu sztucznej inteligencji na kryptografię nowej generacji, co wywołało obawy o bezpieczeństwo aktywów cyfrowych.\n\nWicepremier, minister cyfryzacji, pełnomocnik rządu ds. cyberbezpieczeństwa, Krzysztof Gawkowski poinformował na portalu X, że podpisał rekomendację, która wprowadza krajowy plan migracji do kryptografii postkwantowej.\n\nNa warszawskiej giełdzie, większość branżowych indeksów zniżkuje. Najsłabszym sektorem są banki.\n\nWIG Banki spada o 1,5 proc., za czym stoi m. in. przecena PKO BP i Pekao po niemal 2 proc. Z banków notowanych w WIG20 lub mWIG40 żaden nie rośnie, a najmocniej spada BNP Paribas, o 2,8 proc. Najlepiej radzi sobie Erste, który traci niecałe 1 proc.\n\nPrezes BNP Paribas Bank Polska, Przemysław Gdański, zrezygnował z ubiegania się o wybór do składu zarządu banku następnej kadencji, która rozpocznie się z dniem odbycia walnego zgromadzenia zatwierdzającego sprawozdanie finansowe za 2026 rok, wstępnie zaplanowanego na czerwiec 2027 roku.\n\nW czwartek od rana rosły największe spółki z sektora energii i była to siódma z rzędu zwyżka ceny akcji tych spółek. Po południu na plusie znajduje się już tylko PGE, które zyskuje 0,6 proc. Tauron i Enea spadają po ok. 0,4 proc.\n\nPrzez sześć poprzednich sesji PGE zyskało 16,5 proc., a Tauron i Enea po ok. 10 proc.\n\nWIG Energia przed południem zwyżkował o 1,5 proc., a najwyżej od początku sesji był na 5.736 pkt. co jest historycznym maksimum. Po południu wskaźnik ten znajduje się w okolicy poziomu odniesienia.\n\nWIG Energia rośnie z przerwami od końca sierpnia, a do środowego zamknięcia poszedł w górę o ponad 35 proc. Motorem zwyżki indeksu jest PGE, spółka w tym okresie zyskała ponad 70 proc.\n\nWśród blue chipów od rana najsłabsze jest Dino, ze zniżką o 3,2 proc. do 35,7 zł. Około miesiąca temu kurs spółki był na poziomie niemal 40 zł, najwyższym od marca tego roku. Od 6 listopada do 2 grudnia akcje Dino staniały o 7,5 proc.\n\nW czwartek przecenione są akcje Budimeksu, o 2,3 proc. Kurs spółki przez dwa poprzednie miesiące systematycznie piął się do góry, a do środowego zamknięcia łącznie wzrósł o 16 proc.\n\nPo ok. 1 proc., a więc podobnie jak WIG20, spadają: Pepco, Alior Bank, CD Projekt RED, LPP i Erste.\n\nCD Projekt RED od 11 września do 2 grudnia zyskał 23 proc.\n\nOrlen traci 0,6 proc. Kurs Orlenu rósł przez pięć poprzednich sesji, jednak wcześniej spadał przez około miesiąc. Łącznie od 26 października do 2 grudnia obniżył się o 19 proc.\n\nRząd bierze pod uwagę przedłużenie pakietu \"Ceny Paliwa Niżej\", ale decy",
-      "date_published": "2026-12-03T16:00:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/bgk-i-ebi-zawarly-umowe-na-1-mld-zl-na-rozwoj-spolecznego-mieszkalnictwa",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/bgk-i-ebi-zawarly-umowe-na-1-mld-zl-na-rozwoj-spolecznego-mieszkalnictwa",
-      "title": "BGK i EBI zawarły umowę na 1 mld zł na rozwój społecznego mieszkalnictwa czynszowego",
-      "content_html": "Europejski Bank Inwestycyjny (EBI) i Bank Gospodarstwa Krajowego (BGK) zawarły umowę finansową o wartości 1 mld zł na rzecz zwiększenia dostępności mieszkań w Polsce; to pierwsza transza z 2 mld zł finansowania przyznanych BGK przez EBI na rozwój społecznego mieszkalnictwa czynszowego - podał EBI w komunikacie.\n\n\"Środki wesprą budowę łącznie blisko 9.000 mieszkań o regulowanym czynszu i wysokiej efektywności energetycznej w całym kraju. Poszerzenie oferty przystępnych cenowo lokali przyczyni się do poprawy jakości życia osób o średnich i niższych dochodach, spójności społecznej i zrównoważonego rozwoju\" - podał EBI w komunikacie.\n\nFinansowanie EBI, udzielone na 30 lat, ma pokryć blisko połowę całkowitych kosztów programu inwestycyjnego.\n\n\"Środki mogą być przeznaczone na budowę i przebudowę lokali, zakup gruntów i rozwój infrastruktury towarzyszącej\" - wskazał w komunikacie EBI.\n\n\"Nowo powstałe mieszkania przyczynią się do zmniejszenia luki czynszowej – sytuacji, gdy dochody gospodarstwa domowego są zbyt wysokie, by kwalifikować je do przyznania lokalu komunalnego i jednocześnie zbyt niskie, by pokryć koszt mieszkania na rynku komercyjnym\" - napisano.\n\nPodpisanie drugiej transzy finansowania planowane jest w kolejnych latach. (PAP Biznes)",
-      "date_published": "2026-12-03T16:00:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/bogdanka-zawarla-z-enea-wytwarzanie-i-enea-ep-aneksy-do-umow-na-dostawe-wegla-9239410.html",
       "url": "https://www.bankier.pl/wiadomosc/bogdanka-zawarla-z-enea-wytwarzanie-i-enea-ep-aneksy-do-umow-na-dostawe-wegla-9239410.html",
       "title": "Bogdanka zawarła z Enea Wytwarzanie i Enea EP aneksy do umów na dostawę węgla",
       "content_html": "",
       "date_published": "2026-12-03T15:55:00+01:00",
       "source": "Bankier.pl"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/prezes-nbp-sklonny-do-dalszych-zakupow-zlota-kolejny-cel-np-800-t-aktl",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/prezes-nbp-sklonny-do-dalszych-zakupow-zlota-kolejny-cel-np-800-t-aktl",
-      "title": "Prezes NBP skłonny do dalszych zakupów złota, kolejny cel np. 800 t. (aktl.)",
-      "content_html": "Prezes NBP Adam Glapiński poinformował na konferencji, że jest skłonny zaproponować zarządowi NBP dalsze zakupy złota, po osiągnięciu dotychczasowego celu 700 t. złota w rezerwach walutowych NBP i uważa, że kolejny cel powinien wynosić np. 800 t., a docelowo być może nawet 1000 t.\n\n\"Jest pytanie, czy poprzestać na 700 t. (…) Jestem skłonny zaproponować zarządowi, żeby dalej złoto kupować i powiększać zasoby. Będzie to wymagało kolejnej uchwały zarządu\" - powiedział Glapiński.\n\n\"Ja bym chciał, żebyśmy mogli mieć np. docelowy poziom złota każdego roku, że na koniec roku nie może być mniej niż 700, albo 900 czy 1000. (...) Proponowałbym nie od razu 1000 t., ale np. 800\" - dodał.\n\nNBP osiągnął poziom 700 t. złota w rezerwach w październiku i utrzymał ten poziom również w listopadzie. Był to cel ilościowy złota wyznaczony uchwałą zarządu NBP. (PAP Biznes)",
-      "date_published": "2026-12-03T15:55:00+01:00",
-      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/Bogdanka-zawarla-z-Enea-Wytwarzanie-i-Enea-EP-aneksy-do-umow-na-dostawe-wegla-9239642.html",
@@ -661,6 +645,30 @@
       "source": "PAP Biznes"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/premier-tusk-liczy-na-porozumienie-z-czechami-ws-podatku-m-na-orlen",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/premier-tusk-liczy-na-porozumienie-z-czechami-ws-podatku-m-na-orlen",
+      "title": "Premier Tusk liczy na porozumienie z Czechami ws. podatku m. in. na Orlen",
+      "content_html": "Premier Donald Tusk liczy na porozumienie z Czechami ws. specjalnego podatku dla sektora naftowego w tym kraju, który miałby dotknąć Grupę Orlen Unipetrol.\n\n\"Rozmawialiśmy już o tym kilka razy z premierem Babiszem. Prawdą jest, że Polska przygotowała i realizuje program, który pozwolił nam osiągnąć najniższe ceny paliw w Europie. I było to możliwe także dzięki ustanowieniu podatku od nadzwyczajnych zysków, który objął firmy energetyczne paliwowe w Polsce, w tym Orlen\" - powiedział Tusk podczas konferencji prasowej.\n\n\"Natomiast zależy nam na tym i mam nadzieję, że nasi ministrowie - czescy, polscy - dojdą tu do porozumienia. Wolałbym, żebyśmy to załatwili bilateralnie, a nie żeby ktoś w Brukseli o tym decydował, żeby te rozwiązania były symetryczne. Wszyscy szukamy źródeł finansowania polityki niższych cen paliw. I wiadomo, że firmy paliwowe w tego typu kryzysach zarabiają więcej pieniędzy, a nie mniej\" - dodał.\n\nPremier Tusk zaznaczył, że zależy mu, aby firma Orlen w Czechach nie była traktowania gorzej niż w Polsce.\n\n\"Ale będzie nam bardzo zależało, żeby Orlen miał takie poczucie, że jest traktowany tak jak w Polsce. I w Czechach, i na Litwie (...) I jestem przekonany, że nasi ministrowie ustalą taki kierunek\" - powiedział Tusk.\n\nGrupa Orlen Unipetrol zwróciła się do Komisji Europejskiej z prośbą o stwierdzenie, czy proponowany w Czechach podatek specjalny dla sektora naftowego jest zgodny z unijnymi zasadami konkurencji i pomocy publicznej. Pod koniec listopada Izba Deputowanych zatwierdziła rządowy projekt wprowadzenia podatku od nadzwyczajnych zysków dla rafinerii ropy naftowej w związku z gwałtownym wzrostem marż rafineryjnych.\n\nOczekuje się, że środek ten dotknie dwie rafinerie, obie należące do spółki Orlen Unipetrol. Podatek w wysokości 50 proc. od marż wykraczających poza poziom z 2025 r. będzie obowiązywał w latach 2026 i 2027. Podatek ma przynieść w tym roku 5,5 mld CZK (ok. 1 mld zł) i wymaga zatwierdzenia przez Senat oraz prezydenta. (PAP Biznes)",
+      "date_published": "2026-12-03T15:00:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/wydawcy-internetowi/koncernowi-meta-grozi-kara-za-oszukancze-reklamy-na-facebooku-i",
+      "url": "https://biznes.pap.pl/wiadomosci/wydawcy-internetowi/koncernowi-meta-grozi-kara-za-oszukancze-reklamy-na-facebooku-i",
+      "title": "Koncernowi Meta grozi kara za oszukańcze reklamy na Facebooku i Instagramie",
+      "content_html": "Komisja Europejska poinformowała w czwartek, że koncern Meta mógł naruszyć unijny akt o usługach cyfrowych (DSA), nie chroniąc użytkowników Facebooka i Instagrama przed oszukańczymi reklamami. Firmie grozi kara w wysokości do 6 proc. rocznych obrotów. O ukaranie Mety zabiegała również Polska.\n\nKE podała, że jej dochodzenie wykazało, iż miliony oszukańczych reklam na obu platformach wygenerowały miliardy wyświetleń w Unii Europejskiej, narażając użytkowników na poważne straty finansowe.\n\nChodzi m.in. o reklamy wykorzystujące wizerunki znanych osób, w tym polityków, których wypowiedzi są manipulowane za pomocą sztucznej inteligencji. Oszuści przekonują w ten sposób użytkowników, że osoby te np. zarobiły pieniądze dzięki danym inwestycjom. Po kliknięciu w reklamę użytkownicy są przekierowywani na fałszywe strony internetowe, gdzie nakłania się ich do przekazania pieniędzy lub podania danych dotyczących płatności.\n\nZdaniem KE Meta nie tylko nie oceniła właściwie skali zagrożenia, ale również nie podjęła wystarczających kroków, by mu przeciwdziałać. Koncern nie wyciągał też wniosków z własnych doświadczeń, mimo że problem był identyfikowany w kolejnych sporządzanych przez niego corocznych raportach ryzyka.\n\nKE zarzuca Mecie również, że nie opracowała skutecznych metod wykrywania fałszywych kont zakładanych przez oszustów w celu masowego publikowania reklam. Nie zapewniła też użytkownikom odpowiednich narzędzi do zgłaszania takich treści.\n\n\"Użytkownicy powinni mieć możliwość korzystania z Facebooka i Instagrama bez obawy, że zostaną oszukani. Meta musi zintensyfikować wysiłki, aby skutecznie osiągnąć ten cel i zapewnić, by reklamy nie były wykorzystywane jako narzędzie oszustw finansowych\" – oświadczyła wiceprzewodnicząca KE ds. suwerenności technologicznej Henna Virkkunen.\n\nKE domaga się od Mety m.in. skuteczniejszej weryfikacji tożsamości reklamodawców, ułatwienia użytkownikom zgłaszania podejrzanych reklam oraz współpracy z sektorem bankowym w zakresie wymiany informacji o potencjalnych oszustwach. Oczekuje również lepszego szkolenia pracowników odpowiedzialnych za moderowanie treści.\n\nMeta będzie mogła teraz zapoznać się z dokumentacją dochodzenia i przedstawić swoje stanowisko. Jeśli wstępne ustalenia KE zostaną potwierdzone, Komisja będzie mogła nałożyć na koncern karę finansową w wysokości do 6 proc. jego rocznych światowych obrotów.\n\nCzwartkowe ustalenia są częścią formalnego postępowania przeciwko Mecie, wszczętego przez Komisję Europejską w kwietniu 2024 r.\n\nW sierpniu br. o nałożenie na Metę kary w wysokości 250 mln euro, czyli ok. miliarda złotych, zawnioskował do Komisji Europejskiej wicepremier i minister cyfryzacji Krzysztof Gawkowski. Zarzucił koncernowi nieskuteczność w zwalczaniu oszukańczych reklam kierowanych do polskich użytkowników. Interwencja polskiego resortu cyfryzacji dotyczyła m.in. fałszywych reklam wykorzystujących wizerunek prezesa InPostu Rafała Brzoski.\n\nW piśmie do KE Gawkowski powołał się na wyniki testu przeprowadzonego przez CERT Polska, który pokazał, że spośród 122 zgłoszonych Mecie reklam zakwalifikowanych jako oszustwa koncern odmówił usunięcia 106, czyli blisko 87 proc. Usunął jedynie 10 reklam, a w sześciu przypadkach nie udzielił odpowiedzi.\n\nMeta informowała wówczas, że od lipca 2025 r. do czerwca 2026 r. usunęła ok. 137 tys. reklam pochodzących z Polski, które naruszały jej zasady dotyczące oszustw i wyłudzeń. Koncern zapowiedział również rozszerzenie systemu weryfikacji reklamodawców.",
+      "date_published": "2026-12-03T14:59:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/dla-rynku-nieruchomosci-komercyjnych-rok-2026-najlepszym-pod-wzgledem",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/dla-rynku-nieruchomosci-komercyjnych-rok-2026-najlepszym-pod-wzgledem",
+      "title": "Dla rynku nieruchomości komercyjnych rok 2026 najlepszym pod względem inwestycyjnym od 2019 - Cushman & Wakefield (opis)",
+      "content_html": "Rok 2026 będzie dla polskiego rynku nieruchomości komercyjnych najlepszym pod względem inwestycyjnym od 2019 roku - po trzech kwartałach 2026 roku wartość transakcji inwestycyjnych przekroczyła wynik całego 2025 roku i wzrosła 84 proc. rdr, podczas gdy w Europie inwestycje spadły o ok. 9 proc. - wynika z raportu Cushman & Wakefield.\n\nPo trzech kwartałach 2026 roku wartość transakcji inwestycyjnych w Polsce sięgnęła 4,78 mld euro, co oznacza wzrost o 84 proc. w porównaniu do analogicznego okresu w 2025 roku. W tym samym czasie w Europie inwestycje spadły o ok. 9 proc.\n\nW Europie inwestycje spadły w biurach (-8 proc.), magazynach (-10 proc.) i handlu (-13 proc.). W Polsce wzrosły w biurach o ok. 45 proc., w magazynach o ponad 50 proc., a w handlu ponad trzykrotnie.\n\n\"Płynny rynek inwestycyjny, spadające pustostany we wszystkich sektorach oraz stabilność gospodarcza i polityczna sprawiają, że inwestorzy porównują dziś Polskę bezpośrednio z rynkami Europy Zachodniej. I wypadamy w tym porównaniu lepiej niż kiedykolwiek wcześniej. Słabsza koniunktura w części Europy Zachodniej może dodatkowo działać na naszą korzyść\" - powiedział, cytowany w komunikacie prasowym, Krzysztof Misiak z Cushman & Wakefield.\n\nZ danych Cushman & Wakefield wynika, że w ciągu trzech kwartałów 2026 roku najwięcej zainwestował w Polsce kapitał z Europy Zachodniej (34 proc. wolumenu), a tuż za nim byli inwestorzy z Europy Środkowo-Wschodniej (25 proc.) i Ameryki Północnej (24 proc.).\n\nWskazano, że zamiast jednej grupy kapitału dominującej na całym rynku eksperci widzą coraz wyraźniejszą specjalizację.\n\nW handlu przewagę zdobył kapitał regionalny: czeskie i węgierskie fundusze oraz grupy inwestycyjne traktują parki i centra handlowe jako stabilne źródło dochodu.\n\n“Ciekawe jest, że aż 60 proc. wolumenu naszego regionu Europy Środkowo-Wschodniej przypada na Polskę. (...) mamy dużą aktywność funduszy CEE, szczególnie w obszarze projektów retailowych” - powiedział podczas czwartkowej konferencji Krzysztof Misiak Head of Poland Cushman & Wakefield.\n\n“Jeżeli chodzi o logistykę, to dwie trzecie inwestorów to są fundusze z USA” - dodał.\n\nJak wskazano, głównie fundusze net lease i REIT-y, dla których liczą się przede wszystkim długie umowy najmu.\n\nW biurach za większość zawieranych transakcji odpowiadają inwestorzy krajowi, jednak pod względem wolumenu ponad połowę aktywności wygenerowali powracający nabywcy z Europy Zachodniej i krajów nordyckich.\n\n“Na poziomie całego rynku inwestycyjnego w Polsce kapitał może się rozwadniać do poziomu poniżej 10 proc., natomiast na rynku biurowym widzimy, że dla polskiego inwestora jest to klarowny rynek, wie on, z jaką lokalizacją ma do czynienia i rozumie ten rynek” - powiedział Head of Poland, Executive Partner Cushman & Wakefield.\n\nEksperci wskazali, że dobre perspektywy ma także rynek inwestycyjny w 2027 roku.\n\n\"Pierwsza połowa 2027 roku zapowiada się mocno, z wieloma transakcjami przekraczającymi 100 mln euro już będącymi w toku. Perspektywy na drugą połowę roku będą natomiast w dużej mierze uzależnione od kosztu finansowania. Utrzymanie go na wysokim poziomie może utrudniać zbliżenie oczekiwań cenowych kupujących i sprzedających\" - powiedział Paweł Partyka z Cushman & Wakefield.\n\n\"Polska pozostaje jednak bardzo dobrze pozycjonowana – stopy kapitalizacji nadal przewyższają koszt finansowania, co może ograniczać negatywny wpływ drogiego długu w porównaniu z częścią rynków Europy Zachodniej. W połączeniu z mocnymi fundamentami gospodarczymi i mocnym rynkiem najmu daje to podstawy do dalszego wzrostu aktywności inwestycyjnej w Polsce\" - dodał.\n\nPERSPEKTYWY DLA RYNKU POWIERZCHNI BIUROWYCH, HANDLOWYCH I MAGAZYNOWYCH\n\nEksperci wskazali, że jeśli chodzi o rynek powierzchni biurowych to w perspektywie najbliższych 2-3 lat nowa podaż powierzchni biurowej pozostanie ograniczona, choć widoczne są pierwsze oznaki ożywienia aktywności deweloperskiej.\n\nW średnim i długim terminie skala nowych inwestycji pozostanie jednak znacznie mniejsza niż ",
+      "date_published": "2026-12-03T14:48:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/gaming-factory-pracuje-nad-nowym-tytulem-ph4ntom-driver-chce-przyciagnac-nowych-graczy-9239345.html",
       "url": "https://www.bankier.pl/wiadomosc/gaming-factory-pracuje-nad-nowym-tytulem-ph4ntom-driver-chce-przyciagnac-nowych-graczy-9239345.html",
       "title": "Gaming Factory pracuje nad nowym tytułem \"Ph4ntom Driver\"; chce przyciągnąć nowych graczy",
@@ -706,22 +714,6 @@
       "title": "Erste Group obniżył wycenę dla akcji spółki Noctiluca do 81,4 zł Analitycy Erste Group w raporcie 2 grudnia obniżyli rekomendację do \"trzymaj\" z \"kupuj\" dla spółki Noctiluca, jednocześnie obniżając cenę docelową akcji do 81,4 zł z 147,3 zł wcześniej.",
       "content_html": "",
       "date_published": "2026-12-03T08:40:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Grodno-szacuje-przychody-w-listopadzie-26-na-128-7-mln-zl-wzrost-o-33-proc-rdr-9239263.html",
-      "url": "https://www.bankier.pl/wiadomosc/Grodno-szacuje-przychody-w-listopadzie-26-na-128-7-mln-zl-wzrost-o-33-proc-rdr-9239263.html",
-      "title": "Grodno szacuje przychody w listopadzie '26 na 128,7 mln zł; wzrost o 33 proc. rdr Grupa Grodno szacuje, że miała w listopadzie 2026 roku 128,7 mln zł przychodów ze sprzedaży, w porównaniu do 96,8 mln zł przychodów rok wcześniej, co oznacza wzrost o 33 proc. rdr - podała spółka w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-03T08:28:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/Mozliwy-dalszy-wzrost-cen-gazu-w-przypadku-kolejnej-fali-ochlodzenia-Unimot-opinia-9239255.html",
-      "url": "https://www.bankier.pl/wiadomosc/Mozliwy-dalszy-wzrost-cen-gazu-w-przypadku-kolejnej-fali-ochlodzenia-Unimot-opinia-9239255.html",
-      "title": "Możliwy dalszy wzrost cen gazu w przypadku kolejnej fali ochłodzenia - Unimot (opinia) Ceny gazu ziemnego na światowych rynkach mogą dalej rosnąć w przypadku kolejnej fali ochłodzenia w grudniu - ocenia Magdalena Płaczek z Unimot Energia i Gaz.",
-      "content_html": "",
-      "date_published": "2026-12-03T08:02:00+01:00",
       "source": "Bankier.pl"
     }
   ]
