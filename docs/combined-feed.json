@@ -5,6 +5,14 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/slynny-kurort-narciarski-ukarany-kasowal-narciarzy-za-butelke-wody-9239825.html",
+      "url": "https://www.bankier.pl/wiadomosc/slynny-kurort-narciarski-ukarany-kasowal-narciarzy-za-butelke-wody-9239825.html",
+      "title": "Słynny kurort narciarski ukarany. Kasował narciarzy za butelkę wody",
+      "content_html": "",
+      "date_published": "2026-12-05T08:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/zmiany-w-finansowaniu-szpitali-ministerstwo-zdrowia-wprowadza-nowe-zasady-9239761.html",
       "url": "https://www.bankier.pl/wiadomosc/zmiany-w-finansowaniu-szpitali-ministerstwo-zdrowia-wprowadza-nowe-zasady-9239761.html",
       "title": "Zmiany w finansowaniu szpitali. Ministerstwo Zdrowia wprowadza nowe zasady",
@@ -13,33 +21,9 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/bitcoin-najnizej-od-dwoch-lat-lpp-drozsze-niz-dwie-uncje-zlota-skrajnosci-na-rynkach-9239744.html",
-      "url": "https://www.bankier.pl/wiadomosc/bitcoin-najnizej-od-dwoch-lat-lpp-drozsze-niz-dwie-uncje-zlota-skrajnosci-na-rynkach-9239744.html",
-      "title": "WYKRESY TYGODNIA Bitcoin najniżej od dwóch lat, LPP droższe niż dwie uncje złota. Skrajności na rynkach",
-      "content_html": "",
-      "date_published": "2026-12-05T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/kochanie-zablokowali-mi-konto-nie-moge-kupic-biletu-ograbieni-z-pieniedzy-i-milosci-9239783.html",
-      "url": "https://www.bankier.pl/wiadomosc/kochanie-zablokowali-mi-konto-nie-moge-kupic-biletu-ograbieni-z-pieniedzy-i-milosci-9239783.html",
-      "title": "„Kochanie, zablokowali mi konto, nie mogę kupić biletu”. Ograbieni z pieniędzy i miłości",
-      "content_html": "",
-      "date_published": "2026-12-05T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/byl-jednym-z-najostrzejszych-krytykow-trumpa-teraz-trafi-do-wiezienia-9239781.html",
-      "url": "https://www.bankier.pl/wiadomosc/byl-jednym-z-najostrzejszych-krytykow-trumpa-teraz-trafi-do-wiezienia-9239781.html",
-      "title": "Był jednym z najostrzejszych krytyków Trumpa. Teraz trafi do więzienia",
-      "content_html": "",
-      "date_published": "2026-12-05T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/wall-street-liczy-na-rajd-pod-koniec-roku-fed-pokrzyzuje-plany-9239765.html",
-      "url": "https://www.bankier.pl/wiadomosc/wall-street-liczy-na-rajd-pod-koniec-roku-fed-pokrzyzuje-plany-9239765.html",
-      "title": "O TYM MÓWI WALL STREET Wall Street liczy na rajd pod koniec roku. Fed pokrzyżuje plany?",
+      "id": "https://www.bankier.pl/wiadomosc/smoczyce-juz-w-warszawie-rewolucja-na-lotnisku-chopina-9239779.html",
+      "url": "https://www.bankier.pl/wiadomosc/smoczyce-juz-w-warszawie-rewolucja-na-lotnisku-chopina-9239779.html",
+      "title": "„Smoczyce” już w Warszawie. Rewolucja na Lotnisku Chopina",
       "content_html": "",
       "date_published": "2026-12-05T06:00:00+01:00",
       "source": "Bankier.pl"
@@ -77,9 +61,33 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/smoczyce-juz-w-warszawie-rewolucja-na-lotnisku-chopina-9239779.html",
-      "url": "https://www.bankier.pl/wiadomosc/smoczyce-juz-w-warszawie-rewolucja-na-lotnisku-chopina-9239779.html",
-      "title": "„Smoczyce” już w Warszawie. Rewolucja na Lotnisku Chopina",
+      "id": "https://www.bankier.pl/wiadomosc/kochanie-zablokowali-mi-konto-nie-moge-kupic-biletu-ograbieni-z-pieniedzy-i-milosci-9239783.html",
+      "url": "https://www.bankier.pl/wiadomosc/kochanie-zablokowali-mi-konto-nie-moge-kupic-biletu-ograbieni-z-pieniedzy-i-milosci-9239783.html",
+      "title": "„Kochanie, zablokowali mi konto, nie mogę kupić biletu”. Ograbieni z pieniędzy i miłości",
+      "content_html": "",
+      "date_published": "2026-12-05T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/byl-jednym-z-najostrzejszych-krytykow-trumpa-teraz-trafi-do-wiezienia-9239781.html",
+      "url": "https://www.bankier.pl/wiadomosc/byl-jednym-z-najostrzejszych-krytykow-trumpa-teraz-trafi-do-wiezienia-9239781.html",
+      "title": "Był jednym z najostrzejszych krytyków Trumpa. Teraz trafi do więzienia",
+      "content_html": "",
+      "date_published": "2026-12-05T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/wall-street-liczy-na-rajd-pod-koniec-roku-fed-pokrzyzuje-plany-9239765.html",
+      "url": "https://www.bankier.pl/wiadomosc/wall-street-liczy-na-rajd-pod-koniec-roku-fed-pokrzyzuje-plany-9239765.html",
+      "title": "O TYM MÓWI WALL STREET Wall Street liczy na rajd pod koniec roku. Fed pokrzyżuje plany?",
+      "content_html": "",
+      "date_published": "2026-12-05T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/bitcoin-najnizej-od-dwoch-lat-lpp-drozsze-niz-dwie-uncje-zlota-skrajnosci-na-rynkach-9239744.html",
+      "url": "https://www.bankier.pl/wiadomosc/bitcoin-najnizej-od-dwoch-lat-lpp-drozsze-niz-dwie-uncje-zlota-skrajnosci-na-rynkach-9239744.html",
+      "title": "WYKRESY TYGODNIA Bitcoin najniżej od dacwóch lat, LPP droższe niż dwie uncje złota. Skrajności na rynkach",
       "content_html": "",
       "date_published": "2026-12-05T06:00:00+01:00",
       "source": "Bankier.pl"
@@ -141,17 +149,17 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/sektor-finansowy-jak-bramkarz-sledzi-cale-boisko-reaguje-zanim-padnie-gol-9239432.html",
-      "url": "https://www.bankier.pl/wiadomosc/sektor-finansowy-jak-bramkarz-sledzi-cale-boisko-reaguje-zanim-padnie-gol-9239432.html",
-      "title": "Sektor finansowy jak bramkarz śledzi całe boisko. Reaguje, zanim padnie gol",
+      "id": "https://www.bankier.pl/wiadomosc/kuczmierowski-nie-chce-wracac-do-polski-zlozono-apelacje-od-decyzji-o-ekstradycji-9239769.html",
+      "url": "https://www.bankier.pl/wiadomosc/kuczmierowski-nie-chce-wracac-do-polski-zlozono-apelacje-od-decyzji-o-ekstradycji-9239769.html",
+      "title": "Kuczmierowski nie chce wracać do Polski. Złożono apelację od decyzji o ekstradycji",
       "content_html": "",
       "date_published": "2026-12-04T20:00:00+01:00",
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/kuczmierowski-nie-chce-wracac-do-polski-zlozono-apelacje-od-decyzji-o-ekstradycji-9239769.html",
-      "url": "https://www.bankier.pl/wiadomosc/kuczmierowski-nie-chce-wracac-do-polski-zlozono-apelacje-od-decyzji-o-ekstradycji-9239769.html",
-      "title": "Kuczmierowski nie chce wracać do Polski. Złożono apelację od decyzji o ekstradycji",
+      "id": "https://www.bankier.pl/wiadomosc/sektor-finansowy-jak-bramkarz-sledzi-cale-boisko-reaguje-zanim-padnie-gol-9239432.html",
+      "url": "https://www.bankier.pl/wiadomosc/sektor-finansowy-jak-bramkarz-sledzi-cale-boisko-reaguje-zanim-padnie-gol-9239432.html",
+      "title": "Sektor finansowy jak bramkarz śledzi całe boisko. Reaguje, zanim padnie gol",
       "content_html": "",
       "date_published": "2026-12-04T20:00:00+01:00",
       "source": "Bankier.pl"
@@ -178,14 +186,6 @@
       "title": "Zrzucili ulotki nad stolicą Kuby. Władze mówią o eskalacji agresji",
       "content_html": "",
       "date_published": "2026-12-04T19:15:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/rosnaca-sila-ukrainy-niepokoi-czesc-nato-newsweek-wskazuje-na-podzialy-9239757.html",
-      "url": "https://www.bankier.pl/wiadomosc/rosnaca-sila-ukrainy-niepokoi-czesc-nato-newsweek-wskazuje-na-podzialy-9239757.html",
-      "title": "Rosnąca siła Ukrainy niepokoi część NATO. „Newsweek” wskazuje na podziały",
-      "content_html": "",
-      "date_published": "2026-12-04T19:10:00+01:00",
       "source": "Bankier.pl"
     },
     {
@@ -642,14 +642,6 @@
       "title": "Ceny ropy w USA zniżkują; obawa o nadpodaż przeważa nad niepokojem o wojnę z Iranem",
       "content_html": "",
       "date_published": "2026-12-04T09:14:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/bm-banku-pekao-podwyzszyl-rekomendacje-dla-apatora-do-kupuj-9239544.html",
-      "url": "https://www.bankier.pl/wiadomosc/bm-banku-pekao-podwyzszyl-rekomendacje-dla-apatora-do-kupuj-9239544.html",
-      "title": "BM Banku Pekao podwyższył rekomendację dla Apatora do \"kupuj\"",
-      "content_html": "",
-      "date_published": "2026-12-04T08:50:00+01:00",
       "source": "Bankier.pl"
     }
   ]
