@@ -13,18 +13,18 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/zwrot-w-sprawie-zakazu-aut-spalinowych-ue-rozwaza-lagodniejszy-cel-na-2035-rok-9239871.html",
-      "url": "https://www.bankier.pl/wiadomosc/zwrot-w-sprawie-zakazu-aut-spalinowych-ue-rozwaza-lagodniejszy-cel-na-2035-rok-9239871.html",
-      "title": "Zwrot w sprawie zakazu aut spalinowych. UE rozważa łagodniejszy cel na 2035 rok",
-      "content_html": "Irlandia, która kieruje obecnie pracami legislacyjnymi w UE, zaproponowała w sobotę złagodzenie unijnych wymogów dotyczących emisji CO2 przez nowe samochody oraz rozszerzenie zasady „Made in Europe” na brytyjskie pojazdy elektryczne i komponenty pochodzące z Japonii i Korei Południowej.",
-      "date_published": "2026-12-05T20:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/modele-ai-openai-i-anthropic-podatne-na-ataki-hakerow-niepokojacy-raport-9239837.html",
       "url": "https://www.bankier.pl/wiadomosc/modele-ai-openai-i-anthropic-podatne-na-ataki-hakerow-niepokojacy-raport-9239837.html",
       "title": "FT Modele AI OpenAI i Anthropic podatne na ataki hakerów. Niepokojący raport",
       "content_html": "",
+      "date_published": "2026-12-05T20:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/zwrot-w-sprawie-zakazu-aut-spalinowych-ue-rozwaza-lagodniejszy-cel-na-2035-rok-9239871.html",
+      "url": "https://www.bankier.pl/wiadomosc/zwrot-w-sprawie-zakazu-aut-spalinowych-ue-rozwaza-lagodniejszy-cel-na-2035-rok-9239871.html",
+      "title": "Zwrot w sprawie zakazu aut spalinowych. UE rozważa łagodniejszy cel na 2035 rok",
+      "content_html": "Irlandia, która kieruje obecnie pracami legislacyjnymi w UE, zaproponowała w sobotę złagodzenie unijnych wymogów dotyczących emisji CO2 przez nowe samochody oraz rozszerzenie zasady „Made in Europe” na brytyjskie pojazdy elektryczne i komponenty pochodzące z Japonii i Korei Południowej.",
       "date_published": "2026-12-05T20:00:00+01:00",
       "source": "Bankier.pl"
     },
@@ -35,6 +35,14 @@
       "content_html": "",
       "date_published": "2026-12-05T18:24:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/bitcoin-spadal-ponizej-41000-usd-w-ciagu-miesiaca-jego-wartosc-spadla-o-polowe",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/bitcoin-spadal-ponizej-41000-usd-w-ciagu-miesiaca-jego-wartosc-spadla-o-polowe",
+      "title": "Bitcoin spadał poniżej 41.000 USD, w ciągu miesiąca jego wartość spadła o połowę",
+      "content_html": "Kurs bitcoina w sobotę rano spadł do 40.906,74 USD, po czym nieznacznie odbił i obecnie kosztuje 43.000 USD, po spadku o 11 proc. Jak pisze CNBC, kryptowaluta stoi w obliczu kryzysu egzystencjalnego z powodu zagrożenia złamania jego szyfrowania przez sztuczną inteligencję.\n\nNajniższy poziom w sobotę to poziom nienotowany od stycznia 2024 r., co oznacza spadek o ok. 50 proc. w porównaniu z ceną sprzed miesiąca.\n\nWyprzedaż nasiliła się w tym tygodniu po tym, jak amerykańska Agencja Bezpieczeństwa Narodowego ostrzegła firmy przed koniecznością ulepszenia szyfrowania, ponieważ modele bazujące na sztucznej inteligencji „wykazały zdolność do rozwiązywania niektórych z najbardziej złożonych i dotychczas nierozwiązanych problemów w dziedzinie matematyki”.\n\n„Te możliwości rozwiązywania problemów mają realne implikacje dla systemów bezpieczeństwa cyfrowego — często określanych jako systemy „kryptograficzne” — chroniących nasze systemy komunikacyjne i inną infrastrukturę cyfrową” — dodała NSA.\n\nW czwartek duże firmy technologiczne wydały wspólne oświadczenie, w którym wezwały do poważnego potraktowania ostrzeżenia NSA.\n\nDyrektor generalny Cloudflare Matthew Prince powiedział, że oznacza to „pilną potrzebę przeniesienia systemów szyfrowanych do stanu postkwantowego”.\n\nJak wskazuje CNBC, jest to problem dla bitcoina, ponieważ decentralizacja jest jedną z jego głównych cech. Branża musi teraz ścigać się z czasem, aby jak najszybciej ulepszyć sieć bitcoina.\n\nOstatnia aktualizacja kryptowaluty, przeprowadzona pięć lat temu, trwała trzy lata.\n\n„Często cytowana zaleta Bitcoina, jaką jest zdecentralizowane zarządzanie, utrudnia koordynację bardziej niż w przypadku większości innych blockchainów” – napisał Geoff Kendrick ze Standard Chartered Bank w raporcie opublikowanym w piątek.\n\n„Dopóki bitcoin nie będzie postrzegany jako skuteczny sposób na ograniczenie ryzyka związanego ze sztuczną inteligencją i postępem w dziedzinie technologii kwantowych, jego dominacja wśród aktywów cyfrowych – gdzie wciąż ma zdecydowanie największą kapitalizację rynkową – prawdopodobnie będzie maleć” - dodał.\n\nStandard Chartered obniżył w piątek swoją prognozę dotyczącą ceny bitcoina na 2027 rok o połowę z 200.000 do 100.000 USD. (PAP Biznes)",
+      "date_published": "2026-12-05T18:24:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/wazna-zmiana-dla-pracownikow-od-6-grudnia-zus-omija-pracodawcow-9239849.html",
@@ -179,14 +187,6 @@
       "content_html": "",
       "date_published": "2026-12-05T06:00:00+01:00",
       "source": "Bankier.pl"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-gieldy-w-usa-wyraznie-w-dol-spadkom-przewodzila-nvidia",
-      "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-gieldy-w-usa-wyraznie-w-dol-spadkom-przewodzila-nvidia",
-      "title": "DZIEŃ NA RYNKACH: Giełdy w USA wyraźnie w dół, Spadkom przewodziła Nvidia",
-      "content_html": "Piątkowa sesja na Wall Street zakończyła się wyraźnymi spadkami głównych indeksów. Nasdaq zniżkował ponad 2 proc., a liderem przeceny był producent chipów Nvidia.\n\nDow Jones Industrial na zamknięciu spadł o 0,77 proc. i wyniósł 50.760,79 pkt.\n\nS&P 500 na koniec dnia stracił 1,47 proc. i wyniósł 7.297,07 pkt.\n\nNasdaq Composite zniżkował o 2,37 proc. do 24.186,78 pkt.\n\nIndeks spółek o średniej kapitalizacji Russell 2000 spada o 0,13 proc. i wynosi 2.775,05 pkt.\n\nIndeks zmienności VIX rośnie o 17,28 proc., do 21,65 pkt.\n\nAkcje spółek technologicznych spadły po tym, jak \"Wall Street Journal\" poinformował, że OpenAI zakończył listopad z rocznymi przychodami na poziomie 50 mld dolarów, co stanowi wynik o blisko 20 proc. niższy od wewnętrznych prognoz spółki na dany kwartał.\n\nInformacja ta pojawia się w momencie, gdy rynki próbują odzyskać równowagę po wyprzedaży, napędzanej obawami o zwroty z inwestycji w sztuczną inteligencję, finansowanych głównie długiem.\n\n\"Najnowszy raport dotyczący przychodów OpenAI zdaje się na nowo otwierać ranę, po której rynek ledwie zdążył dojść do siebie. Dokument ten dostarczył inwestorom kolejnego konkretnego dowodu, by zacząć kwestionować trwałość boomu na sztuczną inteligencję\" – powiedziała Hebe Chen, starsza analityczka rynku w Vantage Global Prime.\n\n„W średnim terminie postrzegamy to raczej jako przejściowe zakłócenie i rotację kapitału, a nie jako sygnał negatywny dla całego sektora sztucznej inteligencji” – ocenił Mohit Kumar, główny ekonomista ds. Europy w firmie Jefferies.\n\nAkcje producentów układów scalonych, takich jak AMD, Broadcom i Intel, spadły po kilka procent. Zniżkowały również notowania firm z sektora „neochmury”, CoreWeave, Nebius oraz IREN.\n\nAkcje giganta branży półprzewodników, Nvidii, spadły o 8 proc. Szef Nvidii Jensen Huang zmierzył się z falą krytyki, ostrych pytań i niedowierzania ze strony polityków obydwu partii podczas trzygodzinnego wysłuchania w czwartek przed komisją bankową Senatu USA.\n\nWiceszefowa komisji Demokratka Elizabeth Warren zarzuciła Huangowi kłamstwo i wytknęła mu, że w wywiadzie dla Bloomberga dwa miesiące temu zarzekał się, iż „wie dokładnie” dokąd trafiły wszystkie chipy firmy. Warren oskarżyła też Huanga o eksport układów, mimo że wiedział on, iż zostaną użyte przez firmy związane z chińskim wojskiem. Oceniła też, że szef Nvidii powinien usłyszeć zarzuty karne.\n\nNvidia prawdopodobnie opóźni złożenie raportu kwartalnego 10-Q, jak podają źródła. Nvidia zazwyczaj składała raport kwartalny 10-Q w Komisji Papierów Wartościowych i Giełd w dniu publikacji wyników kwartalnych. Tym razem jednak odstąpiła od swojego zwyczajowego schematu, co natychmiast wzbudziło obawy inwestorów. Dokument ma moc prawną, dlatego opóźnienia mogą budzić podejrzenia.\n\n„Im lepiej rozumiemy sagę Nvidii, tym bardziej wydaje się, że potrzeba będzie znacznie więcej czasu, aby akcje przetrwały ten cykl informacyjny” – powiedział Keith Buchanan, starszy menedżer portfela w Globalt Investments.\n\nTeraz widzimy, jak skomplikowany może stać się rynek, jeśli pojawią się tematy stanowiące wyzwanie dla dominujących transakcji” - dodał.\n\nInni producenci chipów Broadcom i AMD spadły po 8 proc., podczas gdy Micron Technology zanotował spadek o 6 proc.\n\nKursy akcji SpaceX i Tesli spadły, gdyż przewodnicząca rady nadzorczej producenta samochodów elektrycznych Robyn Denholm poinformowała, że obie firmy nie osiągnęły jeszcze porozumienia w sprawie ewentualnej fuzji.\n\nAkcje Anthropic, twórcy chatbota Claude, spadły prawie 1 proc. Jeśli obecne spadki się utrzymają, zostanie przerwana sześciodniowa seria wzrostów. Jeszcze w tym miesiącu firma dołączy do indeksu Nasdaq 100, skupiającego spółki technologiczne.\n\nAkcje firmy z branży cyberbezpieczeństwa SentinelOne zyskały 20 proc. po tym, jak spółka opublikowała wyniki za trzeci kwartał – jej przychody okazały się wyższe od oczekiwań, a prognoza przychodów na cały rok została podniesiona.\n\nLiczba nowych miejsc pracy w sektorach pozarolniczych (payrolls) w Stana",
-      "date_published": "2026-12-04T22:15:00+01:00",
-      "source": "PAP Biznes"
     }
   ]
 }
