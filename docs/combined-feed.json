@@ -5,19 +5,107 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/sge-i-pak-patnow-2-zlozyli-wniosek-o-koncentracje-9239967.html",
+      "url": "https://www.bankier.pl/wiadomosc/sge-i-pak-patnow-2-zlozyli-wniosek-o-koncentracje-9239967.html",
+      "title": "SGE i PAK PĄTNÓW 2 złożyli wniosek o koncentrację",
+      "content_html": "",
+      "date_published": "2026-12-07T07:20:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/koniec-legendarnego-przemytnika-71-letni-sito-minanco-znow-w-rekach-policji-9239970.html",
+      "url": "https://www.bankier.pl/wiadomosc/koniec-legendarnego-przemytnika-71-letni-sito-minanco-znow-w-rekach-policji-9239970.html",
+      "title": "Koniec „legendarnego przemytnika”? 71-letni Sito Minanco znów w rękach policji",
+      "content_html": "",
+      "date_published": "2026-12-07T07:20:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/wycieki-z-abw-i-cba-bez-konsekwencji-ekspert-w-sluzbach-nie-mamy-zadnych-praw-9239969.html",
+      "url": "https://www.bankier.pl/wiadomosc/wycieki-z-abw-i-cba-bez-konsekwencji-ekspert-w-sluzbach-nie-mamy-zadnych-praw-9239969.html",
+      "title": "Wycieki z ABW i CBA bez konsekwencji? Ekspert: W służbach nie mamy żadnych praw",
+      "content_html": "",
+      "date_published": "2026-12-07T07:20:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/kijow-chce-potroic-sile-uderzen-na-celu-123-kluczowe-obiekty-w-rosji-9239968.html",
+      "url": "https://www.bankier.pl/wiadomosc/kijow-chce-potroic-sile-uderzen-na-celu-123-kluczowe-obiekty-w-rosji-9239968.html",
+      "title": "Kijów chce potroić siłę uderzeń. Na celu 123 kluczowe obiekty w Rosji",
+      "content_html": "",
+      "date_published": "2026-12-07T07:15:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/agenci-maroka-w-ceucie-ich-obecnosc-odnotowano-przed-fala-migracji-9239966.html",
+      "url": "https://www.bankier.pl/wiadomosc/agenci-maroka-w-ceucie-ich-obecnosc-odnotowano-przed-fala-migracji-9239966.html",
+      "title": "Agenci Maroka w Ceucie. Ich obecność odnotowano przed falą migracji",
+      "content_html": "",
+      "date_published": "2026-12-07T07:10:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/polacy-coraz-czesciej-oszczedzaja-na-emeryture-jest-jednak-wazniejszy-cel-9239964.html",
+      "url": "https://www.bankier.pl/wiadomosc/polacy-coraz-czesciej-oszczedzaja-na-emeryture-jest-jednak-wazniejszy-cel-9239964.html",
+      "title": "BADANIE Polacy coraz częściej oszczędzają na emeryturę. Jest jednak ważniejszy cel",
+      "content_html": "",
+      "date_published": "2026-12-07T06:55:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/wskazniki-referencyjne-na-wybranych-rynkach-rozwinietych-tabela-111",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/wskazniki-referencyjne-na-wybranych-rynkach-rozwinietych-tabela-111",
+      "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
+      "content_html": "Wskaźniki referencyjne typu risk free rate reprezentujące transakcje overnight (ON) na wybranych rynkach rozwiniętych.",
+      "date_published": "2026-12-07T06:39:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1173",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1173",
+      "title": "Rentowności obligacji wybranych państw (tabela)",
+      "content_html": "Poniżej zestawienie rentowności obligacji wybranych państw. W tabeli kolejno rentowność aktualna, rentowność dzień wcześniej, pięć dni wcześniej, miesiąc wcześniej, trzy miesiące wcześniej i dwanaście miesięcy wcześniej (w proc.)\n\nRentowności dla typowych obligacji, podane za agencją Bloomberg.(PAP Biznes)",
+      "date_published": "2026-12-07T06:37:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1819",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1819",
+      "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+      "content_html": "Notowania metali bazowych na London Metal Exchange, uprawnień EUA do emisji CO2, ceny węgla energetycznego ARA na przyszły rok oraz ceny paliw.",
+      "date_published": "2026-12-07T06:36:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1637",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1637",
+      "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+      "content_html": "Poniżej zamknięcia i zmiany indeksów w USA. Kanadzie, Meksyku, Brazylii i Kolumbii:",
+      "date_published": "2026-12-07T06:35:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/tydzien-w-kraju-przetargi-sprzedazy-obligacji-mf-i-bgk-sygnaly-ze-strony-rpp",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/tydzien-w-kraju-przetargi-sprzedazy-obligacji-mf-i-bgk-sygnaly-ze-strony-rpp",
+      "title": "TYDZIEŃ W KRAJU: Przetargi sprzedaży obligacji MF i BGK; sygnały ze strony RPP",
+      "content_html": "Rozpoczynający się tydzień na krajowym rynku finansowym powinien być relatywnie spokojny. Aukcje sprzedaży obligacji przeprowadzą Ministerstwo Finansów (środa) i Bank Gospodarstwa Krajowego (czwartek). Po ubiegłotygodniowym posiedzeniu RPP krajowi inwestorzy będą analizowali wszelkie nowe sygnały ze strony członków Rady.\n\n\"Przed nami tydzień bez krajowych publikacji. Uwaga skupi się zatem na przysłuchiwaniu się głosom z RPP, po tym jak prezes NBP Adam Glapiński – po przedstawieniu dość pozytywnej wizji perspektyw inflacyjnych – wyraził zaskoczenie tym jak trudne było grudniowe posiedzenie z uwagi na różnice zdań wewnątrz Rady. Obecny podział w Radzie pokreślił też Ireneusz Dąbrowski, wskazując na wolę części członków, żeby podjąć działania w stronę sprowadzenia inflacji do celu zamiast samego czekania czy założenia stojące za uspokajającą projekcją okażą się prawdziwe czy nie\" - napisali w tygodniowym raporcie ekonomiści Erste BP.\n\n\"Adam Glapiński zaznaczył także, że liczy się z tym, że może być na przyszłych posiedzeniach przegłosowany, co podpowiada nam, że jego opinia może pokrywać się z opiniami mniejszej liczby osób w Radzie niż zwykle bywało. Coś w RPP najwyraźniej się zmieniło, skoro – mimo regularnego podkreślania zależności decyzji od danych – po niższej od oczekiwań inflacji za listopad i słabszym popycie krajowym w III kw. niż przewidywała listopadowa projekcja doszło do stosunkowo długiej wymiany zdań podczas posiedzenia\" - dodali.\n\nNa posiedzeniu w ubiegłym tygodniu Rada Polityki Pieniężnej utrzymała wszystkie stopy procentowe NBP na niezmienionym poziomie, referencyjna wynosi nadal 3,75 proc. Decyzja była zgodna z oczekiwaniami rynku.\n\nNa konferencji po posiedzeniu Rady prezes NBP Adam Glapiński poinformował, że I kwartał 2027 r. będzie kluczowy dla decyzji RPP, które będą głównie zależeć od krajowych decyzji regulacyjnych i sytuacji międzynarodowej na rynku energii. Glapiński powiedział, że jest optymistą w kwestii możliwości braku podwyżki stóp, przy ok. 50-proc. prawdopodobieństwie takiego scenariusza.\n\nW komentarzach po konferencji ekonomiści oceniali, że ton wystąpienia prezesa NBP podczas grudniowej konferencji był wyraźnie mniej jastrzębi niż w listopadzie, co wspiera scenariusz, iż RPP w kolejnych miesiącach pozostanie ostrożna i cierpliwa co do ewentualnej podwyżki stóp procentowych.\n\nNa rynku długu w najbliższych dniach uwagę inwestorów zwrócą przetargi sprzedaży obligacji resortu finansów i Banku Gospodarstwa Krajowego.\n\nMinisterstwo Finansów planuje w grudniu jeden przetarg sprzedaży SPW, w najbliższą środę, z podażą na poziomie 8-12 mld zł. MF zaoferuje papiery OK0129, PS1031, NZ0332 i DS0436. Możliwe są też inne serie. Szczegóły podaż resort finansów opublikuje w poniedziałek o godz. 15.00.\n\nW miesięcznym planie podaży MF informował, że w grudniu przeprowadzi też jeden przetarg zamiany obligacji (16 grudnia). Na koniec listopada prefinansowanie przyszłorocznych potrzeb pożyczkowych wynikające z odkupu obligacji na przetargach zamiany wynosiło ok. 4 proc.\n\nW tym tygodniu aukcję sprzedaży obligacji przeprowadzi też Bank Gospodarstwa Krajowego (czwartek). Bank sprzeda obligacje na rzecz Funduszu Przeciwdziałania COVID-19. Będzie to ostatni przetarg sprzedaży obligacji FPC w tym roku.\n\nDyrektor Departamentu Organizacji Finansowania w BGK Michał Dumicz informował w listopadzie PAP Biznes, że w 2027 r. w ramach emisji na rzecz Funduszu Przeciwdziałania COVID-19 bank skupi się na rynku krajowym, a w drugiej połowie roku rozpocznie prefinansowanie na 2028 r.\n\nNa warszawskiej Giełdzie Papierów Wartościowych finałowa sesja ubiegłego tygodnia zakończyła się lekkimi zwyżkami najważniejszych indeksów. WIG20 wzrósł o 0,57 proc., a indeks szerokiego rynku WIG zyskał 0,51 proc.\n\nAnalityk DM BOŚ Adam Stańczak ocenia, że w rozpoczynającym się tygodniu powinna wrócić wrażliwość GPW na zachowanie otoczenia globalnego, gdzie kluczowe będzie grudniowe posiedzenia amerykańskiej Rezerwy Federalnej.\n\n\"Technicznie patrząc, p",
+      "date_published": "2026-12-07T06:15:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/tydzien-na-rynkach-decyzje-fed-boc-rba-rbnz-snb-tcmb-inflacja-w-usa",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/tydzien-na-rynkach-decyzje-fed-boc-rba-rbnz-snb-tcmb-inflacja-w-usa",
+      "title": "TYDZIEŃ NA RYNKACH: Decyzje Fed, BoC, RBA, RBNZ, SNB, TCMB, inflacja w USA",
+      "content_html": "W tym tygodniu w centrum uwagi rynków finansowych znajdzie się decyzja amerykańskiej Fezerwy Federalnej. O stopach proc. zadecydują też Kanada, Australia, Nowa Zelandia, Szwajcaria i Turcja. Inwestorzy poznają odczyt inflacji z USA za listopad.\n\nChwiejne ożywienie na amerykańskim rynku akcji zostanie w tym tygodniu poddane próbie podczas ostatniego w 2026 r. posiedzenia amerykańskiej Rezerwy Federalnej. Wszelkie jastrzębie sygnały dotyczące polityki pieniężnej ze strony banku centralnego mogą ponownie wywołać wahania na rynkach.\n\nOpublikowany w piątek, słabszy od oczekiwań raport z rynku pracy USA złagodził obawy inwestorów dotyczące podwyżek stóp procentowych. Choć dane nie powstrzymają decydentów z Fed przed podwyżką stóp w tym tygodniu, to obudziły one wątpliwości wśród inwestorów co do tego, jak daleko amerykański bank centralny może się posunąć w podwyższaniu stóp w przyszłym roku.\n\nW tym kontekście kluczowe będą na wypowiedzi prezesa Fed Kevina Warsha podczas konferencji prasowej po posiedzeniu Fed oraz prognozy gospodarcze banku centralnego. Prognozy Fed dotyczące stóp procentowych prawdopodobnie wskażą na około dwie podwyżki w przyszłym roku – ocenia Eric Winograd, główny ekonomista w AllianceBernstein.\n\n„Jeśli prognozy pokażą więcej niż dwie podwyżki w przyszłym roku, będzie to jastrzębi sygnał, z którym rynek będzie musiał się pogodzić” – powiedział Winograd, cytowany przez agencję Reuters.\n\nW najbliższy czwartek zostaną opublikowane dane o CPI w USA w listopadzie. Chociaż dane te pojawią się zbyt późno, by mogły wpłynąć na oczekiwania dotyczące decyzji Fed w tym tygodniu, dla rynku będą to jedne z ostatnich, kluczowych publikacji ekonomicznych w tym roku.\n\nInwestorzy będą też śledzić rozwój sytuacji w zakresie sztucznej inteligencji - kluczowe pozostaje pytanie, czy ogromne inwestycje w centra danych spełnią wysokie oczekiwania i będą nadal napędzać zyski firm technologicznych oraz innych podmiotów zaangażowanych w rozbudowę tej infrastruktury. Wyniki finansowe giganta branży półprzewodników Broadcom, które zostaną opublikowane w najbliższą środę, mogą stanowić sprawdzian nastrojów na rynku akcji związanych ze sztuczną inteligencją.\n\nObok Fed, w najbliższych dniach o stopach procentowych zadecydują Australia (wtorek), Kanada i Nowa Zelandia (środa), a także Szwajcaria i Turcja (czwartek).\n\nW przypadku Banku Rezerw Australii analitycy spodziewają się utrzymania stopy procentowe na niezmienionym poziomie w związku ze spowolnieniem gospodarczym. W ocenie analityków, bank może jednak utrzymać jastrzębie nastawienie.\n\nZ kolei w obliczu rosnącej presji inflacyjnej rynek oczekuje, że Banku Rezerwy Nowej Zelandii podniesie stopę procentową o 25 punktów bazowych i zasygnalizuje kolejne podwyżki.\n\nPodwyżka stóp procentowych jest oczekiwana w tym tygodniu także w Kanadzie. Zgodnie z wynikami sondażu przeprowadzonego przez agencję Reuters, Bank Kanady podniesie w środę stopę overnight o 25 punktów bazowych do poziomu 2,75 proc., co będzie drugą podwyżką z rzędu. Zdaniem ekonomistów, do połowy 2027 r. bank zdecyduje się co najmniej jeszcze na jedną podwyżkę, aby opanować inflację, która przekracza docelowy poziom.\n\nW przypadku szwajcarskiego banku centralnego rynek oczekuje utrzymania stopy referencyjnej na zerowym poziomie podczas czwartkowego posiedzenia. Agencje Bloomberg wskazuje jednak, że w sytuacji, gdy inflacja coraz bardziej oddala się od poziomu deflacyjnego, bank centralny może zacząć zmieniać ton swoich wypowiedzi. Analitycy agencji spodziewają się pierwszej podwyżki stóp w Szwajcarii w połowie 2027 roku.\n\nW czwartek decyzję ws. stóp procentowych podejmie też turecki bank centralny (TCMB) i rynek oczekuje, że utrzyma on stopę referencyjną na poziomie 36 proc.\n\n\"Zanim będzie można rozważać dalsze łagodzenie polityki pieniężnej w Turcji, decydenci będą prawdopodobnie musieli uważnie obserwować nie tylko zmiany inflacji, ale także tendencje w zakresie rezerw oraz zachowania inwestorów krajowych, czekając jednocześnie na",
+      "date_published": "2026-12-07T06:15:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/spor-o-rope-i-podatki-od-paliw-moze-obalic-rzad-waza-sie-losy-budzetu-norwegii-9239962.html",
       "url": "https://www.bankier.pl/wiadomosc/spor-o-rope-i-podatki-od-paliw-moze-obalic-rzad-waza-sie-losy-budzetu-norwegii-9239962.html",
       "title": "Spór o ropę i podatki od paliw może obalić rząd. Ważą się losy budżetu Norwegii",
       "content_html": "",
       "date_published": "2026-12-07T06:10:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/ppk-czy-oki-dlaczego-tych-dwoch-sposobow-nie-warto-traktowac-jak-konkurentow-9239938.html",
-      "url": "https://www.bankier.pl/wiadomosc/ppk-czy-oki-dlaczego-tych-dwoch-sposobow-nie-warto-traktowac-jak-konkurentow-9239938.html",
-      "title": "PPK czy OKI? Dlaczego tych dwóch sposobów nie warto traktować jak konkurentów",
-      "content_html": "",
-      "date_published": "2026-12-07T06:00:00+01:00",
       "source": "Bankier.pl"
     },
     {
@@ -29,33 +117,17 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/kontrola-przed-wylotem-z-warszawy-cudzoziemcy-zaplacili-tysiace-zlotych-kar-9239951.html",
-      "url": "https://www.bankier.pl/wiadomosc/kontrola-przed-wylotem-z-warszawy-cudzoziemcy-zaplacili-tysiace-zlotych-kar-9239951.html",
-      "title": "Kontrola przed wylotem z Warszawy. Cudzoziemcy zapłacili tysiące złotych kar",
-      "content_html": "",
-      "date_published": "2026-12-07T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/zjawisko-crime-as-a-service-zagraza-europie-sluzby-ostrzegaja-przed-nowa-metoda-9239953.html",
-      "url": "https://www.bankier.pl/wiadomosc/zjawisko-crime-as-a-service-zagraza-europie-sluzby-ostrzegaja-przed-nowa-metoda-9239953.html",
-      "title": "Zjawisko „crime as a service” zagraża Europie. Służby ostrzegają przed nową metodą",
-      "content_html": "",
-      "date_published": "2026-12-07T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/mniej-niz-10-proc-bankow-w-europie-gotowych-na-nowe-zagrozenia-zwiazane-z-ai-9239952.html",
-      "url": "https://www.bankier.pl/wiadomosc/mniej-niz-10-proc-bankow-w-europie-gotowych-na-nowe-zagrozenia-zwiazane-z-ai-9239952.html",
-      "title": "Mniej niż 10 proc. banków w Europie gotowych na nowe zagrożenia związane z AI",
-      "content_html": "",
-      "date_published": "2026-12-07T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/w-ue-umarl-wlasnie-pomysl-ktory-mogl-zrewolucjonizowac-finanse-9239946.html",
       "url": "https://www.bankier.pl/wiadomosc/w-ue-umarl-wlasnie-pomysl-ktory-mogl-zrewolucjonizowac-finanse-9239946.html",
       "title": "W UE umarł właśnie pomysł, który mógł zrewolucjonizować finanse",
+      "content_html": "",
+      "date_published": "2026-12-07T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/ppk-czy-oki-dlaczego-tych-dwoch-sposobow-nie-warto-traktowac-jak-konkurentow-9239938.html",
+      "url": "https://www.bankier.pl/wiadomosc/ppk-czy-oki-dlaczego-tych-dwoch-sposobow-nie-warto-traktowac-jak-konkurentow-9239938.html",
+      "title": "PPK czy OKI? Dlaczego tych dwóch sposobów nie warto traktować jak konkurentów",
       "content_html": "",
       "date_published": "2026-12-07T06:00:00+01:00",
       "source": "Bankier.pl"
@@ -93,6 +165,30 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://www.bankier.pl/wiadomosc/kontrola-przed-wylotem-z-warszawy-cudzoziemcy-zaplacili-tysiace-zlotych-kar-9239951.html",
+      "url": "https://www.bankier.pl/wiadomosc/kontrola-przed-wylotem-z-warszawy-cudzoziemcy-zaplacili-tysiace-zlotych-kar-9239951.html",
+      "title": "Kontrola przed wylotem z Warszawy. Cudzoziemcy zapłacili tysiące złotych kar",
+      "content_html": "",
+      "date_published": "2026-12-07T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/zjawisko-crime-as-a-service-zagraza-europie-sluzby-ostrzegaja-przed-nowa-metoda-9239953.html",
+      "url": "https://www.bankier.pl/wiadomosc/zjawisko-crime-as-a-service-zagraza-europie-sluzby-ostrzegaja-przed-nowa-metoda-9239953.html",
+      "title": "Zjawisko „crime as a service” zagraża Europie. Służby ostrzegają przed nową metodą",
+      "content_html": "",
+      "date_published": "2026-12-07T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/mniej-niz-10-proc-bankow-w-europie-gotowych-na-nowe-zagrozenia-zwiazane-z-ai-9239952.html",
+      "url": "https://www.bankier.pl/wiadomosc/mniej-niz-10-proc-bankow-w-europie-gotowych-na-nowe-zagrozenia-zwiazane-z-ai-9239952.html",
+      "title": "Mniej niż 10 proc. banków w Europie gotowych na nowe zagrożenia związane z AI",
+      "content_html": "",
+      "date_published": "2026-12-07T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/prawie-polowa-polakow-wierzy-w-druga-kadencje-karola-nawrockiego-9239950.html",
       "url": "https://www.bankier.pl/wiadomosc/prawie-polowa-polakow-wierzy-w-druga-kadencje-karola-nawrockiego-9239950.html",
       "title": "SONDAŻ Prawie połowa Polaków wierzy w drugą kadencję Karola Nawrockiego",
@@ -109,52 +205,20 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/amerykanski-samolot-rzadowy-wyladowal-w-moskwie-9239958.html",
-      "url": "https://www.bankier.pl/wiadomosc/amerykanski-samolot-rzadowy-wyladowal-w-moskwie-9239958.html",
-      "title": "REUTERS Amerykański samolot rządowy wylądował w Moskwie",
-      "content_html": "",
-      "date_published": "2026-12-06T22:00:00+01:00",
-      "source": "Bankier.pl"
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/czesc-amerykanskich-gield-przechodzi-od-niedzieli-na-handel-w-systemie-235",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/czesc-amerykanskich-gield-przechodzi-od-niedzieli-na-handel-w-systemie-235",
+      "title": "Część amerykańskich giełd przechodzi od niedzieli na handel w systemie 23/5",
+      "content_html": "Niedziela jest kamieniem milowym na amerykańskim rynku akcji, ponieważ Nasdaq i NYSE Arca przechodzą tego dnia na handel 23/5 (23 godziny przez pięć dni w tygodniu), co przyspiesza przejście z tradycyjnych dziennych godzin handlowych na globalnie dostępny, niemal ciągły rynek - pisze CNBC.\n\nNasdaq i NYSE Arca (skrót od Archipelago Exchange, na której handluje się akcjami i opcjami) rozpoczną handel 23/5 w tę niedzielę o 21:00 czasu wschodniego. Jak pisze CNBC, ten krok przyspiesza odejście od tradycyjnych godzin handlu dziennego na rzecz globalnie dostępnego, niemal ciągłego rynku.\n\nTradycyjnie giełdy amerykańskie otwarte były od 9:30 do 16:00 czasu wschodniego, z ograniczonymi oknami handlu przedsesyjnego i po zamknięciu sesji. Przejście na handel 23 godziny przez pięć dni w tygodniu znacznie wydłuża te okna, dodając sesję nocną od 21:00 do 4:00 czasu wschodniego.\n\nHandel zostanie wstrzymany tylko na jedną godzinę w ciągu dnia, od 20:00 do 21:00 czasu wschodniego, z powodu prac konserwacyjnych.\n\n„Konsumenci coraz częściej oczekują dostępu na żądanie. Można zamówić coś na Amazonie o północy, natychmiast wysłać pieniądze lub uzyskać dostęp do niemal każdej innej usługi cyfrowej w razie potrzeby, a mimo to rynki finansowe nadal działają w bardziej ograniczonych godzinach. Amerykańskie akcje zaczynają nadrabiać zaległości” - napisał Michael Cyprys, analityk Morgan Stanley.\n\nZmiana ta odzwierciedla presję ze strony całodobowego rynku kryptowalut oraz długoterminowy potencjał tokenizowanych papierów wartościowych.\n\n„Kryptowaluty znormalizowały całodobowy dostęp, kontrakty futures są już przedmiotem obrotu niemal przez całą dobę w ciągu tygodnia, a nowsze produkty (np. kontrakty futures na czas nieokreślony, rynki predykcyjne i tokenizowane akcje) są coraz częściej budowane w oparciu o stały dostęp” – napisał Michael Cyprys.\n\n„Brokerzy systematycznie rozszerzają również ofertę nocnego obrotu akcjami za pośrednictwem platform pozagiełdowych. W tym kontekście ograniczanie dostępu do giełdy głównie do godzin amerykańskich wydaje się coraz bardziej przestarzałe w przypadku klasy aktywów z globalną bazą inwestorów” - dodał.\n\nJak pisze CNBC, nowy harmonogram powinien dać inwestorom więcej możliwości reagowania na wydarzenia wpływające na rynek, takie jak najnowsze wiadomości, wyniki spółek i wydarzenia geopolityczne, bez czekania na ponowne otwarcie tradycyjnego rynku amerykańskiego. Teoretycznie mogłoby to poszerzyć bazę inwestorów na akcje amerykańskie.\n\nW ocenie analityków, dłuższy handel wcale jednak nie gwarantuje głębszych i bardziej efektywnych rynków.\n\nAnalityk ClearStreet, Owen Lau, powiedział, że płynność nocna prawdopodobnie pozostanie niższa niż w standardowych godzinach handlu, co może skutkować większymi spreadami i dużymi wahaniami cen przy stosunkowo niewielkich wolumenach.\n\nDodał również, że oferta jest skierowana głównie do inwestorów detalicznych, a większa aktywność inwestorów instytucjonalnych może zająć trochę czasu, biorąc pod uwagę wymogi operacyjne i kadrowe związane z całodobowym obrotem.\n\nOstatecznie sukces 23/5 zależeć będzie od tego, czy giełdom uda się przyciągnąć znaczącą płynność i poszerzyć bazę klientów.\n\n„Kluczowe kwestie, na które zwróciłbym uwagę, to płynność, liczba akcji, którymi obracają w ciągu godziny, oraz to, kim są klienci, którzy faktycznie handlują tymi akcjami” – powiedział Owen Lau, cytowany przez CNBC.\n\n„To może być jeden z pierwszych kroków w kierunku rozszerzenia ich możliwości” - dodał. (PAP Biznes)",
+      "date_published": "2026-12-06T21:56:00+01:00",
+      "source": "PAP Biznes"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/nie-mamy-innego-wyjscia-ajzenkot-decyduje-sie-na-rzad-nadzwyczajny-w-izraelu-9239959.html",
-      "url": "https://www.bankier.pl/wiadomosc/nie-mamy-innego-wyjscia-ajzenkot-decyduje-sie-na-rzad-nadzwyczajny-w-izraelu-9239959.html",
-      "title": "„Nie mamy innego wyjścia”. Ajzenkot decyduje się na rząd nadzwyczajny w Izraelu",
-      "content_html": "",
-      "date_published": "2026-12-06T21:53:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/nowy-bilans-operacji-usa-na-karaibach-zginelo-juz-248-osob-9239960.html",
-      "url": "https://www.bankier.pl/wiadomosc/nowy-bilans-operacji-usa-na-karaibach-zginelo-juz-248-osob-9239960.html",
-      "title": "NARKOTYKI Nowy bilans operacji USA na Karaibach. Zginęło już 248 osób",
-      "content_html": "",
-      "date_published": "2026-12-06T21:46:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/ekstremalne-zjawiska-pogodowe-beda-w-tym-roku-kosztowac-europe-112-mld-euro-9239929.html",
-      "url": "https://www.bankier.pl/wiadomosc/ekstremalne-zjawiska-pogodowe-beda-w-tym-roku-kosztowac-europe-112-mld-euro-9239929.html",
-      "title": "Ekstremalne zjawiska pogodowe będą w tym roku kosztować Europę 112 mld euro",
-      "content_html": "",
-      "date_published": "2026-12-06T21:07:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/trump-dostal-dywan-oto-najciekawsze-podarunki-dla-prezydenta-trumpa-9239956.html",
-      "url": "https://www.bankier.pl/wiadomosc/trump-dostal-dywan-oto-najciekawsze-podarunki-dla-prezydenta-trumpa-9239956.html",
-      "title": "Trump dostał... dywan. Oto najciekawsze podarunki dla prezydenta USA",
-      "content_html": "",
-      "date_published": "2026-12-06T21:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/wyciekly-dane-pol-miliona-osob-cyberatak-sparalizowal-700-salonow-fryzjerskich-9239957.html",
-      "url": "https://www.bankier.pl/wiadomosc/wyciekly-dane-pol-miliona-osob-cyberatak-sparalizowal-700-salonow-fryzjerskich-9239957.html",
-      "title": "Wyciekły dane pół miliona osób. Cyberatak sparaliżował 700 salonów fryzjerskich",
-      "content_html": "",
-      "date_published": "2026-12-06T21:00:00+01:00",
-      "source": "Bankier.pl"
+      "id": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-sobota-niedziela-5-6-grudnia-0",
+      "url": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-sobota-niedziela-5-6-grudnia-0",
+      "title": "Skrót wiadomości: sobota-niedziela, 5-6 grudnia",
+      "content_html": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata z soboty i niedzieli, 5-6 grudnia.\n\nWIADOMOŚCI GOSPODARCZE KRAJ I ŚWIAT ----------------------------------\n\nPodczas przyszłotygodniowej wizyty w Chinach premier Donald Tusk będzie rozmawiał z władzami w Pekinie nt. możliwości zrównoważenia wymiany handlowej między Polską i całą UE a Chinami - podała kancelaria premiera. Deficyt Unii w handlu z Chinami wyniósł w ub.r. ponad 370 mld euro i nadal rośnie.\n\nNie zapadły żadne decyzje dotyczące ewentualnych zmian w strukturze właścicielskiej lub nadzorczej Polregio - poinformowało PAP Ministerstwo Aktywów Państwowych, które pośrednio nadzoruje tę spółkę. Resort zapewnił, że sytuacja spółki oraz perspektywy jej funkcjonowania są stabilne.\n\nOd stycznia do końca października 2026 r. 308 firm zwolniło grupowo 19,6 tys. pracowników. To o 5,5 tys. osób (21,8 proc.) mniej niż w tym samym okresie 2025 r. – poinformowało PAP ministerstwo pracy. Zamiar zwolnień grupowych najczęściej zgłaszały firmy z przetwórstwa przemysłowego.\n\nKurs bitcoina w sobotę rano spadł do 40.906,74 USD, po czym nieznacznie odbił i obecnie kosztuje 43.000 USD, po spadku o 11 proc. Jak pisze CNBC, kryptowaluta stoi w obliczu kryzysu egzystencjalnego z powodu zagrożenia złamania jego szyfrowania przez sztuczną inteligencję.\n\nOdkryte przez OpenAI i Anthropic podatności w systemach kryptograficznych chroniących internet nie stanowią natychmiastowego zagrożenia dla społeczeństwa - podały we wspólnym oświadczeniu obie firmy AI. Ponowiły jednak wezwanie do szybszego przejścia na silniejszy standard szyfrowania danych.\n\nKrajowa Izba Rozliczeniowa prowadzi analizy dotyczące wzbogacenia sieci międzybankowej o mechanizmy kryptografii postkwantowej - przekazał PAP wiceprezes KIR Robert Trętowski. Dodał, że Izba przygląda się również możliwościom zastosowania technologii kwantowych w przeciwdziałaniu praniu pieniędzy.\n\nIrlandia, która kieruje obecnie pracami legislacyjnymi w UE, zaproponowała w sobotę złagodzenie unijnych wymogów dotyczących emisji CO2 przez nowe samochody oraz rozszerzenie zasady „Made in Europe” na brytyjskie pojazdy elektryczne i komponenty pochodzące z Japonii i Korei Południowej.\n\nMinisterstwo sprawiedliwości USA nie dysponuje dowodami na złamanie prawa przez firmę Nvidia albo jej szefa Jensena Huanga - oświadczył w niedzielę prokurator generalny USA Todd Blanche. Dodał, że prowadzonych jest wiele dochodzeń dotyczących firm, którym Nvidia sprzedaje swoje produkty.\n\nOdsetek inwestorów spodziewających się w ciągu sześciu miesięcy trendu wzrostowego na GPW wzrósł o 1,1 pkt. proc. i wyniósł 39,1 proc. Odsetek respondentów oczekujących trendu spadkowego spadł o 4,9 pkt. proc. i wynosi 26,1 proc. - wynika z cotygodniowego sondażu Indeksu Nastrojów Inwestorów.\n\n43,4 proc. respondentów uważa, że Karol Nawrocki lepiej radzi sobie na stanowisku prezydenta niż Donald Tusk na stanowisku premiera; odwrotnego zdania jest 34,7 proc. badanych - wynika z sondażu pracowni United Surveys dla Wirtualnej Polski.\n\nPrezes PiS Jarosław Kaczyński zapowiedział w sobotę, że jego ugrupowanie wkrótce przedstawi projekt ustawy dotyczący likwidacji rad nadzorczych w spółkach samorządowych i państwowych.\n\nSzef MON Władysław Kosiniak-Kamysz poinformował w niedzielę, że para myśliwców z Malborka kolejny raz w ostatnich dniach przechwyciła rosyjski samolot rozpoznawczy Ił-20 nad Bałtykiem, tym razem ok. 20 km na północny zachód od Ustki. Dodał, że Rosjanie nie naruszyli polskiej strefy powietrznej.\n\nByły prezydent Andrzej Duda dołączył do Rady Programowej Rozwoju Plus byłego premiera Mateusza Morawieckiego. Na wspólnej konferencji Morawiecki i Duda zapowiedzieli wspólne stworzenie propozycji programowych na przyszłe wybory, których realizacja ma pozwolić na dalszy rozwój kraju.\n\nWYDARZENIA Z ZAGRANICY----------------------\n\nIrańskie siły zbrojne i media podały w sobotę sprzeczne informacje na temat przyczyn katastrofy amerykańskiego myśliwca F-16, który w piątek rozbił si",
+      "date_published": "2026-12-06T20:02:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/prokuratura-usa-broni-szefa-nvidii-nie-ma-dowodow-na-zlamanie-prawa-9239941.html",
@@ -163,6 +227,14 @@
       "content_html": "",
       "date_published": "2026-12-06T20:00:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/odsetek-bykow-na-gpw-wzrosl-do-391-proc-spadkow-oczekuje-261-proc-ini",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/odsetek-bykow-na-gpw-wzrosl-do-391-proc-spadkow-oczekuje-261-proc-ini",
+      "title": "Odsetek \"byków\" na GPW wzrósł do 39,1 proc., spadków oczekuje 26,1 proc. - INI",
+      "content_html": "Odsetek inwestorów spodziewających się w ciągu sześciu miesięcy trendu wzrostowego na GPW wzrósł o 1,1 pkt. proc. i wyniósł 39,1 proc. Odsetek respondentów oczekujących trendu spadkowego spadł o 4,9 pkt. proc. i wynosi 26,1 proc. - wynika z cotygodniowego sondażu Indeksu Nastrojów Inwestorów.\n\nPoniżej przedstawiono wyniki sondażu Indeksu Nastrojów Inwestorów (INI) za tydzień zakończony 3 grudnia.\n\nInwestorzy oczekują w ciągu najbliższych 6 miesięcy trendu:\n\n- wzrostowego (byki): 39,1 proc. (+1,1 pkt. proc.)\n\n- bocznego (neutralni): 34,8 proc. (+3,8 pkt. proc.)\n\n- spadkowego (niedźwiedzie): 26,1 proc. (-4,9 pkt. proc.)\n\nIndeks Nastrojów Inwestorów jest cotygodniowym badaniem prowadzonym przez Stowarzyszenie Inwestorów Indywidualnych. W badaniu bierze udział ponad 350 inwestorów tygodniowo. (PAP Biznes)",
+      "date_published": "2026-12-06T18:34:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/wronski-agencje-ratingowe-wierza-w-polska-gospodarke-ale-nie-w-konsensus-polityczny-9239891.html",
@@ -181,12 +253,28 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/kir-analizuje-mozliwosc-wzbogacenia-sieci-miedzybankowej-o-mechanizmy-kryptografii",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/kir-analizuje-mozliwosc-wzbogacenia-sieci-miedzybankowej-o-mechanizmy-kryptografii",
+      "title": "KIR analizuje możliwość wzbogacenia sieci międzybankowej o mechanizmy kryptografii postkwantowej",
+      "content_html": "KIR prowadzi analizy dotyczące wzbogacenia sieci międzybankowej o mechanizmy kryptografii postkwantowej - przekazał PAP wiceprezes KIR Robert Trętowski. Dodał, że Izba przygląda się również możliwościom zastosowania technologii kwantowych w przeciwdziałaniu praniu pieniędzy.\n\nW środę szereg amerykańskich agencji, w tym Agencja Bezpieczeństwa Narodowego (NSA), a także największe firmy z branży AI i cyberbezpieczeństwa wezwały do szybkiego przejścia do postkwantowych systemów szyfrowania, mających stanowić zabezpieczenie po wprowadzeniu do użytku komputerów kwantowych. Ostrzeżenie miało związek z nieujawnionym dotąd odkryciem matematycznym dokonanym za pomocą modeli AI.\n\nWiceprezes Krajowej Izby Rozliczeniowej odpowiedzialny za obszar rozwoju systemów i sektor publiczny Robert Trętowski poinformował PAP, że postęp w dziedzinie komputerów i technologii kwantowych stawia przed Izbą nowe wyzwania, a jednocześnie staje się impulsem do tworzenia innowacji.\n\n„W KIR przygotowania do tej transformacji koncentrujemy na trzech kierunkach: zabezpieczeniu infrastruktury sektora finansowego, budowaniu długofalowej odporności naszych usług oraz badaniu potencjału biznesowego rozwiązań kwantowych” - podkreślił.\n\nJak dodał, najważniejszym zadaniem pozostaje ochrona infrastruktury międzybankowej. Trętowski poinformował, że w KIR prowadzone są analizy dotyczące „wzbogacenia sieci międzybankowej o mechanizmy kryptografii postkwantowej”.\n\n„Jest to złożone przedsięwzięcie na szeroką skalę, które obejmuje kilkadziesiąt instytucji finansowych. Wdrożenie tak zaawansowanego projektu musi przebiegać etapami – harmonogram prac powinien wynikać przede wszystkim z priorytetów bezpieczeństwa oraz konieczności utrzymania ciągłości działania obecnych systemów” - wyjaśnił wiceprezes.\n\nPodkreślił, że KIR jednocześnie bada, jak rozwój technologii kwantowych wpłynie na usługi oferowane przez Izbę, ze szczególnym uwzględnieniem podpisu elektronicznego i wykorzystywanych w nim zabezpieczeń kryptograficznych.\n\n„Wczesna identyfikacja potencjalnych ryzyk umożliwia wpisanie ich w nasze strategie rozwoju technologicznego i właściwe dostosowanie systemów do nadchodzących standardów. Przyglądamy się także możliwościom zastosowania technologii kwantowych w przeciwdziałaniu praniu pieniędzy oraz identyfikowaniu nadużyć” - przekazał Trętowski.\n\nAmerykańska NSA ogłosiła w środę, że nieokreślone odkrycia, dokonane przez firmy AI, stanowią „poważne zagrożenie dla systemów kryptograficznych chroniących poufne informacje”. Agencja zastrzegła, że nie oznacza to jeszcze „bezpośredniego i powszechnego zagrożenia”. Największe firmy AI poparły stanowisko NSA, a przedsiębiorstwa wezwały do pilnego wdrożenia zaawansowanych form szyfrowania.\n\nRzecznik Komisji Europejskiej Thomas Regnier powiedział, że KE podziela obawy dotyczące możliwości złamania obecnie stosowanych metod szyfrowania danych w związku z rozwojem sztucznej inteligencji i komputerów kwantowych. Zapewnił, że UE chce do końca 2030 r. zabezpieczyć przed tego rodzaju zagrożeniami swoje najbardziej wrażliwe systemy, w tym infrastrukturę krytyczną.\n\nKE uzgodniła już z państwami członkowskimi harmonogram, zgodnie z którym nowe zabezpieczenia mają zostać wdrożone w sektorach wysokiego ryzyka do końca 2030 r., a w pozostałych – do 2035 r.\n\nMinisterstwo Cyfryzacji wydało w czwartek rekomendację wprowadzającą „Krajowy plan migracji do kryptografii postkwantowej”. Wicepremier i minister cyfryzacji Krzysztof Gawkowski podkreślił, że dokument wyznacza konkretne zadania dla administracji oraz podmiotów Krajowego Systemu Cyberbezpieczeństwa.\n\nPostkwantowy system kryptograficzny to system, który jest odporny zarówno na ataki adwersarzy korzystających z klasycznych komputerów, jak i komputerów kwantowych. Obecnie komputery kwantowe - zdaniem ekspertów - nie mają wystarczającej mocy, aby stanowić zagrożenie dla kryptografii, ale w dłuższej perspektywie sytuacja może ulec zmianie.\n\nKIR, czyli Krajowa Izba Rozliczeniowa, została powołana w 199",
+      "date_published": "2026-12-06T14:51:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/od-polowy-marca-bezplatny-przejazd-autostrada-a4-miedzy-krakowem-i-katowicami-9239930.html",
       "url": "https://www.bankier.pl/wiadomosc/od-polowy-marca-bezplatny-przejazd-autostrada-a4-miedzy-krakowem-i-katowicami-9239930.html",
       "title": "Koniec opłat na A4 Kraków-Katowice. Kierowcy zaoszczędzą 72 złote",
       "content_html": "",
       "date_published": "2026-12-06T14:50:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/od-polowy-marca-bezplatny-przejazd-autostrada-a4-miedzy-krakowem-i-katowicami",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/od-polowy-marca-bezplatny-przejazd-autostrada-a4-miedzy-krakowem-i-katowicami",
+      "title": "Od połowy marca bezpłatny przejazd autostradą A4 między Krakowem i Katowicami",
+      "content_html": "16 marca 2027 r. zniesiona zostanie opłata za przejazd autostradą A4, między Krakowem a Katowicami. Jest to efekt przejęcia koncesji przez GDDKiA od spółki Stalexport Autostrada Małopolska. Ciężarówki będą rozliczne w systemie e-TOLL, natomiast kierowcy aut i motocykli przejadą całą A4 bez opłat.\n\nMinister infrastruktury Dariusz Klimczak przypomniał w niedzielę na briefingu w podkrakowskich Balicach, że pozostało 100 dni do zakończenia koncesji na ok. 60 km odcinku A4 między Krakowem a Katowicami.\n\n\"Za 100 dni, 16 marca 2027 roku kończy się pewna era na polskich drogach. 16 marca skończy się era płatnej A4. Równo 100 dni od dzisiaj jest do momentu, kiedy wygasa umowa z koncesjonariuszem\" - powiedział Klimczak.\n\nJak mówił, za 100 dni państwo polskie, czyli Generalna Dyrekcja Dróg Krajowych i Autostrad (GDDKiA) przejmie odpowiedzialność, zarządzanie, utrzymanie, za ten kilkudziesięciokilometrowy odcinek drogi. Zapewnił, że GDDKiA jest do tego gotowa.\n\nWedług zapowiedzi ministra, o liczbie dni pozostałych do końca koncesji informować będą specjalne tablice, które zostaną zamontowane na trasie, a o północy z 15 na 16 marca podniesione zostaną szlabany na A4. Od tego momentu samochody osobowe i motocykle będą bezpłatnie korzystać z odcinka drogi. Klimczak zauważył, że wiele osób każdego dnia jeździ trasą w celach zawodowych. Kierowca samochodu osobowego musi zapłacić 36 zł za pokonanie odcinka drogi w jedną stronę. W obie strony to kwota 72 zł.\n\n\"Ale to też bardzo dobra wiadomość dla przedsiębiorców, dla tych którzy realizują transporty ciężarówkami, bo różnica między opłatą dzisiaj, a od 16 marca, będzie bardzo duża\" – dodał szef resortu infrastruktury.\n\nJak mówił Klimczak, GDDKiA przygotowuje się również do rozbudowy autostrady A4 Katowice-Kraków, tzn. poszerzenia jej o trzeci pas w związku z dużym natężeniem ruchu. Powstać mają też – jak zapowiedział minister – nowe obiekty inżynieryjne.\n\nWiceminister infrastruktury Stanisław Bukowiec doprecyzował, że podpisana już została umowa na przygotowanie dokumentacji dot. poszerzenia o trzeci pas 24-kilometrowego odcinka między Dulową a Balicami. W najbliższym czasie – jak poinformował wiceminister - będzie podpisana umowa na 16-kilometrowy fragment między Brzęczkowicami a Byczyną; środowy odcinek, między Byczyną a Dulową, będzie – jak zauważył Bukowiec – po poszerzeniu stanowił element łączący obwodnice Chrzanowa i Trzebini.\n\nBukowiec podkreślił, że po przejęciu odcinka koncesyjnego państwo rozpocznie procedurę związaną z wyłonieniem firmy, która zdemontuje bramki na A4 w Balicach i przed Katowicami.\n\nSpółka Stalexport Autostrada Małopolska przesłała również w niedzielę PAP oświadczenie, w którym poinformowała, że od 16 marca zarządzanie trasą przejmie GDDKiA.\n\n„Przez blisko trzy dekady autostrada A4 Katowice–Kraków była przedmiotem wspólnego projektu, którego efekty wykraczają poza sam okres obowiązywania koncesji. Dziś priorytetem jest odpowiedzialne zamknięcie tego etapu i przekazanie infrastruktury stronie publicznej. Ten proces prowadzony jest w duchu wzajemnego poszanowania, dialogu i partnerskiej współpracy z GDDKiA” – przekazała spółka i podkreśliła, że najważniejsze jest dla niej, aby autostrada nadal dobrze służyła kierowcom, mieszkańcom regionu i polskiej gospodarce.\n\nW listopadzie Stalexport Autostrada Małopolska informowała o zwolnieniach grupowych w związku z wygaśnięciem umowy koncesyjnej; mają one objąć wszystkich pracowników poza członkami zarządu. W spółce pracują 53 osoby.\n\nW III kwartale 2026 r. odcinkiem autostrady A4 Katowice-Kraków przejeżdżało średnio ok. 56,1 tys. pojazdów dziennie. Dotychczas w 2026 r. rekordowy był 14 sierpnia, kiedy tym odcinkiem przejechało 64 766 pojazdów.\n\nGDDKiA krytykowała podwyżki cen za przejazd, które wprowadzał koncesjonariusz. Wskazywała, że uderzają one w kierowców, a także mogą prowadzić do przenoszenia części ruchu na drogi lokalne, negatywnie wpływając na bezpieczeństwo ruchu drogowego.\n\nUdzielenie 30-letniej koncesji w 1997 r. ",
+      "date_published": "2026-12-06T14:49:00+01:00",
+      "source": "PAP Biznes"
     }
   ]
 }
