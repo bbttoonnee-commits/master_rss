@@ -5,6 +5,14 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/dm-bdm-obnizyl-cene-docelowa-akcji-zue-do-132-zl-9240706.html",
+      "url": "https://www.bankier.pl/wiadomosc/dm-bdm-obnizyl-cene-docelowa-akcji-zue-do-132-zl-9240706.html",
+      "title": "DM BDM obniżył cenę docelową akcji ZUE do 13,2 zł",
+      "content_html": "Analitycy DM BDM, w raporcie z 9 grudnia, obniżyli cenę docelową akcji spółki ZUE do 13,2 zł z 13,5 zł poprzednio, podtrzymując rekomendację \"kupuj\".",
+      "date_published": "2026-12-09T14:15:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/pepco-group-z-optymizmem-patrzy-na-kolejne-miesiace-chce-dalej-zwiekszac-lfl-wywiad_rf5vk2mh-9240703.html",
       "url": "https://www.bankier.pl/wiadomosc/pepco-group-z-optymizmem-patrzy-na-kolejne-miesiace-chce-dalej-zwiekszac-lfl-wywiad_rf5vk2mh-9240703.html",
       "title": "Pepco Group z optymizmem patrzy na kolejne miesiące, chce dalej zwiększać LFL",
@@ -199,8 +207,8 @@
     {
       "id": "https://www.bankier.pl/wiadomosc/mkis-o-systemie-kaucyjnym-male-sklepy-moga-stracic-nawet-30-proc-obrotow-9240653.html",
       "url": "https://www.bankier.pl/wiadomosc/mkis-o-systemie-kaucyjnym-male-sklepy-moga-stracic-nawet-30-proc-obrotow-9240653.html",
-      "title": "MKiŚ o systemie kaucyjnym: Małe sklepy mogą stracić nawet 30 proc. obrotów",
-      "content_html": "Nieprzystąpienie do systemu kaucyjnego może skutkować spadkiem obrotów sklepu nawet o 30 proc. - wynika z szacunków branżowych, przywołanych przez resort klimatu.",
+      "title": "MKiŚ o systemie kaucyjnym: Małe sklepy mogą stracić nawet 30 proc. obrotów Nieprzystąpienie do systemu kaucyjnego może skutkować spadkiem obrotów sklepu nawet o 30 proc. - wynika z szacunków branżowych, przywołanych przez resort klimatu.",
+      "content_html": "",
       "date_published": "2026-12-09T12:33:00+01:00",
       "source": "Bankier.pl"
     },
@@ -232,7 +240,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-na-przetargu-sprzedalo-obligacje-za-120-mld-zl-przy-popycie-235-mld-zl-0",
       "url": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-na-przetargu-sprzedalo-obligacje-za-120-mld-zl-przy-popycie-235-mld-zl-0",
       "title": "MF na przetargu sprzedało obligacje za 12,0 mld zł przy popycie 23,5 mld zł (opis)",
-      "content_html": "Ministerstwo Finansów na przetargu sprzedało sześć serii obligacji (OK0129, PS1031, NZ0332, DS1034, DS0436 i WS0437) za 12.028,8 mln zł, przy popycie na poziomie 23.466,8 mln zł - podał resort finansó",
+      "content_html": "Ministerstwo Finansów na przetargu sprzedało sześć serii obligacji (OK0129, PS1031, NZ0332, DS1034, DS0436 i WS0437) za 12.028,8 mln zł, przy popycie na poziomie 23.466,8 mln zł - podał resort finansów w komunikacie.\n\nResort finansów zapowiadał podaż papierów na aukcji na poziomie 8-12 mld zł.",
       "date_published": "2026-12-09T11:37:00+01:00",
       "source": "PAP Biznes"
     },
@@ -240,7 +248,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-na-przetargu-sprzedalo-obligacje-za-120-mld-zl-przy-popycie-235-mld-zl",
       "url": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-na-przetargu-sprzedalo-obligacje-za-120-mld-zl-przy-popycie-235-mld-zl",
       "title": "MF na przetargu sprzedało obligacje za 12,0 mld zł przy popycie 23,5 mld zł",
-      "content_html": "Ministerstwo Finansów na przetargu sprzedało sześć serii obligacji (OK0129, PS1031, NZ0332, DS1034, DS0436 i WS0437) za 12.028,8 mln zł, przy popycie na poziomie 23.466,8 mln zł - podał resort finansó",
+      "content_html": "Ministerstwo Finansów na przetargu sprzedało sześć serii obligacji (OK0129, PS1031, NZ0332, DS1034, DS0436 i WS0437) za 12.028,8 mln zł, przy popycie na poziomie 23.466,8 mln zł - podał resort finansów w komunikacie.\n\nResort finansów zapowiadał wcześniej podaż papierów na aukcji na poziomie 8-12 mld zł.",
       "date_published": "2026-12-09T11:33:00+01:00",
       "source": "PAP Biznes"
     },
@@ -248,7 +256,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/gospodarka/w-grudniu-jedynie-w-branzy-tsl-przewaga-nastrojow-pozytywnych-nad-negatywnymi",
       "url": "https://biznes.pap.pl/wiadomosci/gospodarka/w-grudniu-jedynie-w-branzy-tsl-przewaga-nastrojow-pozytywnych-nad-negatywnymi",
       "title": "W grudniu jedynie w branży TSL przewaga nastrojów pozytywnych nad negatywnymi - PIE",
-      "content_html": "W grudniu 2026 r. jedynie w branży transportu, spedycji i logistyki (TSL) odnotowano przewagę nastrojów pozytywnych nad negatywnymi. Wskaźnik Miesięcznego Indeksu Koniunktury (MIK) dla tej branży wyni",
+      "content_html": "W grudniu 2026 r. jedynie w branży transportu, spedycji i logistyki (TSL) odnotowano przewagę nastrojów pozytywnych nad negatywnymi. Wskaźnik Miesięcznego Indeksu Koniunktury (MIK) dla tej branży wyniósł 100,1 pkt., po spadku o 11,1 pkt. mdm, największym spośród analizowanych sektorów - podaje PIE.\n\nW grudniu firmy z branży TSL najrzadziej spośród wszystkich sektorów deklarowały plany redukcji zatrudnienia (4 proc.).\n\nPoniżej poziomu neutralnego znalazły się natomiast produkcja (99,4 pkt., wzrost o 4,0 pkt. mdm), budownictwo (96,7 pkt., spadek o 7,0 pkt. mdm), handel (96,3 pkt., wzrost o 2,0 pkt. mdm) oraz usługi (93,2 pkt., spadek o 8,7 pkt. mdm).\n\nW sektorze produkcyjnym odnotowano najwyższy odsetek firm planujących podwyżki wynagrodzeń (28 proc.) oraz prowadzących inwestycje (42 proc.). Jednocześnie 20 proc. przedsiębiorstw z tej branży oceniło swoje moce produkcyjne jako zbyt duże, co również było najwyższym wynikiem spośród analizowanych sektorów.\n\nW budownictwie największy odsetek firm deklarował plany zwiększenia zatrudnienia (13 proc.). Jednocześnie 54 proc. przedsiębiorstw wskazywało na brak potrzeby inwestowania.\n\nW handlu 60 proc. firm deklarowało posiadanie płynności finansowej na okres dłuższy niż trzy miesiące, co było najwyższym odsetkiem spośród analizowanych branż. Sektor ten odnotował również największą poprawę wskaźnika MIK w ujęciu rocznym, o 6,9 pkt.\n\nNajniższy poziom MIK odnotowano w usługach, gdzie wskaźnik wyniósł 93,2 pkt. W tej branży odnotowano także najniższy odsetek przedsiębiorstw deklarujących wzrost sprzedaży (9 proc.). (PAP Biznes)",
       "date_published": "2026-12-09T11:32:00+01:00",
       "source": "PAP Biznes"
     },
@@ -256,7 +264,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/wydawcy-internetowi/sad-ue-potwierdzil-zakaz-wykorzystywania-przez-mete-danych",
       "url": "https://biznes.pap.pl/wiadomosci/wydawcy-internetowi/sad-ue-potwierdzil-zakaz-wykorzystywania-przez-mete-danych",
       "title": "Sąd UE potwierdził zakaz wykorzystywania przez Metę danych użytkowników do reklam bez ich zgody",
-      "content_html": "Sąd UE potwierdził w środę, że europejskie organy ochrony danych miały prawo zakazać koncernowi Meta wykorzystywania danych użytkowników Facebooka i Instagrama do personalizacji reklam.",
+      "content_html": "Sąd UE potwierdził w środę, że europejskie organy ochrony danych miały prawo zakazać koncernowi Meta wykorzystywania danych użytkowników Facebooka i Instagrama do personalizacji reklam.\n\nChodzi o reklamy wyświetlane użytkownikom na podstawie informacji o ich zachowaniach w internecie, w tym historii wyszukiwania czy dotychczasowych reakcji na reklamy.\n\nMeta początkowo twierdziła, że ma prawo wykorzystywać te dane do celów reklamowych, bo użytkownicy zaakceptowali takie warunki, zakładając konta na Facebooku czy Instagramie. W grudniu 2022 r. irlandzki organ ochrony danych osobowych (Meta ma europejską siedzibę w Irlandii) nakazał jednak koncernowi zmianę praktyk, uznając, że naruszają one unijne przepisy.\n\nW odpowiedzi, w kwietniu 2023 r. Meta zmieniła uzasadnienie swoich działań, argumentując, że wykorzystywanie danych użytkowników do personalizacji reklam jest niezbędne do realizacji interesów biznesowych firmy.\n\nSprawą z kolei zajął się norweski urząd danych osobowych, który uznał, że koncern nadal narusza przepisy. Wprowadził więc tymczasowy zakaz takich praktyk w Norwegii, a następnie zwrócił się o interwencję do Europejskiej Rady Ochrony Danych (EROD), zrzeszającej krajowe urzędy ochrony danych osobowych i czuwającej nad przestrzeganiem RODO.\n\nW październiku 2023 r. Rada nakazała irlandzkiemu urzędowi ochrony danych zakazanie Mecie wykorzystywania danych użytkowników do personalizacji reklam bez ich zgody. Zakaz miał obowiązywać we wszystkich krajach UE oraz w Norwegii, Islandii i Liechtensteinie.\n\nW środę Sąd oddalił skargę koncernu. Uznał, że personalizacja reklam nie jest niezbędna do funkcjonowania Facebooka i Instagrama, a zatem samo zawarcie umowy z użytkownikiem nie daje Mecie prawa do wykorzystywania jego danych w tym celu.\n\nSąd odrzucił też argument, że takie działania są uzasadnione interesami biznesowymi koncernu. Jak podkreślił, Meta nie wykazała, że nie może realizować tych interesów w sposób, który nie ingeruje w prywatność użytkowników.\n\nSąd dodał też, że użytkownicy Facebooka i Instagrama nie mieli podstaw, by spodziewać się, że ich dane będą wykorzystywane do dopasowywania reklam bez ich zgody. Zwrócił też uwagę na to, że Meta masowo gromadziła dane internautów, żeby monitorować ich zachowania.\n\nZdaniem Sądu europejskie organy ochrony danych miały podstawy do pilnej interwencji, ponieważ naruszenia dotyczyły milionów osób i trwały przez wiele miesięcy mimo upływu terminu wyznaczonego Mecie na zmianę jej praktyk.\n\nSąd potwierdził również, że Europejska Rada Ochrony Danych miała prawo nakazać wprowadzenie zakazu nie tylko w Norwegii, ale także we wszystkich pozostałych państwach Europejskiego Obszaru Gospodarczego.",
       "date_published": "2026-12-09T11:24:00+01:00",
       "source": "PAP Biznes"
     },
@@ -325,18 +333,10 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/dzien-na-gpw-srodowa-sesja-raczej-bez-rozstrzygniec-rynek-czeka-na-decyzje-fed",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/dzien-na-gpw-srodowa-sesja-raczej-bez-rozstrzygniec-rynek-czeka-na-decyzje-fed",
-      "title": "DZIEŃ NA GPW: Środowa sesja raczej bez rozstrzygnięć, rynek czeka na decyzję Fed",
-      "content_html": "Środowa sesja na GPW może upłynąć pod znakiem wyczekiwania na przekaz ze strony amerykańskiej Rezerwy Federalnej. Analitycy oceniają, że więcej rozstrzygnięć przyniesie czwartkowa sesja.",
-      "date_published": "2026-12-09T08:39:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-w-azji-na-gieldach-indeksy-przewaznie-spadaja-1",
       "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-w-azji-na-gieldach-indeksy-przewaznie-spadaja-1",
       "title": "DZIEŃ NA RYNKACH: W Azji na giełdach indeksy przeważnie spadają",
-      "content_html": "Na giełdach w Azji indeksy przeważnie spadają. Inwestorzy czekają na ogłoszenie decyzji monetarnej Fed. Gracze są ostrożni w handlu AI przed danymi finansowymi Nvidii Corp. Na rynku walutowym USD jest",
+      "content_html": "Na giełdach w Azji indeksy przeważnie spadają. Inwestorzy czekają na ogłoszenie decyzji monetarnej Fed. Gracze są ostrożni w handlu AI przed danymi finansowymi Nvidii Corp. Na rynku walutowym USD jest stabilny do euro. Bitcoin jest po ok. 47.500 USD. Złoto zwyżkuje o 0,6 proc. - informują maklerzy.\n\nW Japonii Nikkei 225 zniżkował o 1,10 proc. Topix był niżej o 0,57 proc.\n\nW Chinach SCI stracił 0,12 proc., a CSI 300 spadł o 0,45 proc.\n\nW Hongkongu Hang Seng jest niżej o 0,60 proc.\n\nW Korei Południowej KOSPI spadł o 1,27 proc.\n\nW Indiach Sensex 30 zwyżkuje o 0,24 proc.\n\nIndeks PSEi na Filipinach poszedł w górę o 0,97 proc.\n\nW Dżakarcie wskaźnik Jakarta Comp zniżkuje o 1,56 proc.\n\nRegionalny indeks MSCI dla Azji i Pacyfiku spadł o 0,9 proc.\n\nNa giełdach w Azji indeksy głównie spadają podczas środowego handlu.\n\nInwestorzy czekają na ogłoszenie decyzji Fed ws. polityki pieniężnej.\n\nGracze są też ostrożni w handlu AI przed ogłoszeniem z opóźnieniem danych kwartalnych przez spółkę Nvidia Corp.\n\nNvidia stara się dotrzymać wyznaczonego na środę terminu publikacji sprawozdania finansowego po tym, jak w ub. tygodniu opóźniła podanie wyników z powodu obaw o \"istotne słabości z zakresie kontroli wewnętrznej.\n\nW środę w centrum uwagi rynków finansowych będzie szczególnie decyzja amerykańskiej Rezerwy Federalnej ws. polityki monetarnej, a według CME FedWatch, inwestorzy w przeważającej mierze wyceniają podwyżkę stóp procentowych o ćwierć punktu procentowego na zakończenie dwudniowego posiedzenia Fed, co podniosłoby stopę referencyjną do przedziału od 4,00 proc. do 4,25 proc.\n\nAnalitycy informują, że podwyżka stóp procentowych w USA o ćwierć pkt. procentowego jest już w pełni wyceniona, a gracze będę teraz szukać wskazówek, jak agresywnie Fed może jeszcze podwyższyć koszty pożyczek na początku 2027 r. W centrum uwagi pozostanie więc konferencja prasowa prezesa Fed Kevina Warsha.\n\nObok Fed, w środę o stopach procentowych zadecyduje Kanada, a w czwartek Szwajcaria i Turcja.\n\nW środę bank centralny Nowej Zelandii (RBNZ) zdecydował o podwyżce stóp procentowych o 25 pb. do 3,00 proc., zgodnie z oczekiwaniami analityków ankietowanych przez agencję Bloomberg.\n\nRBNZ podał, że prawdopodobnie konieczne będą dalsze podwyżki kosztu pieniądza.\n\nTymczasem w USA Izba Reprezentantów zagłosuje w środę nad prowizorium budżetowym w ramach próby uniknięcia shutdownu - zapowiedział we wtorek przewodniczący Izby Mike Johnson.\n\nSukces głosowania da szansę na uniknięcie paraliżu budżetowego, który nastąpi, jeśli Kongres nie uchwali nowego budżetu do końca tygodnia.\n\nJohnson powiedział, Izba zagłosuje nad \"czystym\" przedłużeniem tymczasowego budżetu do 19 marca oraz dwoma całorocznymi ustawami budżetowymi dotyczącymi budowy obiektów wojskowych i resortu spraw weteranów.\n\nProjekt nie zawiera żądanych przez Demokratów zapisów o wstrzymaniu wydatków na ofensywne operacje przeciwko Iranowi.\n\nJohnson powiedział, że spodziewa się poparcia ze strony polityków obydwu partii i osiągnięcia dwóch trzecich głosów, by ustawę przegłosować w przyspieszonym trybie.\n\nNa rynku walutowym japoński jen kosztuje 160,97 za 1 USD, niżej o 0,1 proc.\n\nBitcoin kosztuje 47.450 USD za token, bez zmian.\n\nRentowność 10-letnich UST wynosi 5,00 proc., w dół o 3 pb.\n\nZłoto jest wyceniane w transakcjach spot po 3.783 USD za uncję, wyżej o 0,6 proc.\n\nW Europie kontrakty na Stoxx 50 rosną o 0,19 proc., na FTSE 100 zwyżkują o 0,43 proc., na CAC 40 idą wyżej o 0,37 proc., a na DAX rosną o 0,44 proc.\n\nGiełdy w Europie zniżkowały na koniec wtorkowej sesji.\n\nNa zamknięciu sesji indeks Euro Stoxx 50 stracił 0,23 proc., niemiecki DAX zniżkował o 0,16 proc., francuski CAC 40 poszedł w dół o 0,43 proc., a brytyjski FTSE spadł o 0,23 proc.\n\nBenchmarkowy indeks Stoxx Europe 600 zniżkował o 0,27 proc.\n\nKontrakty na indeksy w USA są w przedziale od -1,01 proc. do -0,41 proc.\n\nWe wtorek notowania na Wall Street zakończyły się wzrostami głównych indeksów, a Dow Jones przerwał serię trzech spadkowych sesji z rzędu.\n\nDo",
       "date_published": "2026-12-09T08:19:00+01:00",
       "source": "PAP Biznes"
     },
@@ -352,7 +352,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/firmy/po-interwencji-uokik-google-zwroci-klientom-ok-33-mln-zl-za-podnoszenie-oplat-dot",
       "url": "https://biznes.pap.pl/wiadomosci/firmy/po-interwencji-uokik-google-zwroci-klientom-ok-33-mln-zl-za-podnoszenie-oplat-dot",
       "title": "Po interwencji UOKiK Google zwróci klientom ok. 33 mln zł za podnoszenie opłat dot. YouTube",
-      "content_html": "Po interwencji Prezesa UOKiK Google zwróci klientom łącznie ok. 33 mln zł za podnoszenie opłat za YouTube Premium i YouTube Music Premium bez wyraźnej zgody użytkowników - podał UOKiK w komunikacie pr",
+      "content_html": "Po interwencji Prezesa UOKiK Google zwróci klientom łącznie ok. 33 mln zł za podnoszenie opłat za YouTube Premium i YouTube Music Premium bez wyraźnej zgody użytkowników - podał UOKiK w komunikacie prasowym.\n\nJak podano, podnosząc ceny subskrypcji, Google zastosował tzw. model opt-out – nie wymagał od konsumentów zgody na podwyżkę. Jeśli ktoś nie zrezygnował z subskrypcji, automatycznie i z góry pobierano z jego podpiętej karty płatniczej wyższą opłatę za kolejny okres.\n\n\"To konsument musiał więc podjąć działanie, aby nie płacić więcej. Tymczasem brak działania nie oznacza akceptacji\" - dodano.\n\nZ komunikatu wynika, że po interwencji Prezesa UOKiK Google stosuje obecnie model opt-in we wszystkich swoich usługach subskrypcyjnych w Polsce. Oznacza to, że przedłużenie subskrypcji po wyższej cenie wymaga wyraźnej zgody konsumenta. Jeśli jej nie udzieli, subskrypcja automatycznie wygaśnie, a z jego konta nie zostanie pobrana żadna opłata.\n\n\"Google już na etapie postępowania wyjaśniającego zmienił zasady podwyższania cen i zwróci konsumentom pieniądze. Takiego podejścia oczekujemy również od innych przedsiębiorców - szybkiej zmiany kwestionowanych praktyk i pełnego usunięcia ich skutków\" - powiedział, cytowany w komunikacie prasowym, prezes UOKiK Tomasz Chróstny.\n\nZwrot pieniędzy dostaną zarówno obecni, jak i byli subskrybenci YouTube Premium i YouTube Music Premium. Google zwróci użytkownikom różnicę między opłatą sprzed podwyżki a wyższą opłatą pobieraną bez ich zgody. Zwrot obejmie pełny okres pobierania wyższych opłat – od 1 listopada 2023 r. do dnia rezygnacji z subskrypcji lub wprowadzenia kolejnej podwyżki, już na nowych zasadach. (PAP Biznes)",
       "date_published": "2026-12-09T08:14:00+01:00",
       "source": "PAP Biznes"
     },
@@ -368,7 +368,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/firmy/polski-rynek-mieszkaniowy-nie-potrzebuje-kolejnego-programu-doplat-do-kredytow",
       "url": "https://biznes.pap.pl/wiadomosci/firmy/polski-rynek-mieszkaniowy-nie-potrzebuje-kolejnego-programu-doplat-do-kredytow",
       "title": "Polski rynek mieszkaniowy nie potrzebuje kolejnego programu dopłat do kredytów - AMRON (opinia)",
-      "content_html": "Ożywienie akcji kredytowej i transakcji mieszkaniowych w latach 2025-2026 bez nowego programu dopłat pokazuje, że polski rynek mieszkaniowy nie potrzebuje obecnie kolejnego masowego programu stymulują",
+      "content_html": "Ożywienie akcji kredytowej i transakcji mieszkaniowych w latach 2025-2026 bez nowego programu dopłat pokazuje, że polski rynek mieszkaniowy nie potrzebuje obecnie kolejnego masowego programu stymulującego popyt - wynika z analizy Centrum AMRON.\n\nZdaniem analityków państwo powinno skoncentrować się na usuwaniu barier podażowych i wsparciu osób mających trudności ze zgromadzeniem wkładu własnego.\n\nW analizie \"Czy Polacy potrzebują kolejnego programu mieszkaniowego? Lekcje z RnS, MdM i BK2%\" Centrum AMRON zbadało wpływ trzech programów wsparcia zakupu mieszkań na rynek nieruchomości w latach 2006-2026: \"Rodzina na Swoim\", \"Mieszkanie dla Młodych\" oraz \"Bezpieczny Kredyt 2%\".\n\nAutorzy wskazują, że programy dopłat do kredytów mieszkaniowych mogą prowadzić do gwałtownego wzrostu popytu, na który podaż mieszkań nie jest w stanie odpowiedzieć w krótkim okresie. Proces inwestycyjny w budownictwie wielorodzinnym trwa bowiem zazwyczaj 2-3 lata.\n\nWedług analizy szczególnie silny wpływ na rynek miał uruchomiony w lipcu 2023 r. program \"Bezpieczny Kredyt 2%\". W czwartym kwartale 2023 r. banki udzieliły blisko 69 tys. kredytów mieszkaniowych, z czego prawie dwie trzecie stanowiły kredyty z dopłatą.\n\nPo zakończeniu programu nastąpił gwałtowny spadek akcji kredytowej. W drugim kwartale 2024 r. liczba udzielonych kredytów zmniejszyła się do około 45 tys., czyli o niemal jedną trzecią wobec poprzedniego kwartału.\n\nW ocenie AMRON wcześniejsze programy wsparcia miały łagodniejszy wpływ na rynek. W przypadku programu \"Rodzina na Swoim” zakończenie naboru wywołało jedynie niewielkie osłabienie akcji kredytowej. Z kolei wygaszenie programu \"Mieszkanie dla Młodych\" w 2018 r. nie spowodowało wyraźnego załamania liczby udzielanych kredytów, ponieważ lukę po dopłatach wypełnił popyt komercyjny.\n\nAutorzy analizy wskazują, że limity cenowe stosowane w poprzednich programach ograniczały przenoszenie wartości dopłat na ceny mieszkań. Ich brak w programie BK2% sprzyjał natomiast szybkiemu wzrostowi cen ofertowych i transakcyjnych.\n\nWedług AMRON programy polegające na nagłym uruchamianiu i wygaszaniu dopłat zaburzają przewidywalność rynku, utrudniają deweloperom planowanie inwestycji oraz skłaniają kupujących do przyspieszania decyzji zakupowych.\n\nZdaniem analityków trwała poprawa dostępności mieszkań, wymaga przede wszystkim zwiększenia podaży poprzez uwolnienie gruntów pod zabudowę, usprawnienie procedur planistycznych oraz rozwój długofalowych programów budownictwa czynszowego i społecznego.\n\nOceniają, że ewentualne wsparcie państwa powinno być kierowane przede wszystkim do gospodarstw domowych napotykających barierę wkładu własnego, zamiast przyjmować formę kolejnego masowego programu dopłat do kredytów.\n\nAutorzy zastrzegają jednocześnie, że zmiany na rynku mieszkaniowym w ostatnich dwóch dekadach były wynikiem nie tylko programów wsparcia, lecz także zmian stóp procentowych, regulacji nadzorczych oraz zewnętrznych wstrząsów gospodarczych, w tym pandemii i wojny w Ukrainie. (PAP Biznes)",
       "date_published": "2026-12-09T08:00:00+01:00",
       "source": "PAP Biznes"
     },
@@ -376,7 +376,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/rynki/najwazniejsze-indeksy-gieldowe-w-azji-860",
       "url": "https://biznes.pap.pl/wiadomosci/rynki/najwazniejsze-indeksy-gieldowe-w-azji-860",
       "title": "Najważniejsze indeksy giełdowe w Azji",
-      "content_html": "Poniżej aktualne indeksy wybranych giełd w Azji:",
+      "content_html": "Poniżej aktualne indeksy wybranych giełd w Azji:\n\nIndeks Nikkei 225 zamyka się o 7.30 czasu polskiego, KOSPI o 7.05, Shanghai Composite Index o 8.00, Hang Seng o 09.00, a Sensex o 11.45.",
       "date_published": "2026-12-09T07:59:00+01:00",
       "source": "PAP Biznes"
     },
@@ -658,30 +658,6 @@
       "title": "Konsolidacja daje spółkom telekomunikacyjnym większą przestrzeń do inwestycji; Grupa Orange stawia m.in. na AI Konsolidacja rynku telekomunikacyjnego daje możliwość do zwiększania skali inwestycji, a ukryty potencjał branży w następnej dekadzie kryje się w sztucznej inteligencji, satelitach i cyberbezpieczeństwie - poinformowała PAP Biznes prezeska Grupy Orange, Christel Heydemann.",
       "content_html": "",
       "date_published": "2026-12-08T14:40:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/play-zdecydowal-o-przedterminowym-wykupie-wszystkich-wyemitowanych-obligacji-serii-b-9240423.html",
-      "url": "https://www.bankier.pl/wiadomosc/play-zdecydowal-o-przedterminowym-wykupie-wszystkich-wyemitowanych-obligacji-serii-b-9240423.html",
-      "title": "Play zdecydował o przedterminowym wykupie wszystkich wyemitowanych obligacji serii B Zarząd Play zdecydował o przedterminowym wykupie wszystkich wyemitowanych obligacji serii B o łącznej wartości nominalnej 500 mln zł - poinformowała spółka w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-08T14:30:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/polska-napisze-globalne-zasady-dla-ai-razem-z-chinami-tusk-ujawnia-szczegoly-z-pekinu-9240421.html",
-      "url": "https://www.bankier.pl/wiadomosc/polska-napisze-globalne-zasady-dla-ai-razem-z-chinami-tusk-ujawnia-szczegoly-z-pekinu-9240421.html",
-      "title": "Polska napisze globalne zasady dla AI razem z Chinami? Tusk ujawnia szczegóły z Pekinu Władze Chin wyraziły zainteresowanie uczestniczeniem w projekcie globalnego systemu bezpieczeństwa sztucznej inteligencji, którą proponuje Polska - poinformował premier Donald Tusk na konferencji prasowej w Pekinie, po spotkaniach z przywódcami Chińskiej Republiki Ludowej.",
-      "content_html": "",
-      "date_published": "2026-12-08T14:20:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/interwencja-sluzb-i-pern-co-ze-stabilnoscia-kluczowej-infrastruktury-9240434.html",
-      "url": "https://www.bankier.pl/wiadomosc/interwencja-sluzb-i-pern-co-ze-stabilnoscia-kluczowej-infrastruktury-9240434.html",
-      "title": "Wyciek z rurociągu na Mazowszu. PERM: Wstrzymano tłoczenie We wtorek wykryto wyciek z rurociągu paliwowego w okolicach miejscowości Grądy (woj. mazowieckie), w rejonie prac budowlanych prowadzonych przez zewnętrzną firmę - poinformował PERN w komunikacie na swojej stronie internetowej. PERN wstrzymał tłoczenie do Mościsk.",
-      "content_html": "",
-      "date_published": "2026-12-08T14:14:00+01:00",
       "source": "Bankier.pl"
     }
   ]
