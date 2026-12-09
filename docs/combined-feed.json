@@ -5,14 +5,6 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/29-mld-zl-wplywow-i-4-mld-zl-wydatkow-z-funduszu-kolejowego-w-2026-r-bgk",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/29-mld-zl-wplywow-i-4-mld-zl-wydatkow-z-funduszu-kolejowego-w-2026-r-bgk",
-      "title": "2,9 mld zł wpływów i 4 mld zł wydatków z Funduszu Kolejowego w 2026 r. - BGK",
-      "content_html": "W 2026 r. wpływy Funduszu Kolejowego planowane są na 2,9 mld zł, a wydatki 4,0 mld zł - wynika ze zmiany planu finansowego funduszu, opublikowanej na stronie Banku Gospodarstwa Krajowego.\n\n\"Na wniosek Ministra Infrastruktury z 26 listopada 2026 r., do Planu finansowego Funduszu Kolejowego na 2026 rok, wprowadza się Zmianę nr 2 (...) W Zmianie nr 2 ujęto wykonanie za okres od stycznia do 26 listopada 2026 r.\" - napisał BGK.\n\nPo zmianie planowane wpływy funduszu w 2026 r. planuje się w łącznej kwocie ok 2.915 mln zł, w tym blisko 2.684 mln zł zasilenia z tytułu opłaty paliwowej, blisko 239 mln odsetek od środków FK minus prawie 27 mln zł przychodów z obligacji skarbowych przekazanych przez MF oraz ponad 19 mln zł innych wpływów.\n\n\"W Planie finansowym Funduszu Kolejowego na 2027 r. ujęte zostały prognozowane zasilenia z tytułu opłaty paliwowej w wysokości 19,45 proc. łącznych wpływów z opłaty paliwowej, przekazywanych do BGK przez Krajową Administrację Skarbową na podstawie przepisów Ustawy z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym\" - napisano.\n\nWydatki ze środków funduszu w 2026 r. zaplanowano na łączną kwotę 4.013 mln zł, w tym: 1.332 mln zł na przygotowanie i realizacja inwestycji; 110 mln zł na finansowanie lub współfinansowanie przez samorządy województw zadań w zakresie zakupu, modernizacji oraz napraw pojazdów kolejowych przeznaczonych do przewozów pasażerskich, 2.303 mln zł na finansowanie wydatków bieżących PKP PLK związanych z zadaniami zarządcy infrastruktury kolejowej; 200 mln zł na inwestycje kapitałowe realizowane przez PKP PLK; 65,5 mln zł na środki przeznaczone na wsparcie zadań zarządców infrastruktury kolejowej i 2,6 mln zł na wydatki z tytułu wynagrodzenia prowizyjnego za obsługę funduszu. (PAP Biznes)",
-      "date_published": "2026-12-09T17:48:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/po-sesji-11-xii-z-listy-uczestnikow-wig-i-wig-poland-zostana-wykreslone-akcje-spolki-remak-gpw-benchmark-9240772.html",
       "url": "https://www.bankier.pl/wiadomosc/po-sesji-11-xii-z-listy-uczestnikow-wig-i-wig-poland-zostana-wykreslone-akcje-spolki-remak-gpw-benchmark-9240772.html",
       "title": "Po sesji 11 XII z listy uczestników WIG i WIG-Poland zostaną wykreślone akcje spółki Remak - GPW Benchmark",
@@ -253,6 +245,14 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/gtc-zawiadomilo-prokurature-o-podejrzeniu-popelnienia-przestepstw-dot-nabycia",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/gtc-zawiadomilo-prokurature-o-podejrzeniu-popelnienia-przestepstw-dot-nabycia",
+      "title": "GTC zawiadomiło prokuraturę o podejrzeniu popełnienia przestępstw dot. nabycia niemieckich aktywów",
+      "content_html": "Globe Trade Centre złożyła do prokuratury regionalnej w Warszawie zawiadomienie o podejrzeniu popełnienia przestępstw na szkodę spółki w związku z nieprawidłowościami i nadużyciami dotyczącymi nabycia aktywów w Niemczech - podało GTC w komunikacie.\n\nNieprawidłowości te zidentyfikowano w toku wewnętrznego dochodzenia prowadzonego przy wsparciu zewnętrznych doradców prawnych i śledczych.\n\nWskazano, że zawiadomienie dotyczy działań osób pełniących w okresie objętym zawiadomieniem funkcje w organach spółki.(PAP Biznes)",
+      "date_published": "2026-12-09T15:20:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/answear-ma-umowe-z-element-logic-poland-dot-wdrozenia-systemu-intralogistycznego-9240728.html",
       "url": "https://www.bankier.pl/wiadomosc/answear-ma-umowe-z-element-logic-poland-dot-wdrozenia-systemu-intralogistycznego-9240728.html",
       "title": "Answear ma umowę z Element Logic Poland dot. wdrożenia systemu intralogistycznego Answear zawarł umowę z Element Logic Poland dotyczącą wdrożenia kompleksowego systemu intralogistycznego w centrum logistycznym w Kokotowie pod Krakowem - podał Answear w komunikacie.",
@@ -325,12 +325,44 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/brak-udzialu-w-systemie-kaucyjnym-moze-obnizyc-obroty-sklepu-nawet-o-30-proc",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/brak-udzialu-w-systemie-kaucyjnym-moze-obnizyc-obroty-sklepu-nawet-o-30-proc",
+      "title": "Brak udziału w systemie kaucyjnym może obniżyć obroty sklepu nawet o 30 proc.",
+      "content_html": "Nieprzystąpienie do systemu kaucyjnego może skutkować spadkiem obrotów sklepu nawet o 30 proc. - wynika z szacunków branżowych, przywołanych przez resort klimatu.\n\nMKiŚ powołując się na szacunki branżowe, podaje, że udział w systemie kaucyjnym może mieć szczególne znaczenie dla małych placówek handlowych, zwłaszcza na terenach wiejskich i w mniejszych miejscowościach.\n\nPodano, że rozwój sieci punktów zwrotu opakowań może też ograniczać odpływ klientów do większych placówek handlowych, a także zmniejszać konieczność dodatkowych dojazdów mieszkańców w celu oddania opakowań objętych kaucją.\n\nObecnie w Polsce działa ponad 64 tys. punktów zwrotu opakowań, z czego niemal 31,5 tys. funkcjonuje w małych sklepach. (PAP Biznes)",
+      "date_published": "2026-12-09T12:33:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/polacy-pozyczaja-coraz-wiecej-poza-bankami-wartosc-kredytow-konsumenckich-przebije-50-mld-zl-9240635.html",
       "url": "https://www.bankier.pl/wiadomosc/polacy-pozyczaja-coraz-wiecej-poza-bankami-wartosc-kredytow-konsumenckich-przebije-50-mld-zl-9240635.html",
       "title": "Polacy pożyczają coraz więcej poza bankami. Wartość kredytów konsumenckich przebije 50 mld zł Wartość umów o kredyt konsumencki zawartych przez instytucje pożyczkowe w 2026 r. przekroczy 50 mld zł wobec 47,4 mld zł w 2025 r. - poinformowała w środę dyrektor Departamentu Instytucji Pożyczkowych Urzędu Komisji Nadzoru Finansowego Agnieszka Kowalska.",
       "content_html": "",
       "date_published": "2026-12-09T12:00:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gry-i-technologie/instytut-lacznosci-pib-oraz-pl-ai-podpisaly-list-intencyjny-dot",
+      "url": "https://biznes.pap.pl/wiadomosci/gry-i-technologie/instytut-lacznosci-pib-oraz-pl-ai-podpisaly-list-intencyjny-dot",
+      "title": "Instytut Łączności– PIB oraz PL AI podpisały list intencyjny dot. współpracy przy projekcie PL AI",
+      "content_html": "Polskie konsorcjum, któremu przewodzi DL Invest Group, przygotowuje projekt suwerennej infrastruktury AI/HPC w Polsce w związku z europejską inicjatywą EuroHPC AI Gigafactory - podano w komunikacie prasowym. Instytut Łączności– Państwowy Instytut Badawczy oraz PL AI– Polskie Konsorcjum Infrastruktury Cyfrowej AI podpisały list intencyjny określający ramy współpracy przy projekcie PL AI.\n\nProjekt PL AI zakłada etapową budowę w Polsce wielkoskalowej infrastruktury obliczeniowej AI/HPC: orientacyjnie od ok. 30 MW mocy IT i co najmniej 25 tys. GPU (ekwiwalent H100) w pierwszej fazie do co najmniej 120 MW i 75 tys. GPU. Zaangażowanie Instytutu może objąć m.in. założenia i architekturę sieci, odporność i redundancję połączeń, bezpieczeństwo transmisji danych oraz interoperacyjność i standardy techniczne. Każde konkretne działanie będzie wymagało odrębnej umowy.\n\nPodano, że Instytut Łączności zadeklarował gotowość do wspierania konsorcjum jako niezależny partner merytoryczny, w szczególności w zakresie łączności dla infrastruktury AI/HPC.\n\n\"Budując PL AI – polskie konsorcjum infrastruktury cyfrowej AI, któremu przewodzi DL Invest Group – chcemy stworzyć w Polsce suwerenną platformę obliczeniową rozwijającą kompetencje i praktyczne doświadczenie w obszarze sztucznej inteligencji. Zależy nam na trwałym ekosystemie współpracy z nauką i instytucjami publicznymi. Instytut Łączności wnosi do tego projektu wiedzę ekspercką i wsparcie merytoryczne, istotne dla rozwoju infrastruktury oraz polskich kompetencji w zakresie jej zarządzania i wykorzystania\" - powiedział cytowany w komunikacie prasowym Dominik Leszczyński, prezes zarządu DL Invest Group.\n\nDodał, że dostęp do krajowych mocy obliczeniowych i umiejętność ich efektywnego używania mają obecnie zasadnicze znaczenie dla adopcji AI w Polsce i konkurencyjności polskiej gospodarki.\n\nPL AI – Polskie Konsorcjum Infrastruktury Cyfrowej AI to inicjatywa ukierunkowana na rozwój w Polsce bezpiecznej, suwerennej i skalowalnej infrastruktury obliczeniowej AI/HPC dla nauki, administracji publicznej, gospodarki i europejskiego ekosystemu innowacji. Liderem konsorcjum i projektu jest DL Invest Group.\n\nDL Invest Group to polska, prywatna grupa inwestycyjna rozwijająca nieruchomości komercyjne, infrastrukturę przemysłową i cyfrową. (PAP Biznes)",
+      "date_published": "2026-12-09T11:48:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-na-przetargu-sprzedalo-obligacje-za-120-mld-zl-przy-popycie-235-mld-zl-0",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-na-przetargu-sprzedalo-obligacje-za-120-mld-zl-przy-popycie-235-mld-zl-0",
+      "title": "MF na przetargu sprzedało obligacje za 12,0 mld zł przy popycie 23,5 mld zł (opis)",
+      "content_html": "Ministerstwo Finansów na przetargu sprzedało sześć serii obligacji (OK0129, PS1031, NZ0332, DS1034, DS0436 i WS0437) za 12.028,8 mln zł, przy popycie na poziomie 23.466,8 mln zł - podał resort finansów w komunikacie.\n\nResort finansów zapowiadał podaż papierów na aukcji na poziomie 8-12 mld zł.",
+      "date_published": "2026-12-09T11:37:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-na-przetargu-sprzedalo-obligacje-za-120-mld-zl-przy-popycie-235-mld-zl",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-na-przetargu-sprzedalo-obligacje-za-120-mld-zl-przy-popycie-235-mld-zl",
+      "title": "MF na przetargu sprzedało obligacje za 12,0 mld zł przy popycie 23,5 mld zł",
+      "content_html": "Ministerstwo Finansów na przetargu sprzedało sześć serii obligacji (OK0129, PS1031, NZ0332, DS1034, DS0436 i WS0437) za 12.028,8 mln zł, przy popycie na poziomie 23.466,8 mln zł - podał resort finansów w komunikacie.\n\nResort finansów zapowiadał wcześniej podaż papierów na aukcji na poziomie 8-12 mld zł.",
+      "date_published": "2026-12-09T11:33:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://biznes.pap.pl/wiadomosci/gospodarka/w-grudniu-jedynie-w-branzy-tsl-przewaga-nastrojow-pozytywnych-nad-negatywnymi",
@@ -413,17 +445,17 @@
       "source": "PAP Biznes"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/orlen-komentuje-incydent-lopaty-na-morskiej-farmie-w-holandii-co-dalej-z-76-wiatrakami-na-baltyku-9240616.html",
-      "url": "https://www.bankier.pl/wiadomosc/orlen-komentuje-incydent-lopaty-na-morskiej-farmie-w-holandii-co-dalej-z-76-wiatrakami-na-baltyku-9240616.html",
-      "title": "Orlen komentuje \"incydent łopaty\" na morskiej farmie. Co dalej z 76 wiatrakami na Bałtyku? Grupa Orlen odniosła się do awarii morskiej turbiny wiatrowej u wybrzeży Holandii, w której pękła 115-metrowa łopata wirnika. Ponieważ na polskiej farmie Baltic Power zainstalowano dokładnie 76 maszyn tego samego modelu, zapytaliśmy koncern o bezpieczeństwo urządzeń, ewentualne kontrole oraz wpływ zdarzenia na harmonogram inwestycji. \"Dotychczasowe ustalenia nie wskazują, aby problem dotyczył również turbin zainstalowanych na farmie Baltic Power\" - informuje polski koncern.",
+      "id": "https://www.bankier.pl/wiadomosc/dom-development-wprowadzil-do-sprzedazy-w-warszawie-140-mieszkan-9240608.html",
+      "url": "https://www.bankier.pl/wiadomosc/dom-development-wprowadzil-do-sprzedazy-w-warszawie-140-mieszkan-9240608.html",
+      "title": "Dom Development wprowadził do sprzedaży w Warszawie 140 mieszkań Dom Development wprowadził do sprzedaży 140 mieszkań i 8 lokali usługowych w 12. etapie Dzielnicy Mieszkaniowej Metro Zachód na warszawskim Bemowie - podał deweloper w komunikacie prasowym.",
       "content_html": "",
       "date_published": "2026-12-09T10:25:00+01:00",
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/dom-development-wprowadzil-do-sprzedazy-w-warszawie-140-mieszkan-9240608.html",
-      "url": "https://www.bankier.pl/wiadomosc/dom-development-wprowadzil-do-sprzedazy-w-warszawie-140-mieszkan-9240608.html",
-      "title": "Dom Development wprowadził do sprzedaży w Warszawie 140 mieszkań Dom Development wprowadził do sprzedaży 140 mieszkań i 8 lokali usługowych w 12. etapie Dzielnicy Mieszkaniowej Metro Zachód na warszawskim Bemowie - podał deweloper w komunikacie prasowym.",
+      "id": "https://www.bankier.pl/wiadomosc/orlen-komentuje-incydent-lopaty-na-morskiej-farmie-w-holandii-co-dalej-z-76-wiatrakami-na-baltyku-9240616.html",
+      "url": "https://www.bankier.pl/wiadomosc/orlen-komentuje-incydent-lopaty-na-morskiej-farmie-w-holandii-co-dalej-z-76-wiatrakami-na-baltyku-9240616.html",
+      "title": "Orlen komentuje \"incydent łopaty\" na morskiej farmie. Co dalej z 76 wiatrakami na Bałtyku? Grupa Orlen odniosła się do awarii morskiej turbiny wiatrowej u wybrzeży Holandii, w której pękła 115-metrowa łopata wirnika. Ponieważ na polskiej farmie Baltic Power zainstalowano dokładnie 76 maszyn tego samego modelu, zapytaliśmy koncern o bezpieczeństwo urządzeń, ewentualne kontrole oraz wpływ zdarzenia na harmonogram inwestycji. \"Dotychczasowe ustalenia nie wskazują, aby problem dotyczył również turbin zainstalowanych na farmie Baltic Power\" - informuje polski koncern.",
       "content_html": "",
       "date_published": "2026-12-09T10:25:00+01:00",
       "source": "Bankier.pl"
@@ -549,6 +581,14 @@
       "source": "PAP Biznes"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-w-azji-na-gieldach-indeksy-przewaznie-spadaja-1",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-w-azji-na-gieldach-indeksy-przewaznie-spadaja-1",
+      "title": "DZIEŃ NA RYNKACH: W Azji na giełdach indeksy przeważnie spadają",
+      "content_html": "Na giełdach w Azji indeksy przeważnie spadają. Inwestorzy czekają na ogłoszenie decyzji monetarnej Fed. Gracze są ostrożni w handlu AI przed danymi finansowymi Nvidii Corp. Na rynku walutowym USD jest stabilny do euro. Bitcoin jest po ok. 47.500 USD. Złoto zwyżkuje o 0,6 proc. - informują maklerzy.\n\nW Japonii Nikkei 225 zniżkował o 1,10 proc. Topix był niżej o 0,57 proc.\n\nW Chinach SCI stracił 0,12 proc., a CSI 300 spadł o 0,45 proc.\n\nW Hongkongu Hang Seng jest niżej o 0,60 proc.\n\nW Korei Południowej KOSPI spadł o 1,27 proc.\n\nW Indiach Sensex 30 zwyżkuje o 0,24 proc.\n\nIndeks PSEi na Filipinach poszedł w górę o 0,97 proc.\n\nW Dżakarcie wskaźnik Jakarta Comp zniżkuje o 1,56 proc.\n\nRegionalny indeks MSCI dla Azji i Pacyfiku spadł o 0,9 proc.\n\nNa giełdach w Azji indeksy głównie spadają podczas środowego handlu.\n\nInwestorzy czekają na ogłoszenie decyzji Fed ws. polityki pieniężnej.\n\nGracze są też ostrożni w handlu AI przed ogłoszeniem z opóźnieniem danych kwartalnych przez spółkę Nvidia Corp.\n\nNvidia stara się dotrzymać wyznaczonego na środę terminu publikacji sprawozdania finansowego po tym, jak w ub. tygodniu opóźniła podanie wyników z powodu obaw o \"istotne słabości z zakresie kontroli wewnętrznej.\n\nW środę w centrum uwagi rynków finansowych będzie szczególnie decyzja amerykańskiej Rezerwy Federalnej ws. polityki monetarnej, a według CME FedWatch, inwestorzy w przeważającej mierze wyceniają podwyżkę stóp procentowych o ćwierć punktu procentowego na zakończenie dwudniowego posiedzenia Fed, co podniosłoby stopę referencyjną do przedziału od 4,00 proc. do 4,25 proc.\n\nAnalitycy informują, że podwyżka stóp procentowych w USA o ćwierć pkt. procentowego jest już w pełni wyceniona, a gracze będę teraz szukać wskazówek, jak agresywnie Fed może jeszcze podwyższyć koszty pożyczek na początku 2027 r. W centrum uwagi pozostanie więc konferencja prasowa prezesa Fed Kevina Warsha.\n\nObok Fed, w środę o stopach procentowych zadecyduje Kanada, a w czwartek Szwajcaria i Turcja.\n\nW środę bank centralny Nowej Zelandii (RBNZ) zdecydował o podwyżce stóp procentowych o 25 pb. do 3,00 proc., zgodnie z oczekiwaniami analityków ankietowanych przez agencję Bloomberg.\n\nRBNZ podał, że prawdopodobnie konieczne będą dalsze podwyżki kosztu pieniądza.\n\nTymczasem w USA Izba Reprezentantów zagłosuje w środę nad prowizorium budżetowym w ramach próby uniknięcia shutdownu - zapowiedział we wtorek przewodniczący Izby Mike Johnson.\n\nSukces głosowania da szansę na uniknięcie paraliżu budżetowego, który nastąpi, jeśli Kongres nie uchwali nowego budżetu do końca tygodnia.\n\nJohnson powiedział, Izba zagłosuje nad \"czystym\" przedłużeniem tymczasowego budżetu do 19 marca oraz dwoma całorocznymi ustawami budżetowymi dotyczącymi budowy obiektów wojskowych i resortu spraw weteranów.\n\nProjekt nie zawiera żądanych przez Demokratów zapisów o wstrzymaniu wydatków na ofensywne operacje przeciwko Iranowi.\n\nJohnson powiedział, że spodziewa się poparcia ze strony polityków obydwu partii i osiągnięcia dwóch trzecich głosów, by ustawę przegłosować w przyspieszonym trybie.\n\nNa rynku walutowym japoński jen kosztuje 160,97 za 1 USD, niżej o 0,1 proc.\n\nBitcoin kosztuje 47.450 USD za token, bez zmian.\n\nRentowność 10-letnich UST wynosi 5,00 proc., w dół o 3 pb.\n\nZłoto jest wyceniane w transakcjach spot po 3.783 USD za uncję, wyżej o 0,6 proc.\n\nW Europie kontrakty na Stoxx 50 rosną o 0,19 proc., na FTSE 100 zwyżkują o 0,43 proc., na CAC 40 idą wyżej o 0,37 proc., a na DAX rosną o 0,44 proc.\n\nGiełdy w Europie zniżkowały na koniec wtorkowej sesji.\n\nNa zamknięciu sesji indeks Euro Stoxx 50 stracił 0,23 proc., niemiecki DAX zniżkował o 0,16 proc., francuski CAC 40 poszedł w dół o 0,43 proc., a brytyjski FTSE spadł o 0,23 proc.\n\nBenchmarkowy indeks Stoxx Europe 600 zniżkował o 0,27 proc.\n\nKontrakty na indeksy w USA są w przedziale od -1,01 proc. do -0,41 proc.\n\nWe wtorek notowania na Wall Street zakończyły się wzrostami głównych indeksów, a Dow Jones przerwał serię trzech spadkowych sesji z rzędu.\n\nDo",
+      "date_published": "2026-12-09T08:19:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/korzystales-z-youtube-premium-google-musi-oddac-polakom-ok-33-mln-zl-9240581.html",
       "url": "https://www.bankier.pl/wiadomosc/korzystales-z-youtube-premium-google-musi-oddac-polakom-ok-33-mln-zl-9240581.html",
       "title": "UOKIK Korzystałeś z YouTube Premium? Google musi oddać Polakom ok. 33 mln zł Po interwencji Prezesa UOKiK Google zwróci klientom łącznie ok. 33 mln zł za podnoszenie opłat za YouTube Premium i YouTube Music Premium bez wyraźnej zgody użytkowników - podał UOKiK w komunikacie prasowym.",
@@ -642,14 +682,6 @@
       "title": "Cognor rozpoczyna proces budowy księgi popytu w ramach oferty nowych akcji emisji nr 16 Cognor rozpoczyna przyspieszony proces budowy księgi popytu na nie więcej niż 27.840.000 nowych akcji emisji nr 16 oraz nie więcej niż 13.920.000 posiadanych przez PS Holdco, jego głównego akcjonariusza - podała spółka w komunikacie.",
       "content_html": "",
       "date_published": "2026-12-08T18:50:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/sevenet-wyplaci-105-zl-dywidendy-na-akcje-9240496.html",
-      "url": "https://www.bankier.pl/wiadomosc/sevenet-wyplaci-105-zl-dywidendy-na-akcje-9240496.html",
-      "title": "Sevenet wypłaci 1,05 zł dywidendy na akcję Zwyczajne walne zgromadzenie spółki Sevenet zdecydowało, że z zysku za rok obrotowy 2025/2026 na dywidendę trafił łącznie 10,6 mln zł, co daje 1,05 zł dywidendy na akcję — poinformowała spółka w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-08T18:10:00+01:00",
       "source": "Bankier.pl"
     }
   ]
