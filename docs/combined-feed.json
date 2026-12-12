@@ -5,6 +5,14 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/nocne-eksplozje-w-zakladzie-zbrojeniowym-w-serbii-setki-rannych-w-szpitalach-9241402.html",
+      "url": "https://www.bankier.pl/wiadomosc/nocne-eksplozje-w-zakladzie-zbrojeniowym-w-serbii-setki-rannych-w-szpitalach-9241402.html",
+      "title": "Seria wybuchów w fabryce zbrojeniowej pod Belgradem. Co najmniej 11 ofiar śmiertelnych, ponad 1300 poszkodowanych i żałoba narodowa",
+      "content_html": "W wyniku eksplozji w fabryce produkującej materiały wybuchowe w miejscowości Baricz pod Belgradem zginęło co najmniej 11 osób, a 1772 trafiły do szpitali w związku z odniesionymi ranami - poinformował w sobotę premier Djuro Macut. W Serbii ogłoszono trzydniową żałobę narodową.",
+      "date_published": "2026-12-12T19:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/super-el-nino-paralizuje-usa-noaa-ostrzega-przed-fala-gwaltownych-burz-9241425.html",
       "url": "https://www.bankier.pl/wiadomosc/super-el-nino-paralizuje-usa-noaa-ostrzega-przed-fala-gwaltownych-burz-9241425.html",
       "title": "„Super El Nino” paraliżuje USA. NOAA ostrzega przed falą gwałtownych burz",
@@ -41,14 +49,6 @@
       "url": "https://www.bankier.pl/wiadomosc/belgia-bez-rzadu-i-z-gigantycznym-dlugiem-premier-podaje-sie-do-dymisji-9241421.html",
       "title": "Belgia bez rządu i z gigantycznym długiem. Premier podaje się do dymisji",
       "content_html": "Premier Belgii De Wever podał się do dymisji po fiasku negocjacji budżetowych. Król Filip przyjął rezygnację szefa rządu, co otwiera drogę do przedterminowych wyborów. Powodem kryzysu politycznego był spór o 10 miliardów euro oszczędności nakazanych przez Unię Europejską.",
-      "date_published": "2026-12-12T18:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/nocne-eksplozje-w-zakladzie-zbrojeniowym-w-serbii-setki-rannych-w-szpitalach-9241402.html",
-      "url": "https://www.bankier.pl/wiadomosc/nocne-eksplozje-w-zakladzie-zbrojeniowym-w-serbii-setki-rannych-w-szpitalach-9241402.html",
-      "title": "Seria wybuchów w fabryce zbrojeniowej pod Belgradem. Co najmniej 11 ofiar śmiertelnych, ponad 1300 poszkodowanych i żałoba narodowa",
-      "content_html": "Co najmniej 11 osób zginęło, a ponad 1000 zostało rannych po serii potężnych eksplozji w fabryce pod Belgradem. W serbskim regionie ogłoszono stan wyjątkowy i trzydniową żałobę narodową. Śledczy badają przyczyny tragicznego wybuchu, nie wykluczając hipotezy o sabotażu.",
       "date_published": "2026-12-12T18:00:00+01:00",
       "source": "Bankier.pl"
     },
@@ -264,7 +264,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/firmy/pkp-cargo-ma-decyzje-utk-ws-wykorzystania-zdolnosci-przepustowej-w-rozkladzie",
       "url": "https://biznes.pap.pl/wiadomosci/firmy/pkp-cargo-ma-decyzje-utk-ws-wykorzystania-zdolnosci-przepustowej-w-rozkladzie",
       "title": "PKP Cargo ma decyzję UTK ws. wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027",
-      "content_html": "PKP Cargo otrzymało decyzję Prezesa Urzędu Transportu Kolejowego dotyczącą wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027 - podała spółka w komunikacie.",
+      "content_html": "PKP Cargo otrzymało decyzję Prezesa Urzędu Transportu Kolejowego dotyczącą wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027 - podała spółka w komunikacie.\n\nJak podano, decyzja ma związek z nieosiągnięciem przez spółkę i PKP Polskie Linie Kolejowe porozumienia w zakresie wszystkich postanowień umowy o wykorzystanie zdolności przepustowej do przewozu osób i rzeczy w rozkładzie jazdy pociągów 2026/2027.\n\n\"Przedmiotem decyzji jest udostępnienie spółce przez PKP PLK infrastruktury kolejowej w celu wykorzystania przydzielonej zdolności przepustowej dla przejazdów pociągów, wykonywania manewrów, postoju pojazdów kolejowych oraz korzystania z obiektów infrastruktury usługowej w rozkładzie jazdy pociągów 2026/2027\" - napisano w komunikacie.\n\nDodatkowo PKP PLK udostępni spółce dane dotyczące planowego i zrealizowanego rozkładu jazdy pociągów oraz wykonanej pracy eksploatacyjnej przez pociągi spółki.\n\nSzacowana wartość zobowiązań PKP Cargo wobec PLK PKP w okresie obowiązywania decyzji wynosi łącznie 381,92 mln zł netto, tj. 469,76 mln zł brutto. (PAP Biznes)",
       "date_published": "2026-12-11T22:21:00+01:00",
       "source": "PAP Biznes"
     },
@@ -280,7 +280,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-na-wall-street-wzrosty-glownych-indeksow-mocno-znizkuje-ropa",
       "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-na-wall-street-wzrosty-glownych-indeksow-mocno-znizkuje-ropa",
       "title": "DZIEŃ NA RYNKACH: Na Wall Street wzrosty głównych indeksów; mocno zniżkuje ropa",
-      "content_html": "Piątkowa sesja na Wall Street przyniosła przewagę wzrostów głównych indeksów, a inwestorzy próbowali odrobić część strat po wyprzedaży podczas poprzedniej sesji. Mocno zniżkują ceny ropy.",
+      "content_html": "Piątkowa sesja na Wall Street przyniosła przewagę wzrostów głównych indeksów, a inwestorzy próbowali odrobić część strat po wyprzedaży podczas poprzedniej sesji. Mocno zniżkują ceny ropy.\n\nDow Jones Industrial na zamknięciu spadł o 0,31 proc. i wyniósł 48.993,88 pkt.\n\nS&P 500 na koniec dnia zyskał 0,28 proc. i wyniósł 7.066,17 pkt.\n\nNasdaq Composite zwyżkował o 1,09 proc. do 23.587,962 pkt.\n\nDzień wcześniej, w czwartek, wszystkie główne amerykańskie indeksy giełdowe odnotowały silne spadki. Dow Jones stracił blisko 1.600 pkt, czyli ponad 3 proc., notując najgorszą sesję od początku listopada. Nasdaq spadł o 3 proc., a S&P 500 zniżkował o 2,9 proc.\n\nW piątek mimo odbicia indeksów amerykańskich, obawy dotyczące finansowania rozwoju sztucznej inteligencji oraz perspektywa podwyżek stóp procentowych ograniczały apetyt inwestorów na ryzyko.\n\n\"To kwestia zadłużenia, która wynika z rozbudowy infrastruktury AI i centrów danych. Obawy te będą się utrzymywać. Mogą się zmaterializować albo okazać się przesadzone (...). Pozostaje nam czekać na rozwój sytuacji\" - powiedział Peter Cardillo, główny ekonomista rynkowy w Spartan Capital Securities.\n\nAkcje Micron Technology wzrosły 6,6 proc., podczas gdy Nvidia zyskała ok. 1,5 proc.\n\nSegment AI znalazł się dzień wcześniej pod presją po tym, jak wspierana przez Nvidię spółka Nscale wstrzymała budowę centrum danych powiązanego z Anthropic.\n\nProblemy Nvidii, wynikające z kontroli przestrzegania przez spółkę ograniczeń eksportowych przez amerykańskich ustawodawców po ujawnieniu informacji o relacjach prezesa Jensena Huanga, m.in. z Alice Huang, menedżerką sektora technologicznego podejrzewaną o powiązania z chińskim wywiadem, również nie pomagają w odbudowie zaufania inwestorów do sektora AI.\n\nMeta Platforms i Amazon zyskały w piątek odpowiednio 5,9 proc. i 1 proc. Akcje producenta serwerów Dell, postrzeganego jako beneficjent inwestycji w infrastrukturę AI, spadły ponad 9 proc.\n\nNajmocniej rosły akcje spółek z sektora dóbr konsumpcyjnych wyższego rzędu, częściowo równoważąc spadki w sektorze technologicznym.\n\nAirbnb i Roblox zyskały odpowiednio 3 proc. i 2,8 proc. po tym, jak JPMorgan podwyższył rekomendacje dla obu spółek do „przeważaj” z „neutralnie”.\n\nPrincipal Financial Group stracił ponad 8,6 proc. po tym, jak trwająca awaria systemów dostawcy usług emerytalnych ograniczyła dostęp do niektórych planów emerytalnych, skłaniając część pracodawców do wprowadzenia okresowych blokad operacji na tych rachunkach.\n\nW piątek gwałtownie spadły ceny ropy. Polityczne zmiany w Izraelu wzbudziły nadzieję na złagodzenie napięć w konflikcie z Iranem.\n\nSpadek cen ropy Brent pomógł złagodzić obawy inflacyjne, przyczyniając się do spadku rentowności amerykańskich obligacji skarbowych oraz osłabienia dolara. Przełożył się również na spadki akcji producentów energii i wzrosty notowań linii lotniczych.\n\nWśród spółek wchodzących w skład S&P 500 rosły akcje linii lotniczych United Airlines, które zwyżkowały o 10,8 proc., oraz Delta Air Lines, której akcje poszły w górę 6,8 proc.\n\nNa rynku ropy kontrakty na WTI na styczeń zniżkują o 5,95 proc. do 77,03 USD za baryłkę, a lutowe futures na Brent spadają o 6,18 proc. do 84,61 USD/b. (PAP Biznes)",
       "date_published": "2026-12-11T22:14:00+01:00",
       "source": "PAP Biznes"
     },
@@ -288,7 +288,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-piatek-11-grudnia-2100",
       "url": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-piatek-11-grudnia-2100",
       "title": "Skrót wiadomości - piątek, 11 grudnia, 21.00",
-      "content_html": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata.",
+      "content_html": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata.\n\nW listopadzie koniunktura w przemyśle przetwórczym uległa znacznemu pogorszeniu - podano w raporcie IRG SGH. W najbliższym czasie można spodziewać się dalszego, wyraźnego osłabienia aktywności ekonomicznej w tym sektorze.\n\nInflacja wg HICP we Francji w listopadzie wyniosła 3,1 proc. rdr wobec 3,7 proc. rdr miesiąc wcześniej - podało francuskie biuro statystyczne w końcowym wyliczeniu. Wstępnie szacowano 3,2 proc. rdr.\n\nProdukt Krajowy Brutto Wielkiej Brytanii w październiku pozostał bez zmian mdm, po +0,2 proc. miesiąc wcześniej - podano w wyliczeniu urzędu statystycznego.\n\nProdukcja przemysłowa w Wielkiej Brytanii wzrosła w październiku o 0,3 proc. mdm, poprzednio było +0,3 proc. - poinformował w komunikacie urząd statystyczny. Analitycy spodziewali się mdm 0,0 proc.\n\nDynamika wpływów do budżetu z podatków VAT i CIT jest bardzo dobra; wynika to z rosnącej gospodarki i pozwala z optymizmem patrzeć również na przyszły rok - ocenił wicepremier, minister finansów i gospodarki Andrzej Domański, w Programie I Polskiego Radia.\n\nSprzedaż obligacji detalicznych w listopadzie 2026 r. wyniosła 6.970,1 mln zł wobec 8.168,4 mln zł miesiąc wcześniej - podał resort finansów w komunikacie. Od początku roku sprzedaż papierów detalicznych wyniosła 79.814,76 mln zł, o 14,7 proc. więcej rdr.\n\nW 2027 r. minimalne i maksymalne wynagrodzenia pracowników samorządowych wzrosną o około 3 proc. - wynika z założeń projektu nowelizacji rozporządzenia ministerstwa pracy. Zmniejszona ma być za to liczba kategorii zaszeregowania.\n\nCD Projekt RED pokazał podczas gali The Game Awards w Los Angeles nowy filmowy zwiastun gry Wiedźmin 4, który przybliża główny wątek fabularny. Do obsady gry dołączyli Lady Gaga, Matthew Lewis i Travis Fimmel - poinformował deweloper gier w komunikacie prasowym.\n\nCD Projekt RED zapowiedział, że w 2027 roku na platformie Netflix zadebiutuje nowy serial animowany w formie antologii, \"Cyberpunk: Night City Stories\" - podała spółka w komunikacie prasowym.\n\nAkcjonariusze Kruka zdecydują w sprawie upoważnienia zarządu do nabywania akcji własnych łącznie za nie więcej niż 1 mld zł, przy cenie jednostkowej akcji nie wyższej niż 350 zł - poinformowała spółka w projektach uchwał NWZ zwołanego na 12 stycznia 2027 roku.\n\nZarząd KGHM zgodził się na zawarcie z Bankiem Gospodarstwa Krajowego umowy kredytu obrotowego do kwoty 450 mln USD - poinformował KGHM spółka w komunikacie.\n\nRyvu Therapeutics podpisał umowę o dofinansowanie z Polską Agencją Rozwoju Przedsiębiorczości projektu pod nazwą DUALIS - poinformowała spółka w komunikacie.\n\nPK Mil, w której Ponar Wadowice ma 51 proc. udziałów, podpisała porozumienie z holenderską firmą Van Halteren Technologies - podał PK Mile w komunikacie przesłanym PAP Biznes. Van Halteren ma przygotować symulatory przyspieszające i ułatwiające przygotowanie załóg armatohaubic Bogdana, których produkcja powinna ruszyć w Polsce w 2028 r.\n\nZarząd spółki Amica podjął uchwałę w sprawie emisji obligacji serii 012026 o maksymalnej łącznej wartości nominalnej do 40 mln zł - poinformowała spółka w komunikacie.\n\nAgencja Fitch Ratings umieściła długoterminowy rating podmiotu (IDR) spółki Globe Trade Centre na poziomie „B” na liście obserwacyjnej z perspektywą negatywną - poinformowała agencja w komunikacie.\n\nSignius, spółka która oferuje rozwiązania do zdalnego podpisywania, pieczętowania dokumentów oraz weryfikacji tożsamości, zadebiutuje na rynku NewConnect 18 grudnia - poinformowała GPW w uchwale.\n\nW wyniku nadzwyczajnej korekty portfeli po sesji w dniu 15 grudnia 2026 r. do indeksu WIG20 w miejsce spółki Żabka trafią akcje Benefit Systems - poinformowała GPW Benchmark w komunikacie.\n\nW piątek rano EUR/PLN testował poziom 4,49, jednak później złoty umocnił się. Rentowności krajowych obligacji spadały. Zdaniem ekonomistów, scenariuszem bazowym pozostaje atak EUR/PLN na 4,51. W przyszłym tygodniu inwestorzy będą śledzić m.in. posiedzenie EBC i sytuac",
       "date_published": "2026-12-11T21:02:00+01:00",
       "source": "PAP Biznes"
     },
@@ -298,14 +298,6 @@
       "title": "Trigon DM obniżył cenę docelową akcji Bioceltix do 105,5 zł Analitycy Trigon DM, w raporcie z 11 grudnia, obniżyli cenę docelową akcji Bioceltix do 105,5 zł z 110 zł z poprzednio i podtrzymali rekomendację \"kupuj\".",
       "content_html": "",
       "date_published": "2026-12-11T19:55:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/trigon-dm-wznowil-wydawanie-rekomendacji-dla-mirbudu-od-zalecenia-trzymaj-9241337.html",
-      "url": "https://www.bankier.pl/wiadomosc/trigon-dm-wznowil-wydawanie-rekomendacji-dla-mirbudu-od-zalecenia-trzymaj-9241337.html",
-      "title": "Trigon DM wznowił wydawanie rekomendacji dla Mirbudu od zalecenia \"trzymaj\" Analitycy Trigon DM, w raporcie z 11 grudnia, podwyższyli cenę docelową akcji Mirbudu do 15,5 zł z 13,5 zł podtrzymując dla nich zalecenie \"kupuj\".",
-      "content_html": "",
-      "date_published": "2026-12-11T19:10:00+01:00",
       "source": "Bankier.pl"
     }
   ]
