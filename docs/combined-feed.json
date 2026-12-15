@@ -5,12 +5,76 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1220",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1220",
+      "title": "Rentowności obligacji wybranych państw (tabela)",
+      "content_html": "Poniżej zestawienie rentowności obligacji wybranych państw. W tabeli kolejno rentowność aktualna, rentowność dzień wcześniej, pięć dni wcześniej, miesiąc wcześniej, trzy miesiące wcześniej i dwanaście miesięcy wcześniej (w proc.)\n\nRentowności dla typowych obligacji, podane za agencją Bloomberg.(PAP Biznes)",
+      "date_published": "2026-12-15T06:52:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1898",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1898",
+      "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+      "content_html": "Notowania metali bazowych na London Metal Exchange, uprawnień EUA do emisji CO2, ceny węgla energetycznego ARA na przyszły rok oraz ceny paliw.",
+      "date_published": "2026-12-15T06:51:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1686",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1686",
+      "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+      "content_html": "Poniżej zamknięcia i zmiany indeksów w USA. Kanadzie, Meksyku, Brazylii i Kolumbii:",
+      "date_published": "2026-12-15T06:50:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/baza-usa-za-miliardy-dolarow-bez-wsparcia-z-budzetu-trudno-budowac-bez-pieniedzy-9241713.html",
+      "url": "https://www.bankier.pl/wiadomosc/baza-usa-za-miliardy-dolarow-bez-wsparcia-z-budzetu-trudno-budowac-bez-pieniedzy-9241713.html",
+      "title": "Baza USA za miliardy dolarów bez wsparcia z budżetu. „Trudno budować bez pieniędzy”",
+      "content_html": "Szef Biura Polityki Międzynarodowej Prezydenta RP Marcin Przydacz skrytykował rząd za brak zabezpieczenia środków na bazę USA w Polsce, twierdząc, że utrudnia to negocjacje z USA. Przyznał też, że nie zgadza się z poglądem prezydenta Donalda Trumpa na wojnę w Ukrainie.",
+      "date_published": "2026-12-15T06:48:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/nowy-zwrot-w-sprawie-sadow-krs-wycofuje-kluczowy-wniosek-z-trybunalu-konstytucyjnego-9241715.html",
+      "url": "https://www.bankier.pl/wiadomosc/nowy-zwrot-w-sprawie-sadow-krs-wycofuje-kluczowy-wniosek-z-trybunalu-konstytucyjnego-9241715.html",
+      "title": "Nowy zwrot w sprawie sądów. KRS wycofuje kluczowy wniosek z Trybunału Konstytucyjnego",
+      "content_html": "Krajowa Rada Sądownictwa wycofała wniosek do Trybunału Konstytucyjnego, zgłoszony przez poprzedni skład KRS, kwestionujący zobowiązanie Polski do wykonywania wyroków Europejskiego Trybunału Praw Człowieka dotyczących polskiego sądownictwa po 2017 r.",
+      "date_published": "2026-12-15T06:31:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/w-poblizu-baricza-znaleziono-dwa-ciala-badamy-ewentualny-zwiazek-z-eksplozjami-9241706.html",
       "url": "https://www.bankier.pl/wiadomosc/w-poblizu-baricza-znaleziono-dwa-ciala-badamy-ewentualny-zwiazek-z-eksplozjami-9241706.html",
       "title": "SERBIA W pobliżu Baricza znaleziono dwa ciała. \"Badamy ewentualny związek z eksplozjami\"",
       "content_html": "Minister spraw wewnętrznych Serbii Ivica Daczić poinformował w poniedziałek w rozmowie z nadawcą publicznym RTS, że niedaleko Baricza znaleziono ciała dwóch osób i obecnie trwa ustalanie, czy ich śmierć miała związek z sobotnią serią eksplozji.",
       "date_published": "2026-12-15T06:20:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/kolumbia-zrywa-stosunki-dyplomatyczne-z-kuba-i-nikaragua-9241714.html",
+      "url": "https://www.bankier.pl/wiadomosc/kolumbia-zrywa-stosunki-dyplomatyczne-z-kuba-i-nikaragua-9241714.html",
+      "title": "Kolumbia zrywa stosunki dyplomatyczne z Kubą i Nikaraguą",
+      "content_html": "Prezydent Kolumbii Abelardo de la Espriella ogłosił w poniedziałek zerwanie stosunków dyplomatycznych z Kubą i Nikaraguą, dając personelowi dyplomatycznemu obu tych krajów 24 godziny na opuszczenie terytorium Kolumbii.",
+      "date_published": "2026-12-15T06:15:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/rpp-rozwaza-podwyzke-stop-to-jeden-z-glownych-scenariuszy-9241716.html",
+      "url": "https://www.bankier.pl/wiadomosc/rpp-rozwaza-podwyzke-stop-to-jeden-z-glownych-scenariuszy-9241716.html",
+      "title": "RPP rozważa podwyżkę stóp. „To jeden z głównych scenariuszy”",
+      "content_html": "Podwyżka stóp pozostaje jednym z głównych scenariuszy działań RPP – podtrzymała w wywiadzie dla gazety Parkiet, członkini RPP Iwona Duda.",
+      "date_published": "2026-12-15T06:03:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/podwyzka-stop-pozostaje-jednym-z-glownych-scenariuszy-dzialan-rpp-duda-rpp",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/podwyzka-stop-pozostaje-jednym-z-glownych-scenariuszy-dzialan-rpp-duda-rpp",
+      "title": "Podwyżka stóp pozostaje jednym z głównych scenariuszy działań RPP – Duda, RPP",
+      "content_html": "Podwyżka stóp pozostaje jednym z głównych scenariuszy działań RPP – podtrzymała w wywiadzie dla gazety Parkiet, członkini RPP Iwona Duda.\n\nTożsame stanowisko prezentowała ona w ubiegłotygodniowym wywiadzie dla PAP Biznes.\n\n\"W mojej ocenie podwyżka stóp pozostaje jednym z głównych scenariuszy działań Rady Polityki Pieniężnej. Wprawdzie odczyty za październik i listopad pokazały inflację CPI w przedziale odchylenia od celu inflacyjnego, niemniej patrząc na projekcję listopadową NBP i aktualną prognozę ekspercką, perspektywy dla wskaźnika dynamiki cen zasadniczo się nie zmieniły\" - powiedziała, cytowana w Parkiecie.\n\nDodała, że ze wzrostem inflacji musimy liczyć się zarówno w grudniu, jak i w przyszłym roku.\n\n\"Dotychczasowa ścieżka z projekcji zakładała, że inflacja konsumencka będzie wykraczała poza pasmo odchyleń od celu NBP przez cały przyszły rok. Niewielka rewizja prognoz w dół, głównie ze względu na zahamowanie wzrostu i obniżki cen ropy na rynkach światowych, nie oznacza, że okres podwyższonej inflacji mamy już za sobą. Zmienia się nieco stopień odchylenia od celu, ale bilans ryzyk dla inflacji pozostaje negatywny i ryzyka wzrostu inflacji wciąż się utrzymują\" - powiedziała.\n\nWedług niej podwyżka byłoby działaniem dostosowawczym, prewencyjnym.\n\n\"Tak, aby trwale zakotwiczyć oczekiwania inflacyjne i wyprzedzająco ograniczyć presję ze strony cen paliw na wzrosty cen w całej gospodarce. Nie mówimy więc o cyklu podwyżek. Podobnie jak większość banków centralnych, przyszłe decyzje będziemy podejmować opierając się na napływających danych\" - powiedziała. (PAP Biznes)",
+      "date_published": "2026-12-15T06:03:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/co-zrobic-jeszcze-w-grudniu-aby-obnizyc-pit-za-2026-rok-oto-sposoby-9241692.html",
@@ -45,10 +109,58 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://www.bankier.pl/wiadomosc/rzad-wegier-zapowiada-mocne-ciecie-deficytu-znamy-szczegoly-nowego-budzetu-9241712.html",
+      "url": "https://www.bankier.pl/wiadomosc/rzad-wegier-zapowiada-mocne-ciecie-deficytu-znamy-szczegoly-nowego-budzetu-9241712.html",
+      "title": "Rząd Węgier zapowiada mocne cięcie deficytu. Znamy szczegóły nowego budżetu",
+      "content_html": "Węgierski parlament przyjął w poniedziałek budżet na 2027 rok, przedłożony przez premiera Petera Magyara. To pierwszy budżet przygotowany przez Tiszę, która w wyniku kwietniowych wyborów parlamentarnych odsunęła od władzy ówczesnego premiera Viktora Orbana i jego Fidesz.",
+      "date_published": "2026-12-15T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/przelom-w-relacjach-usa-z-turcja-donald-trump-ujawnia-decyzje-w-sprawie-f-35-9241711.html",
+      "url": "https://www.bankier.pl/wiadomosc/przelom-w-relacjach-usa-z-turcja-donald-trump-ujawnia-decyzje-w-sprawie-f-35-9241711.html",
+      "title": "Przełom w relacjach USA z Turcją. Donald Trump ujawnia decyzję w sprawie F-35",
+      "content_html": "Prezydent USA Donald Trump oświadczył w poniedziałek w Miami, że Turcja „pozbyła się” rosyjskiego systemu obrony powietrznej S-400 i dzięki temu będzie mogła zakupić myśliwce F-35. Odmówił jednak podania szczegółów.",
+      "date_published": "2026-12-15T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/usa-obniza-cla-dla-wietnamu-w-tle-miliardowe-zakupy-i-wiezowiec-trumpa-9241710.html",
+      "url": "https://www.bankier.pl/wiadomosc/usa-obniza-cla-dla-wietnamu-w-tle-miliardowe-zakupy-i-wiezowiec-trumpa-9241710.html",
+      "title": "USA obniżą cła dla Wietnamu. W tle miliardowe zakupy i wieżowiec Trumpa",
+      "content_html": "Prezydenci USA i Wietnamu, Donald Trump i To Lam, podpisali w poniedziałek, w kuluarach szczytu G20 w Miami, umowę handlową znoszącą cła na niemal wszystkie amerykańskie towary eksportowe. Wietnamski rząd zapowiedział niedawno budowę wieżowca Trump Tower w centrum Hanoi.",
+      "date_published": "2026-12-15T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/trump-o-wojnie-w-ukrainie-do-tanga-trzeba-dwojga-musimy-sklonic-zelenskiego-do-pokoju-9241708.html",
+      "url": "https://www.bankier.pl/wiadomosc/trump-o-wojnie-w-ukrainie-do-tanga-trzeba-dwojga-musimy-sklonic-zelenskiego-do-pokoju-9241708.html",
+      "title": "Trump o wojnie w Ukrainie: do tanga trzeba dwojga, musimy skłonić Zełenskiego do pokoju",
+      "content_html": "Prezydent USA Donald Trump nie zgodził się w poniedziałek z opinią brytyjskiego premiera Andy'ego Burnhama, że Władimir Putin może sam zakończyć wojnę. Jak ocenił, „do tanga trzeba dwojga” i trzeba do zaprzestania walk przekonać również prezydenta Ukrainy.",
+      "date_published": "2026-12-15T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/tajemnicza-umowa-usa-i-indii-na-g20-kupia-boeingi-za-500-mld-dolarow-9241707.html",
+      "url": "https://www.bankier.pl/wiadomosc/tajemnicza-umowa-usa-i-indii-na-g20-kupia-boeingi-za-500-mld-dolarow-9241707.html",
+      "title": "Tajemnicza umowa USA i Indii na G20. „Kupią Boeingi za 500 mld dolarów”",
+      "content_html": "Prezydent USA Donald Trump i premier Indii Narendra Modi podpisali w poniedziałek umowę handlową mającą obniżyć wzajemne cła. To wynik trwających od ponad roku negocjacji.",
+      "date_published": "2026-12-15T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/sankcje-na-rosje-pozostaja-konieczne-nawrocki-przedstawil-stanowisko-polski-na-g20-9241699.html",
       "url": "https://www.bankier.pl/wiadomosc/sankcje-na-rosje-pozostaja-konieczne-nawrocki-przedstawil-stanowisko-polski-na-g20-9241699.html",
       "title": "Sankcje na Rosję pozostają konieczne. Nawrocki przedstawił stanowisko Polski na G20",
       "content_html": "Prezydent Karol Nawrocki powiedział na forum G20, że wzrost gospodarczy nie może być rozdzielony od międzynarodowego bezpieczeństwa. Zaznaczył, że sankcje na Rosję muszą być utrzymane, a nawet wzmacniane, dopóki kraj ten nie zakończy agresywnej polityki nie tylko wobec Ukrainy, ale i Europy.",
+      "date_published": "2026-12-15T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/plan-na-biznes-po-wojnie-trump-widzi-szanse-putin-straszy-skutkami-sankcji-9241684.html",
+      "url": "https://www.bankier.pl/wiadomosc/plan-na-biznes-po-wojnie-trump-widzi-szanse-putin-straszy-skutkami-sankcji-9241684.html",
+      "title": "G20 Putin ostrzega na G20 przed „dezindustrializacją” Europy przez sankcje",
+      "content_html": "W klubie golfowym Donalda Trumpa w Miami zaczął się w poniedziałek szczyt G20. Choć pierwszego dnia obrady dotyczą deregulacji, prezydent USA ogłosił, że uzgodnił dodatkowy świąteczny rozejm w wojnie Rosji z Ukrainą w dniach 24-26 grudnia, czyli wtedy, gdy Boże Narodzenie obchodzone jest w Ukrainie.",
       "date_published": "2026-12-15T06:00:00+01:00",
       "source": "Bankier.pl"
     },
@@ -103,32 +215,24 @@
     {
       "id": "https://www.bankier.pl/wiadomosc/ryvu-therapeutics-w-i-kw-27-spodziewa-sie-danych-dot-odpowiedzi-na-leczenie-z-kohorty-b2-w-badaniu-river-81-9241624.html",
       "url": "https://www.bankier.pl/wiadomosc/ryvu-therapeutics-w-i-kw-27-spodziewa-sie-danych-dot-odpowiedzi-na-leczenie-z-kohorty-b2-w-badaniu-river-81-9241624.html",
-      "title": "Ryvu Therapeutics w I kw. '27 spodziewa się danych dot. odpowiedzi na leczenie z kohorty B2 w badaniu RIVER-81",
-      "content_html": "Ryvu Therapeutics spodziewa się danych w badaniu fazy II RIVER-81 dotyczących odpowiedzi na leczenie z pierwszego etapu kohorty B2 w I kwartale 2027 r., a danych dotyczących czasu trwania odpowiedzi - w II kwartale 2027 r. Wyniki te posłużą do podjęcia decyzji o ewentualnym rozszerzeniu kohorty - poinformowała spółka w komunikacie.",
+      "title": "Ryvu Therapeutics w I kw. '27 spodziewa się danych dot. odpowiedzi na leczenie z kohorty B2 w badaniu RIVER-81 Ryvu Therapeutics spodziewa się danych w badaniu fazy II RIVER-81 dotyczących odpowiedzi na leczenie z pierwszego etapu kohorty B2 w I kwartale 2027 r., a danych dotyczących czasu trwania odpowiedzi - w II kwartale 2027 r. Wyniki te posłużą do podjęcia decyzji o ewentualnym rozszerzeniu kohorty - poinformowała spółka w komunikacie.",
+      "content_html": "",
       "date_published": "2026-12-14T21:00:00+01:00",
       "source": "Bankier.pl"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/usa-buffett-zostawil-3-mln-dol-sekretarce-100-tys-sasiadowi-a-miliardy-fundacjom-dobroczynnym-9241697.html",
       "url": "https://www.bankier.pl/wiadomosc/usa-buffett-zostawil-3-mln-dol-sekretarce-100-tys-sasiadowi-a-miliardy-fundacjom-dobroczynnym-9241697.html",
-      "title": "Tyle dostaną bliscy i pracownicy Buffetta. Ujawniono zapisy z testamentu",
-      "content_html": "Legendarny inwestor Warren Buffett zapisał w testamencie 3 mln dol. sekretarce, 100 tys. sąsiadowi, miliony - rodzinie, a miliardy - fundacjom dobroczynnym. Zostawił też fundusz na koszty medyczne dla 28 osób, w tym dla ulubionej partnerki od brydża - podaje w poniedziałek AP.",
+      "title": "Tyle dostaną bliscy i pracownicy Buffetta. Ujawniono zapisy z testamentu Legendarny inwestor Warren Buffett zapisał w testamencie 3 mln dol. sekretarce, 100 tys. sąsiadowi, miliony - rodzinie, a miliardy - fundacjom dobroczynnym. Zostawił też fundusz na koszty medyczne dla 28 osób, w tym dla ulubionej partnerki od brydża - podaje w poniedziałek AP.",
+      "content_html": "",
       "date_published": "2026-12-14T21:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/trump-chce-wysylac-amerykanska-rope-do-chin-proponuje-xi-wielki-uklad-naftowy-9241700.html",
-      "url": "https://www.bankier.pl/wiadomosc/trump-chce-wysylac-amerykanska-rope-do-chin-proponuje-xi-wielki-uklad-naftowy-9241700.html",
-      "title": "Trump chce wysyłać amerykańską ropę do Chin. Proponuje Xi wielki układ naftowy",
-      "content_html": "Prezydent USA Donald Trump oświadczył w poniedziałek na szczycie G20, że zamierza współpracować z Chinami w zakresie rafinacji ropy naftowej. Trump chce wysyłać amerykańską ropę do chińskich rafinerii.",
-      "date_published": "2026-12-14T20:41:00+01:00",
       "source": "Bankier.pl"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/akcjonariusze-legimi-upowaznili-zarzad-do-nabycia-do-209551-akcji-wlasnych-9241687.html",
       "url": "https://www.bankier.pl/wiadomosc/akcjonariusze-legimi-upowaznili-zarzad-do-nabycia-do-209551-akcji-wlasnych-9241687.html",
-      "title": "Akcjonariusze Legimi upoważnili zarząd do nabycia do 209.551 akcji własnych",
-      "content_html": "Nadzwyczajne walne zgromadzenie Legimi zdecydowało o upoważnieniu zarządu spółki do nabycia do 209.551 akcji własnych - poinformowano w komunikacie.",
+      "title": "Akcjonariusze Legimi upoważnili zarząd do nabycia do 209.551 akcji własnych Nadzwyczajne walne zgromadzenie Legimi zdecydowało o upoważnieniu zarządu spółki do nabycia do 209.551 akcji własnych - poinformowano w komunikacie.",
+      "content_html": "",
       "date_published": "2026-12-14T20:05:00+01:00",
       "source": "Bankier.pl"
     },
@@ -141,30 +245,6 @@
       "source": "PAP Biznes"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/pzu-zdrowie-wdraza-laboai-ai-pomaga-zrozumiec-wyniki-badan-9241630.html",
-      "url": "https://www.bankier.pl/wiadomosc/pzu-zdrowie-wdraza-laboai-ai-pomaga-zrozumiec-wyniki-badan-9241630.html",
-      "title": "PZU Zdrowie wdraża LaboAI. AI pomaga zrozumieć wyniki badań",
-      "content_html": "Sztuczna inteligencja pomaga pacjentom lepiej zrozumieć wyniki badań laboratoryjnych. Taką możliwość daje LaboAI – jedno z pierwszych tego typu rozwiązań na polskim rynku usług medycznych, udostępnione pilotażowo przez PZU Zdrowie w aplikacji mojePZU. Narzędzie opracowała polska firma technologiczna Proacta.",
-      "date_published": "2026-12-14T20:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/sztuczna-inteligencja-moze-w-2027-roku-zaczac-sama-tworzyc-nowe-modele-ai-9241689.html",
-      "url": "https://www.bankier.pl/wiadomosc/sztuczna-inteligencja-moze-w-2027-roku-zaczac-sama-tworzyc-nowe-modele-ai-9241689.html",
-      "title": "ECONOMIST Sztuczna inteligencja może w 2027 roku zacząć sama tworzyć nowe modele AI",
-      "content_html": "Sztuczna inteligencja może w 2027 roku zacząć samodzielnie się doskonalić i sama tworzyć nowe modele AI, czyli będzie w stanie prowadzić tzw. rekurencyjne samodoskonalenie - działanie bez ludzkiej ingerencji - prognozuje „Economist”. Firma Anthropic nazywa to „usunięciem człowieka z procesu”.",
-      "date_published": "2026-12-14T20:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/rosja-zakazuje-reklam-na-telegramie-i-youtube-akcje-giganta-w-gore-9241688.html",
-      "url": "https://www.bankier.pl/wiadomosc/rosja-zakazuje-reklam-na-telegramie-i-youtube-akcje-giganta-w-gore-9241688.html",
-      "title": "Rosja zakazuje reklam na Telegramie i YouTube. Akcje giganta w górę",
-      "content_html": "Rosyjskie władze będą od 1 stycznia 2027 r. nakładać grzywny na reklamodawców i podmioty rozpowszechniające reklamy na Telegramie i YouTubie - poinformowała w poniedziałek Federalna Służba Antymonopolowa (FAS) cytowana przez agencję Reutera.",
-      "date_published": "2026-12-14T19:57:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://biznes.pap.pl/wiadomosci/trump-oglosil-nowy-swiateczny-rozejm-w-ukrainie-opis",
       "url": "https://biznes.pap.pl/wiadomosci/trump-oglosil-nowy-swiateczny-rozejm-w-ukrainie-opis",
       "title": "Trump ogłosił nowy świąteczny rozejm w Ukrainie (opis)",
@@ -173,18 +253,10 @@
       "source": "PAP Biznes"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/plan-na-biznes-po-wojnie-trump-widzi-szanse-putin-straszy-skutkami-sankcji-9241684.html",
-      "url": "https://www.bankier.pl/wiadomosc/plan-na-biznes-po-wojnie-trump-widzi-szanse-putin-straszy-skutkami-sankcji-9241684.html",
-      "title": "G20 Putin ostrzega na G20 przed „dezindustrializacją” Europy przez sankcje",
-      "content_html": "W klubie golfowym Donalda Trumpa w Miami zaczął się w poniedziałek szczyt G20. Choć pierwszego dnia obrady dotyczą deregulacji, prezydent USA ogłosił, że uzgodnił dodatkowy świąteczny rozejm w wojnie Rosji z Ukrainą w dniach 24-26 grudnia, czyli wtedy, gdy Boże Narodzenie obchodzone jest w Ukrainie.",
-      "date_published": "2026-12-14T19:29:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/pyramid-games-rozpoczal-przeglad-opcji-strategicznych-9241679.html",
       "url": "https://www.bankier.pl/wiadomosc/pyramid-games-rozpoczal-przeglad-opcji-strategicznych-9241679.html",
-      "title": "Pyramid Games rozpoczął przegląd opcji strategicznych",
-      "content_html": "Pyramid Games zdecydował o rozpoczęciu procesu przeglądu opcji strategicznych - poinformowała spółka w komunikacie.",
+      "title": "Pyramid Games rozpoczął przegląd opcji strategicznych Pyramid Games zdecydował o rozpoczęciu procesu przeglądu opcji strategicznych - poinformowała spółka w komunikacie.",
+      "content_html": "",
       "date_published": "2026-12-14T19:25:00+01:00",
       "source": "Bankier.pl"
     },
@@ -207,8 +279,8 @@
     {
       "id": "https://www.bankier.pl/wiadomosc/wojciech-rybak-nowym-wiceprezesem-alior-banku-9241673.html",
       "url": "https://www.bankier.pl/wiadomosc/wojciech-rybak-nowym-wiceprezesem-alior-banku-9241673.html",
-      "title": "Wojciech Rybak nowym wiceprezesem Alior Banku",
-      "content_html": "Rada nadzorcza Alior Banku zdecydowała o powołaniu członków zarządu banku na nową kadencję, odwołała z zarządu Wojciecha Przybyła i powołała na wiceprezesa Wojciecha Rybaka - poinformował bank w komunikacie.",
+      "title": "Wojciech Rybak nowym wiceprezesem Alior Banku Rada nadzorcza Alior Banku zdecydowała o powołaniu członków zarządu banku na nową kadencję, odwołała z zarządu Wojciecha Przybyła i powołała na wiceprezesa Wojciecha Rybaka - poinformował bank w komunikacie.",
+      "content_html": "",
       "date_published": "2026-12-14T18:40:00+01:00",
       "source": "Bankier.pl"
     },
@@ -221,14 +293,6 @@
       "source": "PAP Biznes"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-przewaga-spadkow-indeksow-w-europie-1",
-      "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-przewaga-spadkow-indeksow-w-europie-1",
-      "title": "DZIEŃ NA RYNKACH: Przewaga spadków indeksów w Europie",
-      "content_html": "Europejskie giełdy głównie zniżkowały na koniec sesji w poniedziałek. Inwestorzy czekają na czwartkową decyzję EBC ws. stóp proc.\n\nNa zamknięciu sesji indeks Euro Stoxx 50 pozostał bez zmian, niemiecki DAX zwyżkował o 0,17 proc., francuski CAC 40 poszedł w dół o 0,17 proc., a brytyjski FTSE spadł o 0,31 proc.\n\nBenchmarkowy indeks Stoxx Europe 600 zniżkował o 0,23 proc.\n\nInwestorzy oczekują na decyzję Europejskiego Banku Centralnego w sprawie polityki pieniężnej, która ma zapaść w czwartek, by poznać perspektywy dla stóp procentowych.\n\nPowszechnie oczekuje się, że w EBC podniesie stopy proc. o 25 pb., tydzień po tym, jak amerykańska Rezerwa Federalna zdecydowała się na ruch o tej samej skali.\n\n\"Jedynym czynnikiem, który prawdopodobnie powstrzymał rynki przed dalszymi spadkami w minionym tygodniu, był spadek cen ropy. Nie spodziewamy się ze strony EBC wyraźnego zwrotu w stronę łagodniejszej polityki, ale być może pojawi się sygnał, który da inwestorom choć odrobinę nadziei\" – powiedział Chris Beauchamp, główny analityk rynkowy w IG Group.\n\nSpółka Puma SE straciła 14 proc. po ostrzeżeniach dotyczących straty operacyjnej. Spółka podała, że jej partner licencyjny w Ameryce Północnej nie będzie w stanie wywiązać się ze zobowiązań płatniczych.\n\nMelrose Industries zyskał 2,5 proc. Apollo i CVC rozważają potencjalną ofertę przejęcia części tej spółki.\n\nSika zwyżkował o 3,5 proc. po podwyższeniu rekomendacji dla akcji spółki do \"kupuj\" z \"trzymaj\" przez analityków Deutsche Banku.\n\nSaint-Gobain zwyżkował o 1 proc. po tym, jak Deutsche Bank podwyższył rekomendację dla akcji spółki do \"kupuj\" z \"trzymaj\".\n\nIndeks S&P 500 zwyżkuje o 0,06 proc., Dow Jones Industrial traci 0,18 proc., a Nasdaq Comp. rośnie o 0,3 proc.\n\nAkcje Datadog rosną o 8,5 proc., a Boeinga spadają o 4 proc.\n\nIndeks VIX, miara oczekiwanej zmienności i instrument oceny sentymentu, zwyżkuje do 23,81 pkt.\n\nRentowność 10-letnich UST spada o 3 pb. do 4,86 proc. Dochodowość 30-letnich UST zniżkuje o 4 pb. do 5,23 proc.\n\nSpread między dwuletnimi a dziesięcioletnimi UST wynosi +11 pb. Spread między amerykańskimi obligacjami 3-miesięcznymi a 10-letnimi wynosi obecnie +48 pb.\n\nRentowność 10-letnich niemieckich bundów spada o 2 pb. do 3,1 proc.\n\nDolar umacnia się o 0,35 proc. wobec koszyka walut do 105,87 pkt.\n\nEurodolar osłabia się o 0,34 proc. do 1,0746.\n\nKwotowanie USD/JPY rośnie o 0,25 proc. do 161,76.\n\nKurs funta zniżkuje o 0,39 proc. wobec dolara do 1,2869.\n\nNa rynku ropy kontrakty na WTI na styczeń zwyżkują o 0,5 proc. do 77,82 USD za baryłkę, a lutowe futures na Brent rosną o 0,6 proc. do 85,27 USD/b.\n\nBenchmarkowe kontrakty na gaz w Amsterdamie (ICE Endex Dutch TTF) zniżkują o 6 proc. do 70,16 euro za MWh.\n\nSrebro zniżkuje o 3,13 proc. do poziomu 42,29 USD za uncję, a złoto spada o 1,4 proc. do 3.691 USD za uncję. (PAP Biznes)",
-      "date_published": "2026-12-14T18:12:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/uokik-postawil-zarzuty-zabce-i-dino-za-mylace-informacje-o-obnizkach-cen-9241511.html",
       "url": "https://www.bankier.pl/wiadomosc/uokik-postawil-zarzuty-zabce-i-dino-za-mylace-informacje-o-obnizkach-cen-9241511.html",
       "title": "Żabka i Dino z zarzutami UOKiK. Chodzi o promocje i wielosztuki Żabka i Dino niejasno informowały o promocjach i cenach oraz nie podawały informacji o najniższej cenie z 30 dni przed obniżką - ocenił Urząd Ochrony Konkurencji i Konsumentów. Z tego powodu przedstawił spółce zarzuty, a postępowania mogą zakończyć się nałożeniem kar do 10 proc. obrotu.",
@@ -237,36 +301,12 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-europie-tabela-1505",
-      "url": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-europie-tabela-1505",
-      "title": "Zamknięcia na giełdach w Europie (tabela)",
-      "content_html": "Poniżej zamknięcia i zmiany wybranych indeksów giełdowych w Europie.",
-      "date_published": "2026-12-14T17:59:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/spolka-ktorej-udzialowcem-jest-budimex-podpisala-umowe-koncesyjna-dot-odcinka",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/spolka-ktorej-udzialowcem-jest-budimex-podpisala-umowe-koncesyjna-dot-odcinka",
-      "title": "Spółka, której udziałowcem jest Budimex, podpisała umowę koncesyjną dot. odcinka autostrady D35",
-      "content_html": "Czeskie Ministerstwo Transportu podpisało ze spółką celową D35 Highway Concession s.r.o., której udziałowcem jest m.in. Budimex, umowę koncesji obejmującą projektowanie, budowę, finansowanie, eksploatację i utrzymanie odcinków autostrady D35 - poinformowała spółka w komunikacie.\n\nJak podano, wartość podpisanej umowy wynosi 71.323.843.913 CZK (12.988.071.976,56 zł).\n\nOkres koncesji wynosi 28 lat od daty wejścia w życie, którą jest data spełnienia warunków zawieszających określonych w umowie koncesji.\n\nKoncesjonariusz zobowiązany jest uzyskać ostateczne pozwolenie na użytkowanie w terminie 108 miesięcy od daty wejścia w życie.\n\nUdziałowcami D35 Highway Concession s.r.o. jest Budimex (udział 10 proc.), Cintra Global B.V. - spółka z Grupy Ferrovial, do której należy Budimex (udział 30 proc.), Strabag Motorway GmbH (udział 40 proc.) oraz Invesis BV (udział 20 proc.). (PAP Biznes)",
-      "date_published": "2026-12-14T17:48:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/wig20-odbil-sie-od-dna-korekty-ale-banki-nie-dojechaly-9241655.html",
       "url": "https://www.bankier.pl/wiadomosc/wig20-odbil-sie-od-dna-korekty-ale-banki-nie-dojechaly-9241655.html",
       "title": "WIG20 odbił się od dna (?) korekty. Ale banki nie dojechały Początek tygodnia przyniósł odbicie po spadkach z ubiegłego tygodnia. Jednakże słaba postawa giełdowych banków oraz ogólna mizeria na szerokim rynku nie pozwalają na zbyt wiele optymizmu.",
       "content_html": "",
       "date_published": "2026-12-14T17:15:00+01:00",
       "source": "Bankier.pl"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-poniedzialek-14-grudnia-1700",
-      "url": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-poniedzialek-14-grudnia-1700",
-      "title": "Skrót wiadomości - poniedziałek, 14 grudnia, 17.00",
-      "content_html": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata.\n\nWskaźnik Przyszłej Inflacji (WPI), prognozujący z kilkumiesięcznym wyprzedzeniem kierunek zmian cen towarów i usług konsumpcyjnych, nieznacznie spadł w grudniu 2026 r. wobec listopada, ale presja na wzrost cen nie odpuszcza - wynika z raportu Biura Inwestycji i Cykli Ekonomicznych (BIEC).\n\nDeficyt na rachunku bieżącym Polski w październiku 2026 roku wyniósł 1.585 mln euro vs konsensusu deficytu na poziomie 955,0 mln euro - podał Narodowy Bank Polski. Eksport wzrósł o 10,7 proc. rdr wobec konsensusu wzrostu o 5,6 proc., a import wzrósł o 11,9 proc. rdr wobec oczekiwanego wzrostu o 17,1 proc.Październikowe wartości eksportu i importu osiągnęły historycznie wysokie poziomy, a to za sprawą rosnących cen i popytu na urządzenia i podzespoły do AI - ocenia NBP.\n\nPolska odnotowała w 2025 r. nadwyżkę transferów osobistych w wysokości 0,2 proc. PKB, podczas gdy 17 państw Unii Europejskiej wykazało deficyt w tym zakresie - wynika z danych Eurostatu.\n\nNa koniec czerwca 2026 roku pracę wyłącznie na podstawie umów zlecenia i pokrewnych wykonywało w Polsce 1.546,6 tys. osób, tj. o 6,6 proc. więcej rdr - podał Główny Urząd Statystyczny.\n\nOd wejścia Polski do Unii Europejskiej wartość eksportu towarów wzrosła ponad sześciokrotnie, z 60,3 mld EUR w 2004 r. do 366,5 mld EUR w 2025 r. - podał Polski Instytut Ekonomiczny w raporcie. Polska eksportuje do UE głównie maszyny, urządzenia i sprzęt transportowy.\n\nProdukcja przemysłowa w Japonii w październiku spadła o 1,4 proc. mdm - poinformowało Ministerstwo Gospodarki, Handlu i Przemysłu w II wyliczeniu. Wstępnie szacowano -1,6 proc.\n\nWydatki majątkowe budżetu państwa po październiku wyniosły 38,49 mld zł i obecnie wykorzystanie stanowi 49,9 proc. kwoty planowanej na 2026 rok - podał resort finansów.\n\nWpływy z podatku od kopalin po październiku przekroczyły całoroczny plan o 120,4 proc. i wyniosły 7,05 mld zł - podał resort finansów w wykonaniu operatywnym budżetu państwa.\n\nMinisterstwo Finansów na przetargu zamiany 16 grudnia sprzeda obligacje serii: NZ0928, OK0129, PS1031, NZ0332, DS1033, DS0436, odkupi: OK0127, PS0527, DS0727 i WZ1127 - podał resort finansów w komunikacie.\n\nBGK kontynuuje wypłaty z perspektywy UE 2021-2027, do 11 grudnia wypłacił ok. 104,02 mld zł - poinformował BGK.\n\nDeficyt na rachunku bieżącym Polski w październiku 2026 roku wyniósł 1.585 mln euro vs konsensusu deficytu na poziomie 955,0 mln euro - podał Narodowy Bank Polski. Eksport wzrósł o 10,7 proc. rdr wobec konsensusu wzrostu o 5,6 proc., a import wzrósł o 11,9 proc. rdr wobec oczekiwanego wzrostu o 17,1 proc.\n\nKomisja Europejska zatwierdziła ostatnią, najwyższą wypłatę z Krajowego Planu Odbudowy dla Polski w wysokości 12,7 mld euro - poinformowało PR24 na platformie X.\n\nDo 13 grudnia podpisano 33.676 umów na unijne dofinansowanie projektów, które wykorzystają 73,1 proc. dostępnej puli środków z polityki spójności UE na lata 2021-2027 - poinformowało na stronie internetowej Ministerstwo Funduszy i Polityki Regionalnej.\n\nMabion planuje aktualizację strategii na początku 2027 r. Stawia na rozwój nieorganiczny i w przyszłym roku chce sfinalizować rozmowy o współpracy w zakresie rozwoju leków biopodobnych oraz terapii opartych na ADC. Spółka rozgląda się za akwizycjami zakładów, które mogą wesprzeć rozwój CD20 - poinformował PAP Biznes prezes Gregor Kawaletz.\n\nOrlen Lietuva zgodził się w ramach porozumienia (MoU) podpisanego z litewskim rządem, by w 2027 r. zapłacić podatek od nadmiarowych zysków (tzw. windfall tax) w wysokości co najmniej 150 mln euro - poinformował premier Litwy Mindaugas Sinkevicius. Rząd zdecydował o przesunięciu wdrożenia tego podatku na 2027 r.\n\nSpółka Creotech Quantum pracuje nad kluczowymi komponentami do kwantowej dystrybucji klucza z orbity, a także liczy na pierwsze sukcesy komercyjne systemu QKD w 2027 roku – poinformowała PAP Biznes prezes Anna Kamińska. Wskazała, że spółka przygotowuje się do tego, aby w razie potrzeby mó",
-      "date_published": "2026-12-14T17:00:00+01:00",
-      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/boryszew-ma-warunkowa-umowe-zbycia-aktywow-projektu-itpoe-9241629.html",
@@ -291,6 +331,14 @@
       "content_html": "",
       "date_published": "2026-12-14T15:15:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/gaz-system-zbuduje-regionalne-punkty-zatlaczania-ktore-pozwola-na-odbior-biometanu",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/gaz-system-zbuduje-regionalne-punkty-zatlaczania-ktore-pozwola-na-odbior-biometanu",
+      "title": "Gaz-System zbuduje regionalne punkty zatłaczania, które pozwolą na odbiór biometanu",
+      "content_html": "Gaz-System planuje budowę pierwszych regionalnych punktów zatłaczania w Krobi, Międzyrzecu Podlaskim, Mławie i Wałczu, które pozwolą odbierać biometan dostarczany cysternami w postaci bioCNG i zatłaczać go bezpośrednio do sieci przesyłowej - podał operator gazociągów przesyłowych.\n\nOperator poinformował na stronie internetowej, że podjął decyzję o budowie pierwszych regionalnych punktów zatłaczania (RPZ) w województwach wielkopolskim, lubelskim, mazowieckim i zachodniopomorskim.\n\n\"Regionalne Punkty Zatłaczania to rozwiązanie, które otwiera nowe możliwości rozwoju rynku biometanu w Polsce. Dzięki nim producenci zyskają dostęp do infrastruktury gazowej również tam, gdzie budowa gazociągu łączącego byłaby nieopłacalna\" - powiedział cytowany w komunikacie Gaz-Systemu, prezes spółki Sławomir Hinc.\n\nGaz-System zakończył już etap analiz rynku i wstępnych przygotowań, a kolejnym krokiem będzie budowa pierwszych instalacji, które umożliwią odbiór biometanu dostarczanego cysternami w postaci bioCNG i jego wprowadzanie do krajowego systemu przesyłowego.\n\nOperator poinformował, że przygotowania do realizacji projektu poprzedziło badanie rynku, a następnie rozmowy z zainteresowanymi podmiotami i podpisanie listów intencyjnych.\n\n\"W efekcie GAZ-SYSTEM planuje budowę pierwszych Regionalnych Punktów Zatłaczania w Krobi, Międzyrzecu Podlaskim, Mławie i Wałczu. Każdy z obiektów będzie wyposażony w dwa stanowiska rozładunku i osiągnie przepustowość 4 tys. m sześc. na godzinę\" - napisano. (PAP Biznes)",
+      "date_published": "2026-12-14T15:05:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-na-przetargu-zamiany-16-grudnia-sprzeda-szesc-serii-obligacji-odkupi",
@@ -563,14 +611,6 @@
       "content_html": "",
       "date_published": "2026-12-14T10:45:00+01:00",
       "source": "Bankier.pl"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/trigon-dm-podwyzszyl-cene-docelowa-akcji-bloober-team-do-385-zl",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/trigon-dm-podwyzszyl-cene-docelowa-akcji-bloober-team-do-385-zl",
-      "title": "Trigon DM podwyższył cenę docelową akcji Bloober Team do 38,5 zł",
-      "content_html": "Analitycy Trigon DM, w raporcie z 14 grudnia, podwyższyli cenę docelową akcji Bloober Team do 38,5 zł z 38 zł i podtrzymali rekomendację \"kupuj\".\n\nRaport wydano przy kursie akcji spółki 21 zł.\n\n\"Podtrzymujemy nasze stanowisko, że postępy firmy Bloober w ostatnich latach nie znajdują pełnego odzwierciedlenia w postrzeganiu tej spółki przez rynek i dostrzegamy znaczny potencjał wzrostu naszej wyceny. Studio wykazało się zdolnością do tworzenia wysokiej jakości gier, jednak uważamy, że potrzebny jest bardziej wyraźny przełom komercyjny, aby przyciągnąć szerszą publiczność i zmienić postrzeganie przez inwestorów potencjału zysków tej firmy\" - napisano w raporcie.\n\nZdaniem analityków, premiera dodatku Cronos: Lazarus ma ogólnie neutralny wpływ: przedłuża proces monetyzacji serii, ale analitycy nie spodziewają się, aby początkowy odbiór znacząco wpłynął na trajektorię sprzedaży lub zysków w IV kwartale 2026 r.\n\n\"Coraz większą uwagę poświęcamy planom na rok 2027, które oferują kilka okazji do bardziej znaczącej pozytywnej niespodzianki\" - wskazano.\n\n\"SAW: Genesis pozostaje, naszym zdaniem, najciekawszym ogłoszonym czynnikiem o krótkoterminowym znaczeniu. Ta asymetryczna gra wieloosobowa korzysta z rozpoznawalnej marki z gatunku horroru oraz zachęcających opinii z poprzednich testów, a przesunięcie premiery na I kwartał 2027 r. daje więcej czasu na dopracowanie rozgrywki\" - napisano.\n\nDepesza jest skrótem raportu Trigon DM wydanego w ramach Giełdowego Programu Wsparcia Pokrycia Analitycznego. Autorem raportu jest Grzegorz Balcerski. Pierwsze rozpowszechnienie nastąpiło 14 grudnia o godzinie 9.00.\n\nW załączniku znajduje się pełna wersja raportu z wymaganymi zastrzeżeniami prawnymi. (PAP Biznes)",
-      "date_published": "2026-12-14T10:44:00+01:00",
-      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/trigon-dm-podwyzszyl-cene-docelowa-akcji-budimeksu-do-1000-zl-9241520.html",
