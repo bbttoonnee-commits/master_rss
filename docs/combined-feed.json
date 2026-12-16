@@ -5,6 +5,22 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/strzelal-do-polskich-sluzb-z-procy-zapadl-wyrok-6-lat-wiezienia-9242077.html",
+      "url": "https://www.bankier.pl/wiadomosc/strzelal-do-polskich-sluzb-z-procy-zapadl-wyrok-6-lat-wiezienia-9242077.html",
+      "title": "Strzelał do polskich służb z procy. Zapadł wyrok: 6 lat więzienia",
+      "content_html": "Na sześć lat więzienia skazał sąd w Hajnówce Afgańczyka oskarżonego o ataki na polskich żołnierzy i funkcjonariuszy SG pełniących służbę na granicy polsko-białoruskiej. Wyrok nie jest prawomocny.",
+      "date_published": "2026-12-16T13:10:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/dobre-wiesci-dla-kierowcow-wszystkie-paliwa-w-czwartek-znow-tansze-9242079.html",
+      "url": "https://www.bankier.pl/wiadomosc/dobre-wiesci-dla-kierowcow-wszystkie-paliwa-w-czwartek-znow-tansze-9242079.html",
+      "title": "Dobre wieści dla kierowców. Wszystkie paliwa w czwartek znów tańsze",
+      "content_html": "W czwartek litr benzyny 95 ma kosztować nie więcej niż 5,86 zł, benzyny 98 - 6,47 zł, a oleju napędowego - 6,79 zł – wynika z obwieszczenia Ministra Energii. Ceny maksymalne wszystkich trzech paliw są więc niższe niż w środę.",
+      "date_published": "2026-12-16T13:08:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/sp-potwierdzil-dlugoterminowy-rating-mbanku-na-poziomie-bbb-9242067.html",
       "url": "https://www.bankier.pl/wiadomosc/sp-potwierdzil-dlugoterminowy-rating-mbanku-na-poziomie-bbb-9242067.html",
       "title": "S&P potwierdził długoterminowy rating mBanku na poziomie \"BBB+\"",
@@ -141,18 +157,18 @@
       "source": "PAP Biznes"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/wieksze-wsparcie-z-ue-dla-polski-wschodniej-wyzsze-limity-pomocy-dla-firm-9242044.html",
-      "url": "https://www.bankier.pl/wiadomosc/wieksze-wsparcie-z-ue-dla-polski-wschodniej-wyzsze-limity-pomocy-dla-firm-9242044.html",
-      "title": "Większe wsparcie z UE dla Polski Wschodniej. Wyższe limity pomocy dla firm",
-      "content_html": "Większe wsparcie finansowe dla polskiej ściany wschodniej. Od 2027 roku Komisja Europejska zwiększy limity pomocy publicznej dla firm z regionów przygranicznych. Nowe zasady mają przyciągnąć inwestorów do województw sąsiadujących z Ukrainą, Białorusią i Rosją.",
-      "date_published": "2026-12-16T11:25:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/chcemy-obalic-rzad-kompromitujace-wpisy-nowego-ministra-sprawiedliwosci-w-niemczech-9242037.html",
       "url": "https://www.bankier.pl/wiadomosc/chcemy-obalic-rzad-kompromitujace-wpisy-nowego-ministra-sprawiedliwosci-w-niemczech-9242037.html",
       "title": "AFD „Chcemy obalić rząd”. Kompromitujące wpisy nowego ministra sprawiedliwości w Niemczech",
       "content_html": "Nowy minister sprawiedliwości Saksonii-Anhaltu Bennet Braemer z prawicowo-populistycznej Alternatywy dla Niemiec (AfD) jako nastolatek miał sprzedawać w internecie płyty neonazistowskich zespołów i pisać o obaleniu demokracji - wynika z opublikowanych w środę ustaleń tygodnika „Der Spiegel”.",
+      "date_published": "2026-12-16T11:25:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/wieksze-wsparcie-z-ue-dla-polski-wschodniej-wyzsze-limity-pomocy-dla-firm-9242044.html",
+      "url": "https://www.bankier.pl/wiadomosc/wieksze-wsparcie-z-ue-dla-polski-wschodniej-wyzsze-limity-pomocy-dla-firm-9242044.html",
+      "title": "Większe wsparcie z UE dla Polski Wschodniej. Wyższe limity pomocy dla firm",
+      "content_html": "Większe wsparcie finansowe dla polskiej ściany wschodniej. Od 2027 roku Komisja Europejska zwiększy limity pomocy publicznej dla firm z regionów przygranicznych. Nowe zasady mają przyciągnąć inwestorów do województw sąsiadujących z Ukrainą, Białorusią i Rosją.",
       "date_published": "2026-12-16T11:25:00+01:00",
       "source": "Bankier.pl"
     },
@@ -221,14 +237,6 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/podwojne-obciazenie-rosyjskiego-biznesu-wyzsze-podatki-i-dobrowolne-wplaty-do-budzetu-9242025.html",
-      "url": "https://www.bankier.pl/wiadomosc/podwojne-obciazenie-rosyjskiego-biznesu-wyzsze-podatki-i-dobrowolne-wplaty-do-budzetu-9242025.html",
-      "title": "Podwójne obciążenie rosyjskiego biznesu. Wyższe podatki i „dobrowolne” wpłaty do budżetu",
-      "content_html": "Rosyjskie przedsiębiorstwa co najmniej podwoiły w 2026 roku swoje „dobrowolne” wpłaty do budżetu federalnego, mimo że Kreml równolegle podniósł podatki od firm i osób fizycznych, aby sfinansować wojnę przeciwko Ukrainie.",
-      "date_published": "2026-12-16T10:26:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://biznes.pap.pl/wiadomosci/gospodarka/obecne-zagrozenia-fiskalne-najwieksze-od-dwoch-dekad-wybory-zrodlem",
       "url": "https://biznes.pap.pl/wiadomosci/gospodarka/obecne-zagrozenia-fiskalne-najwieksze-od-dwoch-dekad-wybory-zrodlem",
       "title": "Obecne zagrożenia fiskalne największe od dwóch dekad; wybory źródłem niepewności - Citi (opinia)",
@@ -243,14 +251,6 @@
       "content_html": "16 grudnia na Giełdzie Papierów Wartościowych w Warszawie zadebiutują dwa nowe fundusze ETF od TFI PZU - podała GPW w komunikacie prasowym. Ich portfele opierają się na polskich i zagranicznych akcjach oraz obligacjach skarbowych.\n\nW nowe ETF-y będzie można inwestować również w ramach Osobistych Kont Inwestycyjnych (OKI), których uruchomienie planowane jest na 1 stycznia 2027 roku.\n\nW komunikacie podano, że od początku 2026 roku zadebiutowało 30 nowych produktów, a na koniec października notowanych było już 50 instrumentów z tego segmentu. Teraz ofertę warszawskiego parkietu uzupełnią dwa nowe fundusze ETF od TFI PZU, które zadebiutują jako 51. i 52. instrument tego typu.\n\n\"Fundusze ETF cieszą się coraz większym zainteresowaniem inwestorów, co wyraźnie widać w obrotach tymi instrumentami na GPW. W ciągu jedenastu miesięcy 2026 roku wartość obrotów instrumentami ETF, ETC i ETN osiągnęła 6,46 mld zł. To więcej niż łącznie w całych latach 2023, 2024 i 2025. Tylko w listopadzie wartość transakcji wzrosła o blisko 133 proc. w porównaniu z analogicznym okresem ubiegłego roku\" – powiedział cytowany w komunikacie prasowym Michał Kobza, członek zarządu GPW w Warszawie.\n\nPierwszy z debiutujących funduszy, PZU ETF Akcje Polska i Świat 75/25 Portfelowy FIZ, to fundusz akcyjny, w którego portfelu dominują akcje spółek notowanych na GPW, uzupełnione o akcje spółek z zagranicznych rynków rozwiniętych. Proporcje te odzwierciedla benchmark funduszu, oparty w 75 proc. na indeksie WIG140 oraz w 25 proc. na indeksie MSCI World NTR, obejmującym około 1.300 spółek z 23 krajów rozwiniętych. Taka konstrukcja pozwala zwiększyć dywersyfikację geograficzną portfela, a jednocześnie uwzględnia założenia dotyczące korzystania z preferencji podatkowych w ramach Osobistych Kont Inwestycyjnych (OKI). Opłata za zarządzanie funduszem wyniesie 0,40 proc. rocznie.\n\nDrugi z debiutujących funduszy, PZU ETF Polskie Akcje i Obligacje 60/40 Portfelowy FIZ, realizuje strategię portfela mieszanego, łączącego akcje polskich spółek z obligacjami skarbowymi. Zgodnie z przyjętymi założeniami 60 proc. portfela stanowi część akcyjna, której punktem odniesienia jest indeks WIG140, natomiast pozostałe 40 proc. przypada na obligacje skarbowe reprezentowane przez TBSP.Index. Połączenie obu klas aktywów pozwala uczestniczyć w potencjalnym wzroście rynku akcji, przy jednoczesnym ograniczaniu zmienności portfela dzięki udziałowi obligacji skarbowych. Opłata za zarządzanie funduszem wyniesie 0,34 proc. rocznie. (PAP Biznes)",
       "date_published": "2026-12-16T10:26:00+01:00",
       "source": "PAP Biznes"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/podwyzka-w-kolejnym-banku-ing-daje-6-na-koncie-oszczednosciowym-9242024.html",
-      "url": "https://www.bankier.pl/wiadomosc/podwyzka-w-kolejnym-banku-ing-daje-6-na-koncie-oszczednosciowym-9242024.html",
-      "title": "Podwyżka w kolejnym banku. ING daje 6% na koncie oszczędnościowym",
-      "content_html": "Nowa edycja promocji Otwartego Konta Oszczędnościowego przyniosła dobre wiadomości dla tych, którzy nie korzystali jeszcze z propozycji ING Banku Śląskiego. Bank po raz pierwszy od kilku miesięcy podniósł oprocentowanie – tym razem do 6 proc. w skali roku.",
-      "date_published": "2026-12-16T10:25:00+01:00",
-      "source": "Bankier.pl"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/niespodziewany-zwrot-w-wojnie-o-czipy-usa-i-chiny-oglaszaja-wspolprace-po-spotkaniu-trumpa-z-xi-9242015.html",
