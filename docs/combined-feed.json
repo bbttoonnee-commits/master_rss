@@ -5,6 +5,14 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-wall-street-konczy-piatek-i-caly-tydzien-zwyzkami",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-wall-street-konczy-piatek-i-caly-tydzien-zwyzkami",
+      "title": "DZIEŃ NA RYNKACH: Wall Street kończy piątek i cały tydzień zwyżkami",
+      "content_html": "Piątkowa sesja na Wall Street zakończyła się wzrostami głównych indeksów. Motorem napędowym trzeciego z rzędu dnia zwyżek były m.in. spółki z sektora cyberbezpieczeństwa. Indeksy wzrosły także w ujęciu tygodniowym.\n\nDow Jones Industrial na zamknięciu wzrósł o 1,23 proc. i wyniósł 49.574,63 pkt.\n\nS&P 500 na koniec dnia zyskał 1,46 proc. i wyniósł 7.301,33 pkt.\n\nNasdaq Composite zwyżkował o 1,92 proc. do 24.888,179 pkt.\n\nW ujęciu tygodniowym Dow zyskał ponad 1 proc., S&P 500 ponad 3 proc., a Nasdaq 5,5 proc.\n\nPełen zmienności tydzień zakończył się wzrostami głównych indeksów. Ogólnemu ożywieniu rynku przewodziły kolejną sesję spółki technologiczne. Motorem napędowym poprzednich dwóch sesji byli producenci chipów. Odbicie nastąpiło po wtorkowej sesji, kiedy zarówno Dow, jak i Nasdaq straciły całe zyski osiągnięte w 2026 r., a Nvidia osiągnęła nowy najniższy poziom w tym roku.\n\nWszystkie trzy główne indeksy nadal znajdują się znacznie poniżej swoich szczytów, co odzwierciedla utrzymujące się obawy inwestorów dotyczące przyszłości sektora sztucznej inteligencji, a także perspektyw stóp procentowych.\n\nW piątek dobrze radziły sobie akcje spółek z sektora cyberbezpieczeństwa. Notowania CrowdStrike i Zscaler poszły w górę o prawie 6 proc., a Palo Alto Networks o ponad 4 proc.\n\nWzrosty branży następują w sytuacji, gdy w ostatnich miesiącach wzrosła liczba cyberataków na banki, ubezpieczycieli i firmy obsługujące karty kredytowe.\n\nZ wewnętrznej notatki, do której dotarła agencja Reuters, wynika, że Departament Stanu USA wyłączył w czwartek część swoich systemów w związku z rosnącą liczbą cyberataków wymierzonych w agencje rządowe.\n\nRosnące zagrożenia cyberbezpieczeństwa przyspieszają przejście na zabezpieczenia postkwantowe, co z kolei sprzyja wzrostowi kursów akcji spółek zajmujących się rozwojem tej technologii, w tym IBM i IonQ, których akcje wzrosły w piątek odpowiednio o 2 proc. i 11 proc.\n\nSektor półprzewodników znajduje się ostatnio pod presją. Inwestorzy wykazują mniejszą skłonność do ryzyka, co wynika z szerszych obaw dotyczących finansowania rozwoju AI długiem w warunkach wysokich stóp proc. Sytuację dodatkowo skomplikowały kontrowersje wokół Nvidii, kluczowej spółki w branży AI.\n\nW następstwie skandali obyczajowych z udziałem prezesa Nvidii, przemyt chipów do Chin stał się poważnym powodem do niepokoju w Waszyngtonie oraz na Wall Street, a ustawodawcy skierowali swoją uwagę na Departament Handlu kierowany przez Howarda Lutnicka. Komisja zamierza również wezwać do złożenia zeznań przewodniczącego zarządu Nvidii, Harveya Jonesa, a także innych przedstawicieli kierownictwa spółki.\n\nNotowania Nvidii w piątek zanotowały 2,5-proc. wzrost.\n\nW piątek akcje producenta układów pamięci Micron spadły o ponad 6 proc. Spółka poinformowała, że kontrola eksportu, słaby popyt w Chinach oraz regulacje dotyczące centrów danych negatywnie wpływają na zapotrzebowanie na niektóre z jej produktów.\n\nAkcje firmy Nike spadły o ponad 6 proc. po tym, jak wyniki finansowe spółki za drugi kwartał okazały się słabsze od oczekiwań analityków. Producent odzieży sportowej odnotował również największy w historii spadek sprzedaży w Chinach.\n\nZ kolei sektor dóbr konsumpcyjnych zyskał na wartości dzięki spółce Darden Restaurants, właścicielowi sieci restauracji Olive Garden, której akcje wzrosły o 6 po publikacji wyników.\n\nW końcowym wyliczeniu podano, że indeks sentymentu wśród konsumentów amerykańskich, opracowywany przez Uniwersytet Michigan, w grudniu wyniósł 56,4 pkt. wobec 51,5 pkt. w poprzednim miesiącu. Wstępnie wskaźnik szacowano na 55,7 pkt.\n\nZ kolei Conference Board podała, że amerykański indeks wyprzedzający koniunktury Conference Board w listopadzie spadł o 0,5 proc. Analitycy oczekiwali, że indeks spadnie o 0,1 proc.\n\nNa rynku ropy kontrakty na WTI na styczeń zwyżkują o 0,04 proc. do 81,54 USD za baryłkę, a lutowe futures na Brent rosną o 0,84 proc. do 90,41 USD/b. (PAP Biznes)",
+      "date_published": "2026-12-18T22:17:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-piatek-18-grudnia-2100",
       "url": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-piatek-18-grudnia-2100",
       "title": "Skrót wiadomości - piątek, 18 grudnia, 21.00",
@@ -205,14 +213,6 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/energia/sejm-przyjal-jedna-z-senackich-poprawek-do-specustawy-jadrowej",
-      "url": "https://biznes.pap.pl/wiadomosci/energia/sejm-przyjal-jedna-z-senackich-poprawek-do-specustawy-jadrowej",
-      "title": "Sejm przyjął jedną z senackich poprawek do specustawy jądrowej",
-      "content_html": "Sejm w piątek przyjął jedną z dwóch zaproponowanych przez Senat poprawek do nowelizacji specustawy jądrowej. Przyjęto zmianę dotyczącą bezpieczeństwa teleinformatycznego przyszłej elektrowni, a odrzucono propozycję w sprawie odszkodowań dla przedsiębiorców z Gminy Choczewo.\n\nOdrzucona poprawka dotyczyła umożliwienia przedsiębiorcom z Gminy Choczewo, zajmującym się turystyką lub gastronomią, wystąpienia do sądu z roszczeniem o odszkodowanie w związku ze szkodami majątkowymi poniesionymi z powodu budowy elektrowni jądrowej w ich gminie.\n\nDruga - przyjęta, zwiększenia poziomu bezpieczeństwa teleinformatycznego przyszłej elektrowni, w szczególności odizolowania jej systemów od świata zewnętrznego.\n\nCelem nowelizacji ustawy o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących oraz niektórych innych ustaw jest usunięcie barier prawnych i administracyjnych utrudniających realizację strategicznych inwestycji jądrowych. Jak wyjaśniono w uzasadnieniu, dzięki nowym przepisom proces inwestycyjny ma zostać przyspieszony.\n\nJednym z kluczowych rozwiązań w noweli jest wprowadzenie bezterminowych decyzji o ustaleniu lokalizacji inwestycji jądrowych. Obecnie są one wydawane na okres nie dłuższy niż 10 lat, co rodzi wątpliwości dotyczące skutków prawnych po upływie tego terminu.\n\nUstawa przewiduje również uproszczenie zasad nabywania przez inwestora prawa użytkowania wieczystego nieruchomości niezbędnych do realizacji inwestycji. Inwestor miałby nabywać takie prawa z mocy prawa po uprawomocnieniu się decyzji lokalizacyjnej.\n\nZmiany obejmują także procedury prowadzone przez Państwową Agencję Atomistyki. Ustawa dopuszcza możliwość składania wybranych dokumentów w języku angielskim w postępowaniach dotyczących budowy elektrowni jądrowych. Rozwiązanie ma ograniczyć koszty tłumaczeń i zmniejszyć ryzyko błędów wynikających z przekładów specjalistycznej dokumentacji technicznej.\n\nNowela doprecyzowuje też zasady udziału stron i organizacji społecznych w postępowaniach związanych z wydawaniem zezwoleń na budowę elektrowni jądrowych, a także reguluje zasady dostępu do dokumentacji zawierającej informacje o bezpieczeństwie obiektów jądrowych.\n\nNowe przepisy przewidują również zmiany w harmonogramie wsparcia publicznego dla spółki Polskie Elektrownie Jądrowe. Zakładają obniżenie limitu wydatków budżetowych na ten cel w 2026 r. z 11 mld zł do 8 mld zł oraz podwyższenie limitu w 2030 r. z 6,6 mld zł do 9,6 mld zł.\n\nKolejna element ustawy dotyczy przepisów wodnoprawnych. Chodzi o przesądzenie, że pozwolenie wodnoprawne wygasa, jeżeli inwestor w ramach realizacji przedsięwzięcia w zakresie budowy obiektów energetyki jądrowej nie rozpoczął wykonywania urządzeń wodnych w terminie 10 lat od dnia, w którym pozwolenie wodnoprawne na wykonanie tych urządzeń stało się ostateczne.\n\nNowe przepisy zakładają ponadto przeniesienie siedziby spółki PEJ z Warszawy do Gdańska.\n\nZgodnie z aktualnym programem energetyki jądrowej pierwsza polska elektrownia jądrowa ma powstać w lokalizacji Lubiatowo-Kopalino na Pomorzu. (PAP)",
-      "date_published": "2026-12-18T17:52:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/polskie-firmy-i-obywatele-zglosza-roszczenia-wobec-rosji-sejm-przyjal-ustawe-9242840.html",
       "url": "https://www.bankier.pl/wiadomosc/polskie-firmy-i-obywatele-zglosza-roszczenia-wobec-rosji-sejm-przyjal-ustawe-9242840.html",
       "title": "Polskie firmy i obywatele zgłoszą roszczenia wobec Rosji. Sejm przyjął ustawę",
@@ -267,6 +267,14 @@
       "content_html": "",
       "date_published": "2026-12-18T17:05:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/finanse/ryzyko-ict-na-pierwszym-miejscu-przed-geopolitycznym-i-skd-w-hierarchii-zagrozen",
+      "url": "https://biznes.pap.pl/wiadomosci/finanse/ryzyko-ict-na-pierwszym-miejscu-przed-geopolitycznym-i-skd-w-hierarchii-zagrozen",
+      "title": "Ryzyko ICT na pierwszym miejscu, przed geopolitycznym i SKD, w hierarchii zagrożeń dla systemu - KSF-M",
+      "content_html": "Ryzyko ICT w zw. z rozwojem AI znalazło się na pierwszym miejscu, przed ryzykiem geopolitycznym w hierarchii zagrożeń dla systemu finansowego wskazanych przez Komitet Stabilności Finansowej dot. nadzoru makroostrożnościowego (KSF-M) - podano w komunikacie KSF-M. Na dalszym miejscu wskazano ryzyka SKD oraz podważania WIBOR.\n\n\"Członkowie Komitetu omówili źródła ryzyka w polskim systemie finansowym oraz jego otoczeniu. Wskaźnik syntetycznej oceny ryzyka wzrósł w porównaniu do poprzedniego kwartału, w szczególności z uwagi na zidentyfikowanie przez Komitet nowego źródła zagrożeń o charakterze systemowym związanego z rozwojem zaawansowanych modeli sztucznej inteligencji i wpływem tego zjawiska na ryzyko ICT. Obecnie ryzyko ICT znalazło się na pierwszym miejscu w hierarchii zagrożeń wskazanych przez Komitet, przed ryzykiem geopolitycznym\" - napisano.\n\nJako następne w kolejności Komitet wskazał ryzyko prawne związane z sankcją kredytu darmowego oraz ryzyko podważania WIBOR.\n\nRyzyko prawne związane z portfelem walutowych kredytów mieszkaniowych jest obecnie w fazie wygaszania, a większość kosztów z nim związanych została już rozpoznana przez banki.\n\nKomitet zapoznał się z informacją UKNF na temat cyberzagrożeń w systemie finansowym wynikających z wykorzystania zaawansowanych modeli sztucznej inteligencji (FAIM) stosowanych do przeprowadzania cyberataków na podmioty sektora finansowego.\n\n\"W IV kwartale 2026 r. zgłoszonych zostało istotnie więcej poważnych incydentów, w tym z wykorzystaniem narzędzi AI, niż w kwartałach poprzednich. Omówiono również działania podejmowane przez organ nadzoru w celu ograniczenia ryzyka ICT i zwiększenia świadomości zagrożeń wśród uczestników rynku\" - dodano.\n\nZ uwagi na rosnący systemowy wymiar ryzyka ICT Komitet zdecydował o wydaniu stanowiska o charakterze ostrzeżenia (PAP omawia je w osobnej depeszy).\n\nCelem stanowiska Komitetu jest zwrócenie uwagi w szczególności podmiotów tworzących system finansowy oraz jego infrastrukturę na systemowy wymiar ryzyka ICT oraz wzmocnienie przez te podmioty działań zmierzających do uwzględnienia perspektywy makroostrożnościowej w podejściu do analizy i zarządzania tym ryzykiem.\n\n\"Dbałość o bezpieczeństwo na poziomie pojedynczych instytucji finansowych jest warunkiem koniecznym, ale niewystarczającym dla zapewnienia stabilności całego systemu finansowego. Z punktu widzenia nadzoru makroostrożnościowego ograniczenie ryzyka ICT wymaga bliskiej współpracy pomiędzy instytucjami sieci bezpieczeństwa finansowego oraz instytucjami odpowiedzialnymi za cyberbezpieczeństwo, a podmiotami prywatnymi, w tym instytucjami finansowymi i dostawcami usług zewnętrznych\" - dodano.\n\nAnaliza krajowego rynku nieruchomości mieszkaniowych wskazuje w ocenie KSF-M na ustabilizowanie się sytuacji w ostatnim kwartale.\n\n\"Ekspozycje polskich banków na rynek nieruchomości komercyjnych pozostają relatywnie niskie i charakteryzują się znaczną dywersyfikacją udzielanych kredytów pod względem segmentów rynku (magazyny, powierzchnie handlowe i biurowe). Komitet ocenił, że ryzyko dla polskiego sektora bankowego w związku z finansowaniem rynku nieruchomości mieszkaniowych oraz komercyjnych pozostaje niskie\" - dodano.\n\nKomitet zapoznał się z przeglądem polityki makroostrożnościowej prowadzonej przez poszczególne kraje oraz na forum Unii Europejskiej.\n\nKolejne regularne posiedzenie Komitetu dotyczące nadzoru makroostrożnościowego zaplanowano na marzec 2027 r. (PAP Biznes)",
+      "date_published": "2026-12-18T16:35:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://biznes.pap.pl/wiadomosci/finanse/ksf-m-ostrzega-przed-rosnacym-ryzykiem-systemowym-zwiazanym-z-wykorzystaniem",
@@ -517,14 +525,6 @@
       "source": "PAP Biznes"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/poslowie-centrum-proponuja-1-zl-kaucji-za-male-butelki-po-alkoholu",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/poslowie-centrum-proponuja-1-zl-kaucji-za-male-butelki-po-alkoholu",
-      "title": "Posłowie Centrum proponują 1 zł kaucji za małe butelki po alkoholu",
-      "content_html": "Grupa posłów z partii Centrum zaproponowała objęcie systemem kaucyjnym jednorazowych szklanych butelek po napojach alkoholowych o pojemności do 350 ml. Kaucja miałaby wynosić 1 zł za sztukę. Projekt przewiduje również ujednolicenie terminu realizacji bonów kaucyjnych do 90 dni.\n\nProjekt ustawy został w piątek złożony w Sejmie.\n\nZgodnie z projektem poziom selektywnego zbierania nowych opakowań ma wynosić 77 proc. w latach 2029–2031 oraz 90 proc. od 2032 r.\n\nAutorzy projektu szacują, że rocznie w Polsce sprzedaje się około 494 mln małych szklanych butelek po alkoholu, czyli około 1,4 mln dziennie. Według szacunków około 59 proc. ich masy pozostaje w przestrzeni publicznej.\n\nProjekt zakłada także, że bony kaucyjne będą ważne przez 90 dni kalendarzowych, a klienci będą mogli odzyskać pieniądze bez konieczności dokonywania zakupów. Za naruszenie tych zasad przewidziano kary od 500 zł do 20 tys. zł. (PAP Biznes)",
-      "date_published": "2026-12-18T12:39:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/akcje-czy-obligacje-na-to-warto-postawic-w-2027-roku-9242717.html",
       "url": "https://www.bankier.pl/wiadomosc/akcje-czy-obligacje-na-to-warto-postawic-w-2027-roku-9242717.html",
       "title": "TYLKO U NAS Akcje czy obligacje? Na to warto postawić w 2027 roku Po kilku latach giełdowej hossy inwestorów czeka znacznie trudniejszy rok. Na warszawskim parkiecie mogą zarobić zaledwie kilka procent. Większy potencjał mają polskie obligacje skarbowe, a wśród akcji - małe i średnie spółki. Zarządzający Millennium TFI wskazują również branże, które mogą pozytywnie zaskoczyć w 2027 roku.",
@@ -653,14 +653,6 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/cyberatak-na-paliwowego-giganta-orlen-odpiera-uderzenia-kierowcy-moga-poczuc-skutki-9242410.html",
-      "url": "https://www.bankier.pl/wiadomosc/cyberatak-na-paliwowego-giganta-orlen-odpiera-uderzenia-kierowcy-moga-poczuc-skutki-9242410.html",
-      "title": "\"Nie włączajcie komputerów do odwołania\". Ujawniamy kulisy cyberataku na Orlen i jego skutki PKN Orlen został zaatakowany przez hakerów. By zapobiec szkodom, zdecydowano się na zamrożenie części systemów IT, co przełożyło się na blokady przy płatnościach kartami na stacjach. Skutki odczuwalne były nie tylko w Polsce, ale także w Czechach i na Litwie. Późnym wieczorem wznowiono wydawanie paliw w bazach koncernu. Minister energii Miłosz Motyka w Polsat News powiedział wprost: \"za cyberatak na systemy spółki najprawdopodobniej odpowiada Federacja Rosyjska\".",
-      "content_html": "",
-      "date_published": "2026-12-18T07:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/gigant-pamieci-rozbil-bank-micron-z-ponad-czterokrotnmy-skokiem-przychodow-9242636.html",
       "url": "https://www.bankier.pl/wiadomosc/gigant-pamieci-rozbil-bank-micron-z-ponad-czterokrotnmy-skokiem-przychodow-9242636.html",
       "title": "Gigant pamięci rozbił bank. Micron z ponad czterokrotnym skokiem przychodów Micron Technology opublikował wyniki finansowe za pierwszy kwartał roku obrotowego, które przewyższyły szacunki analityków. Po publikacji wyników akcje spółki w handlu pozasesyjnym tracą jednak ponad 5 proc.",
@@ -669,19 +661,11 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/captor-therapeutics-zawarl-umowe-o-wspolpracy-badawczej-z-isomorphic-labs-otrzyma-12-mln-usd-oplaty-wstepnej-9242627.html",
-      "url": "https://www.bankier.pl/wiadomosc/captor-therapeutics-zawarl-umowe-o-wspolpracy-badawczej-z-isomorphic-labs-otrzyma-12-mln-usd-oplaty-wstepnej-9242627.html",
-      "title": "Captor Therapeutics zawarł umowę o współpracy badawczej z Isomorphic Labs; otrzyma 12 mln USD opłaty wstępnej Captor Therapeutics zawarł umowę o współpracy badawczej z Isomorphic Labs. Na mocy umowy spółka otrzyma opłatę wstępną w wysokości 12 mln USD - podała spółka w komunikacie.",
+      "id": "https://www.bankier.pl/wiadomosc/cyberatak-na-paliwowego-giganta-orlen-odpiera-uderzenia-kierowcy-moga-poczuc-skutki-9242410.html",
+      "url": "https://www.bankier.pl/wiadomosc/cyberatak-na-paliwowego-giganta-orlen-odpiera-uderzenia-kierowcy-moga-poczuc-skutki-9242410.html",
+      "title": "\"Nie włączajcie komputerów do odwołania\". Ujawniamy kulisy cyberataku na Orlen i jego skutki PKN Orlen został zaatakowany przez hakerów. By zapobiec szkodom, zdecydowano się na zamrożenie części systemów IT, co przełożyło się na blokady przy płatnościach kartami na stacjach. Skutki odczuwalne były nie tylko w Polsce, ale także w Czechach i na Litwie. Późnym wieczorem wznowiono wydawanie paliw w bazach koncernu. Minister energii Miłosz Motyka w Polsat News powiedział wprost: \"za cyberatak na systemy spółki najprawdopodobniej odpowiada Federacja Rosyjska\".",
       "content_html": "",
-      "date_published": "2026-12-17T23:25:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/syn2bio-spodziewa-sie-wynikow-analizy-posredniej-badania-kardioznacznika-w-europie-na-przelomie-26-i-27-9242625.html",
-      "url": "https://www.bankier.pl/wiadomosc/syn2bio-spodziewa-sie-wynikow-analizy-posredniej-badania-kardioznacznika-w-europie-na-przelomie-26-i-27-9242625.html",
-      "title": "Syn2bio spodziewa się wyników analizy pośredniej badania kardioznacznika w Europie na przełomie '26 i '27 Syn2bio na przełomie 2026 r. i 2027 r. spodziewa się otrzymać wyniki analizy pośredniej w europejskim badaniu klinicznym kardioznacznika oraz złożyć do FDA wniosek o nadanie nr IND. Wnioskuje o dofinansowanie projektu z PARP - podała spółka w raporcie. Spółka zakłada osiągnięcie w kolejnym roku pierwszych przychodów z częściowej komercjalizacji.",
-      "content_html": "",
-      "date_published": "2026-12-17T23:15:00+01:00",
+      "date_published": "2026-12-18T07:00:00+01:00",
       "source": "Bankier.pl"
     }
   ]
