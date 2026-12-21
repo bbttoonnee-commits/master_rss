@@ -5,18 +5,90 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/dwa-statki-trafione-pociskami-w-ciesninie-ormuz-zaplonal-masowiec-9242949.html",
+      "url": "https://www.bankier.pl/wiadomosc/dwa-statki-trafione-pociskami-w-ciesninie-ormuz-zaplonal-masowiec-9242949.html",
+      "title": "Dwa statki trafione pociskami w Cieśninie Ormuz. Zapłonął masowiec",
+      "content_html": "W Cieśninie Ormuz doszło do dwóch odrębnych incydentów, w których masowiec oraz zbiornikowiec zostały trafione nieznanymi pociskami, co wywołało pożary na pokładach obu jednostek – poinformowała w poniedziałek Brytyjska Agencja Bezpieczeństwa Morskiego(UKMTO).",
+      "date_published": "2026-12-21T06:55:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/model-openai-zorganizowal-wirtualny-slub-i-stworzyl-corke-eksperyment-przerwano-9242948.html",
+      "url": "https://www.bankier.pl/wiadomosc/model-openai-zorganizowal-wirtualny-slub-i-stworzyl-corke-eksperyment-przerwano-9242948.html",
+      "title": "Model OpenAI zorganizował wirtualny ślub i stworzył „córkę”. Eksperyment przerwano",
+      "content_html": "Podczas jednego z eksperymentów, niepubliczny model sztucznej inteligencji OpenAI nieproszony stworzył własny mniejszy model i nazwał go córką - poinformowała w niedzielę firma. Według badaczy, model skupiał się na realizacji własnych celów - w tym „grupowego wesela” - i własnym przetrwaniu.",
+      "date_published": "2026-12-21T06:45:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1246",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1246",
+      "title": "Rentowności obligacji wybranych państw (tabela)",
+      "content_html": "Poniżej zestawienie rentowności obligacji wybranych państw. W tabeli kolejno rentowność aktualna, rentowność dzień wcześniej, pięć dni wcześniej, miesiąc wcześniej, trzy miesiące wcześniej i dwanaście miesięcy wcześniej (w proc.)\n\nRentowności dla typowych obligacji, podane za agencją Bloomberg.(PAP Biznes)",
+      "date_published": "2026-12-21T06:36:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/dm-bdm-podwyzsza-cene-docelowa-akcji-synthaverse-do-194-zl-9242946.html",
+      "url": "https://www.bankier.pl/wiadomosc/dm-bdm-podwyzsza-cene-docelowa-akcji-synthaverse-do-194-zl-9242946.html",
+      "title": "DM BDM podwyższa cenę docelową akcji Synthaverse do 1,94 zł",
+      "content_html": "Analitycy DM BDM, w raporcie z 21 grudnia, nieznacznie podwyższyli cenę docelową dla akcji Synthaverse do 1,94 zł z 1,9 zł, podtrzymując rekomendację \"sprzedaj\".",
+      "date_published": "2026-12-21T06:35:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1926",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1926",
+      "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+      "content_html": "Notowania metali bazowych na London Metal Exchange, uprawnień EUA do emisji CO2, ceny węgla energetycznego ARA na przyszły rok oraz ceny paliw.",
+      "date_published": "2026-12-21T06:35:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1715",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1715",
+      "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+      "content_html": "Poniżej zamknięcia i zmiany indeksów w USA. Kanadzie, Meksyku, Brazylii i Kolumbii:",
+      "date_published": "2026-12-21T06:35:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/dm-bdm-podwyzsza-cene-docelowa-akcji-synthaverse-do-194-zl",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/dm-bdm-podwyzsza-cene-docelowa-akcji-synthaverse-do-194-zl",
+      "title": "DM BDM podwyższa cenę docelową akcji Synthaverse do 1,94 zł",
+      "content_html": "Analitycy DM BDM, w raporcie z 21 grudnia, nieznacznie podwyższyli cenę docelową dla akcji Synthaverse do 1,94 zł z 1,9 zł, podtrzymując rekomendację \"sprzedaj\".\n\nRekomendacja została wydana przy kursie 2,32 zł.\n\n\"Zgodnie z naszymi prognozami na lata 2027-2028 spółka jest obecnie wyceniana przy mnożnikach EV/Przychody na poziomie odpowiednio 3,6x i 2,8x oraz skor. EV/EBITDA na poziomie 31,7x i 14,4x. Zwracamy uwagę, że spółka przeprowadziła proces refinansowania zadłużenia, co powinno przełożyć się na istotne ograniczenie kosztów finansowych oraz poprawę sytuacji płynnościowej\" - napisano w raporcie.\n\n\"Podtrzymujemy naszą ocenę, zgodnie z którą kluczowy dla jej dalszego rozwoju pozostaje rok 2028\" - dodano.\n\nAnalitycy zakładają rozpoczęcie produkcji w nowym zakładzie w II kw. 2028 r., co powinno umożliwić istotne zwiększenie wolumenów sprzedaży oraz dalszą ekspansję zagraniczną.\n\n\"Oczekujemy, że głównym motorem wzrostu przychodów pozostanie segment Onko, natomiast segment tradycyjny będzie pełnił funkcję uzupełniającą, rozwijając się w wolniejszym tempie\" - napisano.\n\nDepesza jest skrótem rekomendacji DM BDM dla Synthaverse, którego autorem jest Jakub Zamorski. Pierwsze rozpowszechnienie raportu nastąpiło 21 grudnia 2026 r., o godzinie 1.44.\n\nRaport został przygotowany w ramach Programu Wsparcia Pokrycia Analitycznego GPW.\n\nW załączniku znajduje się pełna wersja raportu wraz z wymaganymi zastrzeżeniami prawnymi. (PAP Biznes)",
+      "date_published": "2026-12-21T06:30:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/koniec-roku-na-rynkach-pkb-usa-za-iii-kw-i-inflacja-pce-za-xi-minutes-fed",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/koniec-roku-na-rynkach-pkb-usa-za-iii-kw-i-inflacja-pce-za-xi-minutes-fed",
+      "title": "KONIEC ROKU NA RYNKACH: PKB USA za III kw. i inflacja PCE za XI, minutes Fed",
+      "content_html": "W końcówce 2026 r. uwagę inwestorów zwrócą głównie dane makro z USA, w tym finalny odczyt PKB za III kw., czy deflator PCE za listopad. Fed przedstawi protokół z grudniowego posiedzenia, na którym podwyższono stopy procentowe. W okresie świąteczno-noworocznym wiele giełd działać będzie w skróconych godzinach lub będzie zamkniętych.\n\nW środę 23 grudnia z USA napłyną ostatnie istotne w 2026 r. dane makro, w tym III odczyt PKB za III kw. Drugi odczyt mocno zaskoczył rewizją w górę - do 4,3 proc. w ujęciu zanualizowanym (SAAR) kdk wobec 3,4 proc. w I odczycie i oczekiwanych 3,5 proc. Było to najszybsze tempo wzrostu PKB w USA od 3 lat, wobec 2,2 proc. w II kw. br. i 2,1 proc. w I kw.\n\n\"Rewizja w górę względem wstępnego szacunku aż o 0,9 pp. wynikała przede wszystkim z wyższych od pierwotnie szacowanych dynamik inwestycji i konsumpcji prywatnej. Za wyraźnym przyspieszeniem wzrostu PKB względem II kw. 2026 stały głównie wzrost dynamiki inwestycji oraz odbicie wydatków publicznych. W przeciwnym kierunku oddziaływał handel zagraniczny – eksport spadł, a dynamika importu przyspieszyła\" - komentowali II odczyt ekonomiści PKO BP.\n\nRównież w najbliższą środę napłyną listopadowe dane o dochodach i wydatkach Amerykanów, które zawierają wskazania preferowanej przez Fed miary inflacji - deflatora PCE.\n\nRynek oczekuje wskaźnika mdm na poziomie 0,0 proc., a rdr 3,7 proc. wobec poprzednio 0,3 proc. i 3,8 proc. W ujęciu bazowym konsensus zakłada wzrost PCE o 0,2 proc. mdm i 3,3 proc. rdr wobec 0,3 proc. i 3,3 proc. poprzednio.\n\nEkonomiści Commerzbanku spodziewają się bazowego PCE na poziomie o 0,25 proc. mdm, podczas gdy miesięczny wzrost bazowego PCE zgodny z 2-proc. rocznym celem inflacyjnym Fed, wynosi 0,16 proc. mdm.\n\n\"Stopa inflacji w ujęciu rok do roku prawdopodobnie pozostanie zbyt wysoka, wzrastając z 3,3 proc. do 3,4 proc., a tym samym oddalając się jeszcze bardziej od celu. Zwiększyłoby to presję na Fed, by dalej podnosić stopy procentowe\" - dodali.\n\nFed podwyższył, zgodnie z oczekiwaniami, na początku grudnia stopę fed funds o 25 pb. do 4,0-4,25 proc. Była to druga podwyżka stóp w 2026 r. Szczegóły dyskusji na posiedzeniu zostaną opublikowane w środę 30 grudnia, gdy rynek będzie już znać odczyty PCE.\n\nCzłonkowie Fed podwyższyli w grudniu oczekiwaną ścieżkę stóp - większość decydentów oczekuje w 2027 r. jeszcze dwóch podwyżek stóp a 8 z 18 bankierów nawet trzech ruchów w górę. Następnie oczekiwane są po dwie obniżki rocznie w 2028 i 2029 r. W poprzednich prognozach z września bankierzy z Fed oczekiwali jednej podwyżki w 2026 r., braku zmian stóp Fed w 2027 oraz po jednej obniżce w 2028 i 2029.\n\n\"Z pewnością zgadzamy się co do styczniowej podwyżki, której prawdopodobieństwo rynki wycenia na ponad 80 proc., jednak nie jesteśmy już tak pewni konieczności dalszego zacieśniania polityki pieniężnej. Koszty energii spadają, a ceny metali przemysłowych i żywności maleją w otoczeniu uporczywie niskiego wzrostu płac. Jednocześnie sektory wrażliwe na zmiany stóp procentowych odczuwają coraz większe trudności\" - ocenia w zapowiedzi tygodnia ekonomista ING James Kightley.\n\n\"W przyszłym tygodniu Fed może otrzymać optymistyczne dane w postaci stosunkowo umiarkowanego deflatora PCE bazowego, który jest preferowanym przez Fed wskaźnikiem inflacji. Spodziewamy się wyniku na poziomie 0,2 proc. mdm, co jednak nadal oznacza wzrost o 3,3 proc. rdr. Niemniej jednak od lutego roczne wskaźniki PCE powinny wykazywać wyraźną tendencję spadkową\" - dodał.\n\nPodczas grudniowej konferencji prezes Fed Kevin Warsh przedstawił stanowisko wskazujące na utrzymywanie restrykcyjnego podejścia do polityki pieniężnej. Podkreślił, że inflacja nadal utrzymuje się na zbyt wysokim poziomie, choć nie dostrzega oznak pogorszenia sytuacji w tym obszarze. Zadeklarował jednocześnie, że Rezerwa Federalna zamierza sprowadzić dynamikę cen do 2-proc. celu w przewidywalnym czasie.\n\nWarsh zwrócił uwagę na korzystne zmiany w rynkowych oczekiwaniach inflacyjnych oraz zaostrzenie warunków finan",
+      "date_published": "2026-12-21T06:30:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/koniec-roku-w-kraju-dane-makro-za-xi-cpi-za-xii-podaz-dlugu-na-i-kw-cpn",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/koniec-roku-w-kraju-dane-makro-za-xi-cpi-za-xii-podaz-dlugu-na-i-kw-cpn",
+      "title": "KONIEC ROKU W KRAJU: Dane makro za XI, CPI za XII, podaż długu na I kw., CPN",
+      "content_html": "Ostatnie 2 tygodnie roku upłyną na krajowym rynku na analizie danych makro za listopad (płace, zatrudnienie, produkcja przemysłowa, sprzedaż detaliczna) oraz szacunku inflacji za grudzień. Ministerstwo Finansów przedstawi podaż długu na I kw. 2027 r. Rząd poinformuje o dalszych losach programu wsparcia cen paliw CPN.\n\nPrzed świętami Bożego Narodzenia GUS poda najnowszy zestaw danych makro za listopad, w tym o produkcji przemysłowej, wynagrodzeniach i zatrudnieniu, sprzedaży detalicznej, PPI i produkcji budowlanej.\n\nEkonomiści Erste spodziewają się \"niezłych\" odczytów w większości wskaźników makro za listopad, czemu sprzyjać będzie m.in. efekt kalendarzowy, tzn. większa niż przed rokiem liczba dni roboczych w listopadzie.\n\nRównież ekonomiści ING spodziewają się m.in. mocniejszego odczytu produkcji przemysłowej w listopadzie względem października ze względu na dodatkowy dzień roboczy rdr.\n\n\"Po słabszym odczycie w październiku produkcja przemysłowa w listopadzie i grudniu powinna skorzystać z pozytywnych efektów kalendarzowych. Ogólnie rzecz biorąc, wzrost aktywności w IV kw. 2026 r. będzie prawdopodobnie zasadniczo podobny do tego z poprzedniego kwartału. Główne ryzyko wynika z gwałtownego wzrostu hurtowych cen energii elektrycznej, co może skłonić niektórych producentów do odłożenia realizacji mniej pilnych zamówień\" - napisano w zapowiedzi tygodnia ING.\n\nZ kolei w danych o płacach i zatrudnieniu w sektorze przedsiębiorstw eksperci ING widzą spodziewają się odczytów podobnych do poprzednich, tzn. spadku zatrudnienia o 0,7–0,8 proc. rdr i wzrostu płac ok. 6 proc. rdr.\n\n\"Nie widać oznak znaczącej presji płacowej w gospodarce, co sugeruje, że ryzyko efektów inflacji drugiej rundy wynikających z niedawnego gwałtownego wzrostu cen paliw pozostaje ograniczone. Ogólnie rzecz biorąc, rynek pracy nie stanowi źródła presji inflacyjnej\" - dodano.\n\nPoniżej konsensus PAP na dane GUS za listopad.\n\nW środę opublikowany zostanie Biuletyn Statystyczny GUS z oficjalnym wyliczeniem stopy bezrobocia za listopad. Wg szacunku resortu pracy wzrosła ona do 5,9 proc. wobec 5,8 proc. w październiku. MRPiPS podało, że w końcu listopada 2026 w urzędach pracy zarejestrowanych było 911,2 tys. osób bezrobotnych tj. 5,8 tys. więcej niż w poprzednim miesiącu i o 37,6 tys. więcej niż w końcu listopada 2025.\n\nOd pewnego czasu GUS publikuje kilka dni przed Biuletynem niektóre dane, które były wcześniej pierwszy raz dostępne właśnie w tej publikacji, np. o nowych zamówieniach w przemyśle, czy na eksport. Dostępne one są w Dziedzinowych Bazach Wiedzy GUS.\n\nZ pozostałych danych makro, podaż pieniądza za listopad przedstawi w poniedziałek 21 grudnia NBP.\n\nW kolejnym tygodniu, ostatniego dnia roku, GUS poda szybki szacunek inflacji za grudzień. W listopadzie inflacja obniżyła się do 3,1 proc. z 3,5 proc. miesiąc wcześniej, ale w górę zaskoczyła inflacja bazowa po wyłączeniu cen żywności i energii, która wzrosła do 3,2 proc. rdr z 2,9 proc., choć oczekiwano ok. 3,0 proc. Jednocześnie obniżyły się jednak inne miary inflacji bazowej. W ocenie ekonomistów ING oznacza to, że wciąż nie widać wyraźnych efektów pośrednich wzrostu cen paliw, a presja inflacyjna nie rozlewa się na pozostałe komponenty koszyka CPI.\n\nW grudniu inflacja może utrzymać się na zbliżonym poziomie jak w listopadzie, lub być nieco wyższa.\n\nEkonomiści mBanku spodziewają się niższego tempa wzrostu cen paliw w XII, czemu sprzyja spadkowy trend cen ropy naftowej oraz wzrostu dynamiki cen żywności. Główna ekonomistka Banku Pocztowego Monika Kurtek prognozowała w połowie miesiąca, że CPI w grudniu wzrośnie lekko powyżej 3,1 proc., na co wpływ mieć będzie dalsze sezonowe przyspieszenie cen żywności, podbijane dodatkowo wyższymi kosztami produkcji w związku z toczącą się wojną na Bliskim Wschodzie. Jej zdaniem inflacja nie powinna jednak wyjść w grudniu poza górną granicę tolerowanego przez RPP przedziału odchyleń od środka celu NBP.\n\nLekkiego spadku inflacji - do 3,0 proc. spodziewają się natomiast ekonomiści ",
+      "date_published": "2026-12-21T06:30:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/srednia-cena-koszyka-zakupowego-w-listopadzie-spadla-o-025-proc-mdm-asm-sfa",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/srednia-cena-koszyka-zakupowego-w-listopadzie-spadla-o-025-proc-mdm-asm-sfa",
+      "title": "Średnia cena koszyka zakupowego w listopadzie spadła o 0,25 proc. mdm - ASM SFA",
+      "content_html": "Średnia cena koszyka zakupowego w listopadzie spadła w Polsce o 0,25 proc. mdm, czyli o 0,79 zł i wyniosła 317,17 zł - podała agencja badawcza ASM SFA.\n\nRok do roku wartość koszyka spadła o 8,56 zł, czyli o 2,63 proc.\n\nZ danych zebranych przez ASM SFA wynika, że w listopadzie obniżki odnotowano w dziewięciu sieciach, a w czterech ceny badanych produktów były wyższe niż w październiku.\n\nNajwiększy spadek średniej ceny koszyka zakupowego odnotowano w sieci Aldi (7,56 proc.), natomiast największy wzrost – w sklepach Intermarché (14,39 proc.).\n\nDodatkowo, w analizowanym okresie, w dwóch sieciach średnia cena koszyka wyniosła mniej niż 300 zł (Auchan i Aldi).\n\n\"Listopad to drugi z rzędu miesiąc, w którym koszyk zakupowy tanieje. W ujęciu rocznym spadek się pogłębia: we wrześniu zestaw produktów był tańszy niż przed rokiem o 0,91 proc., w październiku o 2,32 proc., a w listopadzie już o 2,63 proc.. W tym samym czasie ceny towarów i usług konsumpcyjnych według GUS wzrosły o 3,1 proc., więc różnica między naszym koszykiem a inflacją w całej gospodarce przekracza 5,7 pkt. proc. Taka skala różnicy wskazuje, że presja konkurencyjna między sieciami w kategorii codziennych zakupów nie słabnie\" - napisano w komentarzu. (PAP Biznes)",
+      "date_published": "2026-12-21T06:14:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/tak-bedzie-wygladac-rekrutacja-w-2027-roku-ai-zmienia-zasady-gry-9242942.html",
       "url": "https://www.bankier.pl/wiadomosc/tak-bedzie-wygladac-rekrutacja-w-2027-roku-ai-zmienia-zasady-gry-9242942.html",
       "title": "Tak będzie wyglądać rekrutacja w 2027 roku. AI zmienia zasady gry",
       "content_html": "Sztuczna inteligencja coraz częściej wspiera rekruterów, analityków i działy kadrowe. W 2027 roku firmy będą szerzej wykorzystywać AI w systemach, z których już korzystają. Zmieni się również znaczenie kompetencji pracowników. Tymczasem rozwój technologii przynosi nowe wyzwania związane z bezpieczeństwem rekrutacji.",
-      "date_published": "2026-12-21T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/dostep-do-pieniedzy-na-ike-i-ikze-wyplata-zwrot-czy-transfer-co-zmienia-sie-w-twoim-portfelu-9242941.html",
-      "url": "https://www.bankier.pl/wiadomosc/dostep-do-pieniedzy-na-ike-i-ikze-wyplata-zwrot-czy-transfer-co-zmienia-sie-w-twoim-portfelu-9242941.html",
-      "title": "Dostęp do pieniędzy na IKE i IKZE. Wypłata, zwrot czy transfer – co zmienia się w Twoim portfelu?",
-      "content_html": "Środki gromadzone na IKE i IKZE są w pełni prywatną własnością oszczędzającego i nie przepadają ani w razie zmiany planów, ani po śmierci właściciela. Choć pieniądze można wycofać w dowolnym momencie, sposób oraz moment wyjścia z inwestycji decydują o tym, czy zapłacisz 0%, 10%, 19%, a nawet 32% podatku.",
       "date_published": "2026-12-21T06:00:00+01:00",
       "source": "Bankier.pl"
     },
@@ -41,6 +113,22 @@
       "url": "https://www.bankier.pl/wiadomosc/najbardziej-uniwersalne-konta-osobiste-z-premia-grudzien-2026-r-9242945.html",
       "title": "Najbardziej uniwersalne konta osobiste z premią - grudzień 2026 r.",
       "content_html": "Które konto osobiste faktycznie jest za zero, oferuje pełny pakiet płatności telefonem i zegarkiem, a przy okazji pozwala zgarnąć premię bez wielomiesięcznych zobowiązań? Oceniliśmy 19 flagowych rachunków na rynku i na podstawie dziesięciu parametrów wybraliśmy najbardziej uniwersalną ofertę na koniec 2026 r.",
+      "date_published": "2026-12-21T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/trump-reaguje-na-tajny-raport-wywiadu-nasze-wybory-sa-sfalszowane-9242947.html",
+      "url": "https://www.bankier.pl/wiadomosc/trump-reaguje-na-tajny-raport-wywiadu-nasze-wybory-sa-sfalszowane-9242947.html",
+      "title": "Trump reaguje na tajny raport wywiadu. „Nasze wybory są sfałszowane”",
+      "content_html": "Prezydent USA Donald Trump oznajmił w niedzielę, że wybory w USA są sfałszowane. Skomentował w ten sposób niejawny raport wywiadowczy na temat ingerencji obcych państw w ostatnie wybory połówkowe.",
+      "date_published": "2026-12-21T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/dostep-do-pieniedzy-na-ike-i-ikze-wyplata-zwrot-czy-transfer-co-zmienia-sie-w-twoim-portfelu-9242941.html",
+      "url": "https://www.bankier.pl/wiadomosc/dostep-do-pieniedzy-na-ike-i-ikze-wyplata-zwrot-czy-transfer-co-zmienia-sie-w-twoim-portfelu-9242941.html",
+      "title": "Dostęp do pieniędzy na IKE i IKZE. Wypłata, zwrot czy transfer – co zmienia się w Twoim portfelu?",
+      "content_html": "Środki gromadzone na IKE i IKZE są w pełni prywatną własnością oszczędzającego i nie przepadają ani w razie zmiany planów, ani po śmierci właściciela. Choć pieniądze można wycofać w dowolnym momencie, sposób oraz moment wyjścia z inwestycji decydują o tym, czy zapłacisz 0%, 10%, 19%, a nawet 32% podatku.",
       "date_published": "2026-12-21T06:00:00+01:00",
       "source": "Bankier.pl"
     },
@@ -93,26 +181,18 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/srednio-226-tys-zl-dlugu-na-firme-oto-najbardziej-zadluzona-branza-w-polsce-9242936.html",
-      "url": "https://www.bankier.pl/wiadomosc/srednio-226-tys-zl-dlugu-na-firme-oto-najbardziej-zadluzona-branza-w-polsce-9242936.html",
-      "title": "Średnio 226 tys. zł długu na firmę. Oto najbardziej zadłużona branża w Polsce",
-      "content_html": "Zadłużenie polskich przedsiębiorstw przemysłowych sięga 1,44 mld zł - wynika z danych Krajowego Rejestru Długów (KRD). W rejestrze widnieje 23,6 tys. przedsiębiorstw z branży, a ich średnie zadłużenie wynosi 60,9 tys. zł.",
+      "id": "https://www.bankier.pl/wiadomosc/mocodawca-od-34-lat-czeka-na-wyrok-zwrot-w-procesie-o-zabojstwo-jaroszewiczow-9242933.html",
+      "url": "https://www.bankier.pl/wiadomosc/mocodawca-od-34-lat-czeka-na-wyrok-zwrot-w-procesie-o-zabojstwo-jaroszewiczow-9242933.html",
+      "title": "\"Mocodawca od 34 lat czeka na wyrok\". Zwrot w procesie o zabójstwo Jaroszewiczów",
+      "content_html": "Sąd Apelacyjny w Warszawie we wtorek miał zająć się kwestią prawidłowości obsady sądu I instancji, który w 2024 r. uniewinnił oskarżonych m.in. o zabójstwo w 1992 r. Piotra Jaroszewicza i jego żony. Posiedzenie jednak odroczono z powodu wniosku o wyłączenie sędzi przewodniczącej składowi w SA.",
       "date_published": "2026-12-20T15:00:00+01:00",
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/kto-w-europie-jest-najbardziej-zadowolony-z-zycia-zaskakujace-dane-o-wieku-i-dochodach-9242935.html",
-      "url": "https://www.bankier.pl/wiadomosc/kto-w-europie-jest-najbardziej-zadowolony-z-zycia-zaskakujace-dane-o-wieku-i-dochodach-9242935.html",
-      "title": "EUROSTAT Kto w Europie jest najbardziej zadowolony z życia? Zaskakujące dane o wieku i dochodach",
-      "content_html": "Polska znalazła się wśród pięciu państw Unii Europejskiej o najwyższym poziomie satysfakcji z życia w 2025 r. - wynika z danych Eurostatu. Polacy ocenili zadowolenie ze swojego życia średnio na 7,7 pkt. w dziesięciostopniowej skali, wobec średniej unijnej wynoszącej 7,2 pkt.",
-      "date_published": "2026-12-20T15:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/rzad-zaprezentowal-pakiet-inwestycji-ktory-ma-poprawic-cyberbezpieczenstwo-9242934.html",
-      "url": "https://www.bankier.pl/wiadomosc/rzad-zaprezentowal-pakiet-inwestycji-ktory-ma-poprawic-cyberbezpieczenstwo-9242934.html",
-      "title": "DANIA Rząd zaprezentował pakiet inwestycji, który ma poprawić cyberbezpieczeństwo",
-      "content_html": "Rząd Danii przeznaczy 822 mln koron (około 110 mln euro) na poprawę cyberbezpieczeństwa w kilkunastu obszarach w latach 2027-30 – wynika z pakietu inwestycji zaprezentowanego w Kopenhadze.",
+      "id": "https://www.bankier.pl/wiadomosc/liczba-pilnych-skierowan-na-rezonans-wzrosla-trzykrotnie-ida-zmiany-w-nfz-9242932.html",
+      "url": "https://www.bankier.pl/wiadomosc/liczba-pilnych-skierowan-na-rezonans-wzrosla-trzykrotnie-ida-zmiany-w-nfz-9242932.html",
+      "title": "Liczba pilnych skierowań na rezonans wzrosła trzykrotnie. Idą zmiany w NFZ",
+      "content_html": "Dawka promieniowania jonizującego na mieszkańca Polski wzrosła ponad trzykrotnie w ciągu dekady i jest 2,5 raza wyższa od średniej europejskiej – wynika z raportu zespołu ekspertów przy Ministerstwie Zdrowia. Zalecają oni m.in. elektroniczne opisy badań obrazowych.",
       "date_published": "2026-12-20T15:00:00+01:00",
       "source": "Bankier.pl"
     },
@@ -133,35 +213,19 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/mocodawca-od-34-lat-czeka-na-wyrok-zwrot-w-procesie-o-zabojstwo-jaroszewiczow-9242933.html",
-      "url": "https://www.bankier.pl/wiadomosc/mocodawca-od-34-lat-czeka-na-wyrok-zwrot-w-procesie-o-zabojstwo-jaroszewiczow-9242933.html",
-      "title": "\"Mocodawca od 34 lat czeka na wyrok\". Zwrot w procesie o zabójstwo Jaroszewiczów",
-      "content_html": "Sąd Apelacyjny w Warszawie we wtorek miał zająć się kwestią prawidłowości obsady sądu I instancji, który w 2024 r. uniewinnił oskarżonych m.in. o zabójstwo w 1992 r. Piotra Jaroszewicza i jego żony. Posiedzenie jednak odroczono z powodu wniosku o wyłączenie sędzi przewodniczącej składowi w SA.",
-      "date_published": "2026-12-20T15:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/liczba-pilnych-skierowan-na-rezonans-wzrosla-trzykrotnie-ida-zmiany-w-nfz-9242932.html",
-      "url": "https://www.bankier.pl/wiadomosc/liczba-pilnych-skierowan-na-rezonans-wzrosla-trzykrotnie-ida-zmiany-w-nfz-9242932.html",
-      "title": "Liczba pilnych skierowań na rezonans wzrosła trzykrotnie. Idą zmiany w NFZ",
-      "content_html": "Dawka promieniowania jonizującego na mieszkańca Polski wzrosła ponad trzykrotnie w ciągu dekady i jest 2,5 raza wyższa od średniej europejskiej – wynika z raportu zespołu ekspertów przy Ministerstwie Zdrowia. Zalecają oni m.in. elektroniczne opisy badań obrazowych.",
+      "id": "https://www.bankier.pl/wiadomosc/srednio-226-tys-zl-dlugu-na-firme-oto-najbardziej-zadluzona-branza-w-polsce-9242936.html",
+      "url": "https://www.bankier.pl/wiadomosc/srednio-226-tys-zl-dlugu-na-firme-oto-najbardziej-zadluzona-branza-w-polsce-9242936.html",
+      "title": "Średnio 226 tys. zł długu na firmę. Oto najbardziej zadłużona branża w Polsce",
+      "content_html": "Zadłużenie polskich przedsiębiorstw przemysłowych sięga 1,44 mld zł - wynika z danych Krajowego Rejestru Długów (KRD). W rejestrze widnieje 23,6 tys. przedsiębiorstw z branży, a ich średnie zadłużenie wynosi 60,9 tys. zł.",
       "date_published": "2026-12-20T15:00:00+01:00",
       "source": "Bankier.pl"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/pekao-szykuje-oferte-na-konta-oki-nawet-100-tys-zl-z-ulga-9242927.html",
       "url": "https://www.bankier.pl/wiadomosc/pekao-szykuje-oferte-na-konta-oki-nawet-100-tys-zl-z-ulga-9242927.html",
-      "title": "Pekao szykuje ofertę na konta OKI. Nawet 100 tys. zł z ulgą",
-      "content_html": "Bank Pekao uruchomi na początku stycznia Osobiste Konta Inwestycyjne (OKI), które umożliwią klientom oszczędzanie i inwestowanie z wykorzystaniem nowych preferencji podatkowych. Nowe rozwiązanie Pekao skieruje do szerokiej grupy odbiorców: klientów zainteresowanych tylko bezpiecznym lokowaniem środków, osób rozpoczynających inwestowanie, a także bardziej doświadczonych inwestorów, którzy chcą budować zdywersyfikowane portfele i korzystać z preferencji, jakie dają OKI.",
+      "title": "Pekao szykuje ofertę na konta OKI. Nawet 100 tys. zł z ulgą Bank Pekao uruchomi na początku stycznia Osobiste Konta Inwestycyjne (OKI), które umożliwią klientom oszczędzanie i inwestowanie z wykorzystaniem nowych preferencji podatkowych. Nowe rozwiązanie Pekao skieruje do szerokiej grupy odbiorców: klientów zainteresowanych tylko bezpiecznym lokowaniem środków, osób rozpoczynających inwestowanie, a także bardziej doświadczonych inwestorów, którzy chcą budować zdywersyfikowane portfele i korzystać z preferencji, jakie dają OKI.",
+      "content_html": "",
       "date_published": "2026-12-20T14:26:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/ataki-huti-na-obiekty-energetyczne-saudyjska-koalicja-zapowiada-zdecydowany-odwet-9242929.html",
-      "url": "https://www.bankier.pl/wiadomosc/ataki-huti-na-obiekty-energetyczne-saudyjska-koalicja-zapowiada-zdecydowany-odwet-9242929.html",
-      "title": "Ataki Huti na obiekty energetyczne. Saudyjska koalicja zapowiada zdecydowany odwet",
-      "content_html": "Dron wystrzelony przez jemeńskich rebeliantów Huti uderzył w należący do firmy Khazeen zakład składowania gazu płynnego w saudyjskim mieście Dżudda nad Morzem Czerwonym – poinformowała w niedzielę koalicja pod przewodnictwem Arabii Saudyjskiej.",
-      "date_published": "2026-12-20T14:00:00+01:00",
       "source": "Bankier.pl"
     }
   ]
