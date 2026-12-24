@@ -5,18 +5,98 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1292",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1292",
+      "title": "Rentowności obligacji wybranych państw (tabela)",
+      "content_html": "Poniżej zestawienie rentowności obligacji wybranych państw. W tabeli kolejno rentowność aktualna, rentowność dzień wcześniej, pięć dni wcześniej, miesiąc wcześniej, trzy miesiące wcześniej i dwanaście miesięcy wcześniej (w proc.)\n\nRentowności dla typowych obligacji, podane za agencją Bloomberg.(PAP Biznes)",
+      "date_published": "2026-12-24T06:30:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1953",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1953",
+      "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+      "content_html": "Notowania metali bazowych na London Metal Exchange, uprawnień EUA do emisji CO2, ceny węgla energetycznego ARA na przyszły rok oraz ceny paliw.",
+      "date_published": "2026-12-24T06:29:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1732",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1732",
+      "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+      "content_html": "Poniżej zamknięcia i zmiany indeksów w USA, Kanadzie, Meksyku, Brazylii i Kolumbii:",
+      "date_published": "2026-12-24T06:28:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/zamknieta-autostrada-i-zloty-posag-nietypowy-przebieg-szczytu-g20-w-usa-9243834.html",
+      "url": "https://www.bankier.pl/wiadomosc/zamknieta-autostrada-i-zloty-posag-nietypowy-przebieg-szczytu-g20-w-usa-9243834.html",
+      "title": "Zamknięta autostrada i złoty posąg. Nietypowy przebieg szczytu G20 w USA",
+      "content_html": "Szczyt G20 w Miami był pod wieloma względami historyczny i inny od pozostałych dyplomatycznych imprez. Był też taki, jak jego gospodarz: chaotyczny, ostentacyjny i mieszający sprawy państwa i biznesu.",
+      "date_published": "2026-12-24T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/setki-dziennikarzy-za-kratami-raport-cpj-ujawnia-skale-zarzutow-przeciwko-prasie-9243833.html",
+      "url": "https://www.bankier.pl/wiadomosc/setki-dziennikarzy-za-kratami-raport-cpj-ujawnia-skale-zarzutow-przeciwko-prasie-9243833.html",
+      "title": "IZRAEL Setki dziennikarzy za kratami. Raport CPJ ujawnia skalę zarzutów przeciwko prasie",
+      "content_html": "Izrael przetrzymuje bez postawienia zarzutów najwięcej dziennikarzy na świecie - 24, a pod względem ogólnej liczby więzionych przedstawicieli mediów zajmuje drugie miejsce (37 osób) po Chinach (45) – wynika z opublikowanego w środę dorocznego raportu Komitetu Ochrony Dziennikarzy (CPJ).",
+      "date_published": "2026-12-24T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/ustawa-obronna-usa-na-115-bln-dolarow-utknela-w-kongresie-trzy-programy-wspolpracy-z-polska-9243832.html",
+      "url": "https://www.bankier.pl/wiadomosc/ustawa-obronna-usa-na-115-bln-dolarow-utknela-w-kongresie-trzy-programy-wspolpracy-z-polska-9243832.html",
+      "title": "Ustawa obronna USA na 1,15 bln dolarów utknęła w Kongresie. Trzy programy współpracy z Polską",
+      "content_html": "Jest mało prawdopodobne, by ustawa o wydatkach obronnych USA (NDAA) została przyjęta przez Kongres przed końcem roku. W tym przypadku to Demokraci będą mieli decydujący wpływ na jej nowy kształt. Według polskich władz Demokraci zapowiedzieli, że znajdą się tam korzystne dla Polski sformułowania.",
+      "date_published": "2026-12-24T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/brakuje-nowych-biur-w-polsce-czynsze-pojda-w-gore-9243829.html",
       "url": "https://www.bankier.pl/wiadomosc/brakuje-nowych-biur-w-polsce-czynsze-pojda-w-gore-9243829.html",
-      "title": "RAPORT Brakuje nowych biur w Polsce. Czynsze pójdą w górę W 2026 roku na główne rynki w Polsce trafi około 148 tys. m kw. nowej powierzchni biurowej, blisko 30 proc. więcej rdr. W 2027 roku nowa podaż może utrzymać się na zbliżonym poziomie i wynieść ok. 150 tys. m kw. - ocenia firma doradcza JLL. Eksperci przewidują w przyszłym roku stabilizację popytu.",
-      "content_html": "",
+      "title": "RAPORT Brakuje nowych biur w Polsce. Czynsze pójdą w górę",
+      "content_html": "W 2026 roku na główne rynki w Polsce trafi około 148 tys. m kw. nowej powierzchni biurowej, blisko 30 proc. więcej rdr. W 2027 roku nowa podaż może utrzymać się na zbliżonym poziomie i wynieść ok. 150 tys. m kw. - ocenia firma doradcza JLL. Eksperci przewidują w przyszłym roku stabilizację popytu.",
+      "date_published": "2026-12-24T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/bronic-ukrainy-powinni-wszyscy-ukrainski-minister-ds-weteranow-zaciaga-sie-do-wojska-9243828.html",
+      "url": "https://www.bankier.pl/wiadomosc/bronic-ukrainy-powinni-wszyscy-ukrainski-minister-ds-weteranow-zaciaga-sie-do-wojska-9243828.html",
+      "title": "\"Bronić Ukrainy powinni wszyscy\". Ukraiński minister ds. weteranów zaciąga się do wojska",
+      "content_html": "Krytykowany przez środowiska ukraińskich kombatantów minister ds. weteranów Witalij Kim ogłosił w poniedziałek, że podjął decyzję o zaciągnięciu się do wojska. Oświadczył, że chce przejść przez wszystkie etapy – od szkolenia do bezpośredniej służby.",
+      "date_published": "2026-12-24T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/kopalnia-wujek-oficjalnie-zabytkiem-choc-jest-w-likwidacji-jeszcze-wisza-ubrania-gornikow-z-1981-r-9243827.html",
+      "url": "https://www.bankier.pl/wiadomosc/kopalnia-wujek-oficjalnie-zabytkiem-choc-jest-w-likwidacji-jeszcze-wisza-ubrania-gornikow-z-1981-r-9243827.html",
+      "title": "Kopalnia Wujek oficjalnie zabytkiem, choć jest w likwidacji. Jeszcze wiszą ubrania górników z 1981 r.",
+      "content_html": "Kopalnia Wujek w Katowicach została wpisana do rejestru zabytków woj. śląskiego – poinformował PAP Wojewódzki Urząd Ochrony Zabytków w Katowicach. Konserwator wskazał na architektoniczną i historyczną wartość obiektów, które zdecydował się objąć ochroną.",
+      "date_published": "2026-12-24T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/klopoty-ze-splata-hipoteki-jest-kilka-opcji-ratunku-9243825.html",
+      "url": "https://www.bankier.pl/wiadomosc/klopoty-ze-splata-hipoteki-jest-kilka-opcji-ratunku-9243825.html",
+      "title": "Kłopoty ze spłatą hipoteki? Jest kilka opcji ratunku",
+      "content_html": "Splot niekorzystnych zdarzeń może sprawić, że rata kredytu hipotecznego okaże się nadmiernym obciążeniem dla domowego budżetu. Zależnie od tego, czy problem jest przejściowy czy poważniejszy, mamy kilka opcji do wykorzystania.",
+      "date_published": "2026-12-24T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/banki-zaczynaja-podnosic-stawki-ale-roczny-bilans-jest-ujemny-maksimum-na-lokatach-to-dzis-62-9243824.html",
+      "url": "https://www.bankier.pl/wiadomosc/banki-zaczynaja-podnosic-stawki-ale-roczny-bilans-jest-ujemny-maksimum-na-lokatach-to-dzis-62-9243824.html",
+      "title": "Banki zaczynają podnosić stawki, ale roczny bilans jest ujemny. Maksimum na lokatach to dziś 6,2%",
+      "content_html": "Tylko jedna obniżka stóp procentowych i pierwsze podwyżki na kontach oszczędnościowych – 2026 r. był dla oszczędzających zdecydowanie spokojniejszy. Nie wszędzie jednak widać poprawę. Liderzy w zestawieniach depozytów z tzw. haczykami płacą mniej niż rok temu, podczas gdy oferty bez warunków wyszły w tym roku obronną ręką.",
       "date_published": "2026-12-24T06:00:00+01:00",
       "source": "Bankier.pl"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-po-zderzeniu-czolowym-chiny-i-cla-zatopily-akcje-producentow-aut-9243823.html",
       "url": "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-po-zderzeniu-czolowym-chiny-i-cla-zatopily-akcje-producentow-aut-9243823.html",
-      "title": "PODSUMOWANIE 2026 Europejska motoryzacja po zderzeniu czołowym. Chiny i cła zatopiły akcje producentów aut Rok 2026 zapisze się w historii europejskiej motoryzacji jako moment bolesnego zderzenia z nową rzeczywistością. Choć szeroki europejski rynek akcji radził sobie solidnie, to jednak sektor motoryzacyjny znalazł się po przeciwnej stronie barykady. Branżowy benchmark STOXX Europe 600 Automobiles & Parts stracił od stycznia około 17%-19%, stając się jednym z najsłabszych segmentów na parkietach Starego Kontynentu.",
-      "content_html": "",
+      "title": "PODSUMOWANIE 2026 Europejska motoryzacja po zderzeniu czołowym. Chiny i cła zatopiły akcje producentów aut",
+      "content_html": "Rok 2026 zapisze się w historii europejskiej motoryzacji jako moment bolesnego zderzenia z nową rzeczywistością. Choć szeroki europejski rynek akcji radził sobie solidnie, to jednak sektor motoryzacyjny znalazł się po przeciwnej stronie barykady. Branżowy benchmark STOXX Europe 600 Automobiles & Parts stracił od stycznia około 17%-19%, stając się jednym z najsłabszych segmentów na parkietach Starego Kontynentu.",
       "date_published": "2026-12-24T06:00:00+01:00",
       "source": "Bankier.pl"
     },
@@ -47,8 +127,8 @@
     {
       "id": "https://www.bankier.pl/wiadomosc/michal-lotoszynski-wiceprezesem-orlenu-d-finansowych-9243880.html",
       "url": "https://www.bankier.pl/wiadomosc/michal-lotoszynski-wiceprezesem-orlenu-d-finansowych-9243880.html",
-      "title": "Michał Łotoszyński wiceprezesem Orlenu d. finansowych Rada nadzorcza Orlenu powołała Michała Łotoszyńskiego z początkiem 28 grudnia 2026 roku na funkcję wiceprezesa ds. finansowych trwającej kadencji - podał Orlen w komunikacie.",
-      "content_html": "",
+      "title": "Michał Łotoszyński wiceprezesem Orlenu d. finansowych",
+      "content_html": "Rada nadzorcza Orlenu powołała Michała Łotoszyńskiego z początkiem 28 grudnia 2026 roku na funkcję wiceprezesa ds. finansowych trwającej kadencji - podał Orlen w komunikacie.",
       "date_published": "2026-12-23T21:40:00+01:00",
       "source": "Bankier.pl"
     },
@@ -69,10 +149,18 @@
       "source": "PAP Biznes"
     },
     {
+      "id": "https://www.bankier.pl/wiadomosc/goraco-nad-baltykiem-tuz-przed-wigilia-polskie-mysliwce-przechwycily-rosyjski-su-24-9243816.html",
+      "url": "https://www.bankier.pl/wiadomosc/goraco-nad-baltykiem-tuz-przed-wigilia-polskie-mysliwce-przechwycily-rosyjski-su-24-9243816.html",
+      "title": "Gorąco nad Bałtykiem tuż przed Wigilią. Polskie myśliwce przechwyciły rosyjski Su-24",
+      "content_html": "Wicepremier, szef MON Władysław Kosiniak-Kamysz przekazał w środę, że tego dnia ok. 70 km na północ od Koszalina, na wodach międzynarodowych Bałtyku polska para myśliwców przechwyciła rosyjski samolot rozpoznawczy Su-24MR z wyłączonym transponderem. Nie doszło do naruszenia naszej przestrzeni powietrznej - dodał.",
+      "date_published": "2026-12-23T18:52:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/spolka-zalezna-gk-immobile-ma-list-intencyjny-ws-kupna-ghelamco-hotel-9243808.html",
       "url": "https://www.bankier.pl/wiadomosc/spolka-zalezna-gk-immobile-ma-list-intencyjny-ws-kupna-ghelamco-hotel-9243808.html",
-      "title": "Spółka zależna GK Immobile ma list intencyjny ws. kupna Ghelamco Hotel Focus Hotels, spółka zależna GK Immobile, zawarła ze spółkami z grupy Ghelamco list intencyjny w sprawie kupna 100 proc. udziałów w Ghelamco Hotel, spółce prowadzącej jako najemca dwa hotele w Warszawie - podało Immobile w komunikacie.",
-      "content_html": "",
+      "title": "Spółka zależna GK Immobile ma list intencyjny ws. kupna Ghelamco Hotel",
+      "content_html": "Focus Hotels, spółka zależna GK Immobile, zawarła ze spółkami z grupy Ghelamco list intencyjny w sprawie kupna 100 proc. udziałów w Ghelamco Hotel, spółce prowadzącej jako najemca dwa hotele w Warszawie - podało Immobile w komunikacie.",
       "date_published": "2026-12-23T18:45:00+01:00",
       "source": "Bankier.pl"
     },
@@ -87,9 +175,17 @@
     {
       "id": "https://www.bankier.pl/wiadomosc/lpp-ma-porozumienie-ws-opcji-put-dla-udzialow-w-re-trading-9243807.html",
       "url": "https://www.bankier.pl/wiadomosc/lpp-ma-porozumienie-ws-opcji-put-dla-udzialow-w-re-trading-9243807.html",
-      "title": "LPP ma porozumienie ws. opcji put dla udziałów w Re Trading Grupa LPP zawarła porozumienie dotyczące opcji put i ceny sprzedaży 5 proc. udziałów w OOO Re Trading z siedzibą w Moskwie - podało LPP w komunikacie.",
-      "content_html": "",
+      "title": "LPP ma porozumienie ws. opcji put dla udziałów w Re Trading",
+      "content_html": "Grupa LPP zawarła porozumienie dotyczące opcji put i ceny sprzedaży 5 proc. udziałów w OOO Re Trading z siedzibą w Moskwie - podało LPP w komunikacie.",
       "date_published": "2026-12-23T18:40:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/inflacja-w-usa-znow-straszy-warsh-nie-slucha-trumpa-i-stawia-na-podwyzki-stop-9243815.html",
+      "url": "https://www.bankier.pl/wiadomosc/inflacja-w-usa-znow-straszy-warsh-nie-slucha-trumpa-i-stawia-na-podwyzki-stop-9243815.html",
+      "title": "Inflacja w USA znów straszy. Warsh nie słucha Trumpa i stawia na podwyżki stóp",
+      "content_html": "Wykorzystywany przez Rezerwę Federalną wskaźnik wzrostu cen - bazowy PCE, wzrósł w listopadzie do poziomu 3,4 proc., najwyższego od trzech lat. Najwyższe od 2023 r. jest też tempo wzrostu PKB, które osiągnęło 4,3 proc. w trzecim kwartale.",
+      "date_published": "2026-12-23T18:39:00+01:00",
       "source": "Bankier.pl"
     },
     {
@@ -99,6 +195,30 @@
       "content_html": "Grupa LPP zawarła porozumienie dotyczące opcji put i ceny sprzedaży 5 proc. udziałów w OOO Re Trading z siedzibą w Moskwie - podało LPP w komunikacie.\n\nPorozumienie zostało zawarte z General Consulting Services - FZCO (GCS) z siedzibą w Dubaju i pierwotnym nabywcą tych 5 proc. udziałów, w celu uniknięcia potencjalnych ryzyk prawnych.\n\nNa mocy porozumienia GCS (i pierwotny nabywca) nieodwołalnie zrzekli się prawa do żądania nabycia przez LPP 5 proc. udziałów w Re Trading (tj. realizacji opcji put) i potwierdzili, że z tego prawa nie skorzystali, a umowa opcji put dotycząca tych udziałów została rozwiązana.\n\nSpółka LPP zrzekła się roszczenia o zapłatę niezapłaconej części ceny za 5 proc. udziałów w Re Trading w łącznej kwocie 4,74 mln USD.\n\n\"Zrzeczenie się przez spółkę roszczenia o zapłatę pozostałej części ceny nie wpływa na sytuację finansową i rachunkową spółki. Całość wierzytelności z tytułu niezapłaconej ceny za udziały w Re Trading została objęta odpisem aktualizującym, o którym spółka informowała w raporcie bieżącym nr 23/2025. Porozumienie nie pociąga za sobą żadnych zdarzeń i operacji księgowych dotyczących historycznych czy przyszłych wyników\" - napisano.\n\nPorozumienie nie obejmuje roszczeń LPP wobec Far East Services - FZCO ani wobec Re Trading, w tym roszczeń z tytułu ceny sprzedaży towarów.\n\nJak podano, LPP zawarło porozumienie w celu potwierdzenia, że GCS nie skorzysta z opcji put, a także w celu uniknięcia potencjalnych sporów i związanych z nimi kosztów.\n\nZgodnie z umowami zawartymi w 2022 r., możliwość skorzystania z opcji put przez nabywców udziałów w Re Trading wygasa definitywnie z dniem 25 grudnia 2026 r. Spółka nie posiada informacji o zamiarze skorzystania z opcji put przez drugiego nabywcę, tj. FES, posiadającego 95 proc. udziałów w Re Trading. (PAP Biznes)",
       "date_published": "2026-12-23T18:36:00+01:00",
       "source": "PAP Biznes"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/cyberatak-w-sieci-netto-poszkodowanych-moze-byc-nawet-175-tys-osob-9243813.html",
+      "url": "https://www.bankier.pl/wiadomosc/cyberatak-w-sieci-netto-poszkodowanych-moze-byc-nawet-175-tys-osob-9243813.html",
+      "title": "Cyberatak w sieci Netto. Poszkodowanych może być nawet 175 tys. osób",
+      "content_html": "Duński koncern Salling Group, właściciel m.in. sieci sklepów spożywczych Netto, poinformował w środę, że padł ofiarą ataku hakerskiego. Incydent nie dotyczy jednak klientów w Polsce.",
+      "date_published": "2026-12-23T18:23:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/prawie-milion-mieszkancow-kijowa-bez-pradu-w-tle-swiateczny-rozejm-9243810.html",
+      "url": "https://www.bankier.pl/wiadomosc/prawie-milion-mieszkancow-kijowa-bez-pradu-w-tle-swiateczny-rozejm-9243810.html",
+      "title": "Prawie milion mieszkańców Kijowa bez prądu. W tle świąteczny \"rozejm\"",
+      "content_html": "Zmasowany rosyjski atak na Kijów, przeprowadzony ostatniej nocy i w środę rano, był wymierzony w obiekty infrastruktury krytycznej i w jego wyniku prawie milion mieszkańców Kijowa zostało bez prądu – ocenił dyrektor programów energetycznych i infrastrukturalnych think tanku Centrum Razumkowa Wołodymyr Omelczenko.",
+      "date_published": "2026-12-23T18:15:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/2812-mld-zl-deficytu-i-rekordowe-wydatki-budzet-na-2027-r-z-podpisem-prezydenta-9243804.html",
+      "url": "https://www.bankier.pl/wiadomosc/2812-mld-zl-deficytu-i-rekordowe-wydatki-budzet-na-2027-r-z-podpisem-prezydenta-9243804.html",
+      "title": "281,2 mld zł deficytu i rekordowe wydatki. Budżet na 2027 r. z podpisem prezydenta",
+      "content_html": "Prezydent Karol Nawrocki podpisał ustawę budżetową na 2027 r. - poinformował w środę rzecznik głowy państwa Rafał Leśkiewicz. Podkreślił, że nie jest to akceptacja polityki finansowej rządu, a Nawrocki oczekuje wiarygodnego planu naprawy finansów publicznych.",
+      "date_published": "2026-12-23T18:15:00+01:00",
+      "source": "Bankier.pl"
     },
     {
       "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-indeksy-w-europie-na-plusach-piata-sesje-z-rzedu",
@@ -119,18 +239,18 @@
     {
       "id": "https://www.bankier.pl/wiadomosc/astarta-sfinalizowala-sprzedaz-spolki-rolnej-9243793.html",
       "url": "https://www.bankier.pl/wiadomosc/astarta-sfinalizowala-sprzedaz-spolki-rolnej-9243793.html",
-      "title": "Astarta sfinalizowała sprzedaż spółki rolnej Spółka zależna Astarty Holding sfinalizowała sprzedaż Chernihiv Eko Plus, podmiotu prowadzącego działalność rolniczą, obejmującego ok. 4 tys. ha gruntów rolnych wraz z powiązaną infrastrukturą - podała Astarta w komunikacie.",
-      "content_html": "",
+      "title": "Astarta sfinalizowała sprzedaż spółki rolnej",
+      "content_html": "Spółka zależna Astarty Holding sfinalizowała sprzedaż Chernihiv Eko Plus, podmiotu prowadzącego działalność rolniczą, obejmującego ok. 4 tys. ha gruntów rolnych wraz z powiązaną infrastrukturą - podała Astarta w komunikacie.",
       "date_published": "2026-12-23T17:50:00+01:00",
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/astarta-sfinalizowala-sprzedaz-spolki-rolnej",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/astarta-sfinalizowala-sprzedaz-spolki-rolnej",
-      "title": "Astarta sfinalizowała sprzedaż spółki rolnej",
-      "content_html": "Spółka zależna Astarty Holding sfinalizowała sprzedaż Chernihiv Eko Plus, podmiotu prowadzącego działalność rolniczą, obejmującego ok. 4 tys. ha gruntów rolnych wraz z powiązaną infrastrukturą - podała Astarta w komunikacie.\n\nJak podano, transakcja wpisuje się w strategię optymalizacji banku ziemi Astarty i pozwoli spółce skoncentrować działalność w kluczowych regionach operacyjnych. (PAP Biznes)",
-      "date_published": "2026-12-23T17:46:00+01:00",
-      "source": "PAP Biznes"
+      "id": "https://www.bankier.pl/wiadomosc/francja-zmienia-termin-wyborow-prezydenckich-w-tle-obawy-przed-1-maja-9243812.html",
+      "url": "https://www.bankier.pl/wiadomosc/francja-zmienia-termin-wyborow-prezydenckich-w-tle-obawy-przed-1-maja-9243812.html",
+      "title": "Francja zmienia termin wyborów prezydenckich. W tle obawy przed 1 maja",
+      "content_html": "Pierwsza tura wyborów prezydenckich we Francji odbędzie się 11, a druga 25 kwietnia 2027 r. - ogłosił w środę Pałac Elizejski. Pierwotnie wybory planowano tydzień później, ale zdecydowano się na przesunięcie, by druga tura nie wypadała tuż koło obchodzonego 1 maja Święta Pracy - podała AFP.",
+      "date_published": "2026-12-23T17:49:00+01:00",
+      "source": "Bankier.pl"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/nwz-mpay-upowaznilo-zarzad-do-skupu-akcji-wlasnych-9243789.html",
@@ -139,22 +259,6 @@
       "content_html": "",
       "date_published": "2026-12-23T17:45:00+01:00",
       "source": "Bankier.pl"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/nwz-mpay-upowaznilo-zarzad-do-skupu-akcji-wlasnych",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/nwz-mpay-upowaznilo-zarzad-do-skupu-akcji-wlasnych",
-      "title": "NWZ mPay upoważniło zarząd do skupu akcji własnych",
-      "content_html": "NWZ mPay upoważniło zarząd do skupu do 17,4 mln akcji własnych w okresie do 31 grudnia 2030 roku - wynika z uchwał NWZ.\n\nCena nabycia akcji ma być nie niższa niż 0,3 zł za sztukę i nie wyższa niż 1 zł za sztukę. (PAP Biznes)",
-      "date_published": "2026-12-23T17:41:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-sroda-23-grudnia-1700",
-      "url": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-sroda-23-grudnia-1700",
-      "title": "Skrót wiadomości - środa, 23 grudnia, 17.00",
-      "content_html": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata.\n\nStopa bezrobocia w listopadzie wyniosła 5,8 proc. wobec 5,8 proc. miesiąc wcześniej - podał Główny Urząd Statystyczny.\n\nSprzedaż hurtowa przedsiębiorstw handlowych w listopadzie wzrosła o 16,6 proc. rdr, po wzroście o 7,4 proc. miesiąc wcześniej, a mdm spadła o 2,4 proc. po spadku o 2,0 proc. poprzednio - podał Główny Urząd Statystyczny.\n\nW grudniu ogólny wskaźnik syntetyczny koniunktury dla Polski wyniósł 97,4 wobec 97,5 w listopadzie - podał Główny Urząd Statystyczny.\n\nGłówny Urząd Statystyczny (GUS) poinformował, że w styczniu 2027 r. opublikuje zrewidowane dane dotyczące miesięcznej stopy bezrobocia rejestrowanego w Polsce, województwach i powiatach.\n\nIndeks wniosków o kredyt hipoteczny MBA w USA wyrównany sezonowo spadł o 6 proc. w tygodniu zakończonym 18 grudnia - podało w komunikacie Stowarzyszenie Banków Hipotecznych (MBA).\n\nDeflator PCE w USA w listopadzie wyniósł 3,8 proc. rdr, wobec konsensusu na poziomie 3,7 proc. i 3,9 proc. w poprzednim miesiącu, po korekcie - podało Biuro Analiz Ekonomicznych Departamentu Handlu.\n\nWydatki amerykańskich konsumentów w listopadzie wzrosły o 0,4 proc. mdm - podało Biuro Analiz Ekonomicznych Departamentu Handlu. Oczekiwano wzrostu o 0,3 proc. mdm po 0,2 proc. przed miesiącem, po korekcie z 0,3 proc.\n\nZamówienia na dobra trwałe w USA w listopadzie spadły o 1,6 proc. w ujęciu miesiąc do miesiąca, po wzroście o 0,1 proc. miesiąc wcześniej, po korekcie z 0,2 proc. - poinformował Departament Handlu USA w pierwszym wyliczeniu. Rynek oczekiwał spadku wskaźnika o 0,6 proc. mdm.\n\nLiczba osób ubiegających się po raz pierwszy o zasiłek dla bezrobotnych w ubiegłym tygodniu w USA wyniosła 181 tys. - poinformował Departament Pracy USA w komunikacie. Ekonomiści spodziewali się, że liczba nowych bezrobotnych wyniesie 190 tys. wobec 181 tys. poprzednio.\n\nProdukt Krajowy Brutto USA w III kw. wzrósł o 4,3 proc. w ujęciu zanualizowanym (SAAR) kwartał do kwartału - podał Departament Handlu USA w trzecim, ostatnim wyliczeniu. W II wyliczeniu szacowano 4,3 proc.\n\nSprzedaż nowych domów w USA w listopadzie wyniosła 562 tys. w ujęciu rocznym, wobec oczekiwanych 655 tys. - poinformował Departament Handlu. Miesiąc wcześniej odnotowano sprzedaż w wysokości 632 tys., po korekcie z 701 tys.\n\nMinister Finansów i Gospodarki wyemitował obligacje skarbowe o łącznej wartości nominalnej 8 mld zł przeznaczone na podwyższenie kapitału zakładowego spółki Polskie Elektrownie Jądrowe - podał resort finansów w komunikacie. Wyemitowane obligacje zostały przekazane 23 grudnia 2026 roku.\n\nMinister Finansów i Gospodarki wyemitował obligacje skarbowe o łącznej wartości nominalnej 600 mln zł przeznaczone na podwyższenie kapitału zakładowego spółki Polska Flota Handlowa - podał resort finansów w komunikacie. Wyemitowane obligacje zostały przekazane 23 grudnia 2026 roku.\n\nMinisterstwo Finansów utrzymuje oprocentowanie i marże obligacji detalicznych w ofercie na styczeń - podał resort w komunikacie.\n\nVienna Institute for International Economic Studies (WIIW) w najnowszej prognozie dla Polski ocenia, że dług publiczny w 2026 roku osiągnie poziom 68 proc. PKB - podaje Instytut w kwartalnych prognozach.\n\nMinister Finansów i Gospodarki wyemitował obligacje skarbowe o łącznej wartości nominalnej 300 mln zł przeznaczone na podwyższenie funduszu zasadniczego Śląskiego Uniwersytetu Medycznego w Katowicach - podał resort finansów w komunikacie. Wyemitowane obligacje zostały przekazane 23 grudnia 2026 roku.\n\nElectroMobility Poland (EMP) podpisała umowę z Mirbudem na projektowanie i budowę fabryki samochodów elektrycznych w Jaworznie - poinformowali przedstawiciela MAP i EMP. Wartość umowy to 1,6 mld zł - podał szef MAP.\n\nGrupa Otmuchów w 2027 r. skoncentruje się na poprawie rentowności, pełnym wykorzystaniu mocy produkcyjnych i zwiększaniu udziału eksportu – poinformowała PAP Biznes wiceprezes Monika Butz. Spółka chce rozwijać sprzedaż żelków, w tym produktów funkcjonaln",
-      "date_published": "2026-12-23T17:05:00+01:00",
-      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/rekord-przy-minimalnych-obrotach-w-roku-malo-chetnych-do-handlu-na-gieldzie-9243779.html",
