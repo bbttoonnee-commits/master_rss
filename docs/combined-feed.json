@@ -13,18 +13,18 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/banki-i-komunikatory-zmieniaja-zabezpieczenia-wymusily-to-nowe-odkrycia-ai-9243969.html",
-      "url": "https://www.bankier.pl/wiadomosc/banki-i-komunikatory-zmieniaja-zabezpieczenia-wymusily-to-nowe-odkrycia-ai-9243969.html",
-      "title": "Banki i komunikatory zmieniają zabezpieczenia. Wymusiły to nowe odkrycia AI",
-      "content_html": "Globalnie banki, przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk. Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r.",
-      "date_published": "2026-12-25T10:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/libia-odbudowuje-glowne-lotnisko-pomoga-inwestorzy-z-kataru-i-turcji-9243963.html",
       "url": "https://www.bankier.pl/wiadomosc/libia-odbudowuje-glowne-lotnisko-pomoga-inwestorzy-z-kataru-i-turcji-9243963.html",
       "title": "Libia odbudowuje główne lotnisko. Pomogą inwestorzy z Kataru i Turcji",
       "content_html": "Władze Libii ponownie otworzyły w czwartek międzynarodowe lotnisko w Trypolisie, zamknięte od 2014 r. z powodu zniszczeń wojennych. W piątek mają zostać wznowione komercyjne loty krajowe. Nie ogłoszono jeszcze terminu uruchomienia połączeń międzynarodowych – podała agencja AFP.",
+      "date_published": "2026-12-25T10:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/banki-i-komunikatory-zmieniaja-zabezpieczenia-wymusily-to-nowe-odkrycia-ai-9243969.html",
+      "url": "https://www.bankier.pl/wiadomosc/banki-i-komunikatory-zmieniaja-zabezpieczenia-wymusily-to-nowe-odkrycia-ai-9243969.html",
+      "title": "Banki i komunikatory zmieniają zabezpieczenia. Wymusiły to nowe odkrycia AI",
+      "content_html": "Globalnie banki, przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk. Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r.",
       "date_published": "2026-12-25T10:00:00+01:00",
       "source": "Bankier.pl"
     },
@@ -109,6 +109,22 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://www.bankier.pl/wiadomosc/ostatni-dzwonek-na-podatki-protokol-fed-i-sylwestrowa-inflacja-tak-rynki-pozegnaja-2026-rok-9243913.html",
+      "url": "https://www.bankier.pl/wiadomosc/ostatni-dzwonek-na-podatki-protokol-fed-i-sylwestrowa-inflacja-tak-rynki-pozegnaja-2026-rok-9243913.html",
+      "title": "TYM BĘDĄ ŻYŁY RYNKI Ostatni dzwonek na podatki, protokół Fed i sylwestrowa inflacja. Tak rynki pożegnają 2026 rok",
+      "content_html": "Ostatni tydzień 2026 roku nie będzie obfitował w publikacje makroekonomiczne, co jest typowe dla okresu między świętami a Nowym Rokiem. Najważniejszymi punktami z perspektywy inwestorów będą środowy protokół z grudniowego posiedzenia amerykańskiego FOMC oraz sylwestrowy, wstępny szacunek grudniowej inflacji w Polsce.",
+      "date_published": "2026-12-25T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/pod-tym-wzgledem-zmienna-stopa-nadal-wygrywa-w-hipotekach-9243914.html",
+      "url": "https://www.bankier.pl/wiadomosc/pod-tym-wzgledem-zmienna-stopa-nadal-wygrywa-w-hipotekach-9243914.html",
+      "title": "Pod tym względem zmienna stopa nadal wygrywa w hipotekach",
+      "content_html": "Kredyty hipoteczne ze zmiennym oprocentowaniem mają już tylko 30-procentowy udział w sprzedaży. Wybór tej formuły pozwala jednak liczyć na wyższe finansowanie, przynajmniej w niektórych bankach.",
+      "date_published": "2026-12-25T06:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/system-kaucyjny-od-braku-butelkomatow-po-miliardy-zwrotow-kiedy-rozszerzenie-9243915.html",
       "url": "https://www.bankier.pl/wiadomosc/system-kaucyjny-od-braku-butelkomatow-po-miliardy-zwrotow-kiedy-rozszerzenie-9243915.html",
       "title": "System kaucyjny: od braku butelkomatów po miliardy zwrotów. Kiedy rozszerzenie?",
@@ -141,28 +157,36 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/2512-prognoza-zatrudnienia-w-dol-o-7-pkt-proc-przez-rosnace-koszty-pracy-9243916.html",
-      "url": "https://www.bankier.pl/wiadomosc/2512-prognoza-zatrudnienia-w-dol-o-7-pkt-proc-przez-rosnace-koszty-pracy-9243916.html",
-      "title": "Prognoza zatrudnienia w dół o 7 pkt proc. przez rosnące koszty pracy",
-      "content_html": "Wzrost zatrudnienia w I kwartale 2027 r. planuje 37 proc. firm z sektora produkcji przemysłowej, a redukcje etatów ma w planach 20 proc. - wynika z Barometru Perspektyw Zatrudnienia opublikowanego w środę przez ManpowerGroup.",
-      "date_published": "2026-12-25T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/mimo-rekordowych-51-mld-pasazerow-zyski-branzy-lotniczej-drastycznie-spadna-9243918.html",
-      "url": "https://www.bankier.pl/wiadomosc/mimo-rekordowych-51-mld-pasazerow-zyski-branzy-lotniczej-drastycznie-spadna-9243918.html",
-      "title": "Mimo rekordowych 5,1 mld pasażerów zyski branży lotniczej drastycznie spadną",
-      "content_html": "Globalna branża lotnicza wypracuje w 2027 r. 13,9 mld USD zysku netto wobec 21,6 mld USD w 2026 r. - ocenia Międzynarodowe Zrzeszenie Przewoźników Powietrznych (IATA).",
-      "date_published": "2026-12-25T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/zielony-czwartek-na-wall-street-inwestorzy-licza-na-kontynuacje-rajdu-swietego-mikolaja-9243957.html",
       "url": "https://www.bankier.pl/wiadomosc/zielony-czwartek-na-wall-street-inwestorzy-licza-na-kontynuacje-rajdu-swietego-mikolaja-9243957.html",
       "title": "Zielony czwartek na Wall Street. Inwestorzy liczą na kontynuację \"rajdu Świętego Mikołaja” Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.",
       "content_html": "",
       "date_published": "2026-12-24T20:20:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-na-wall-street-wzrosty-na-koniec-swiatecznego-tygodnia",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-na-wall-street-wzrosty-na-koniec-swiatecznego-tygodnia",
+      "title": "DZIEŃ NA RYNKACH: Na Wall Street wzrosty na koniec świątecznego tygodnia",
+      "content_html": "Giełdy amerykańskie zanotowały w czwartek wzrosty, a inwestorzy liczą na kontynuację pozytywnego trendu na koniec roku w ciągu kilku dni poprzedzających i następujących po Bożym Narodzeniu, które są znane jako \"rajd Świętego Mikołaja”.\n\nDow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt.\n\nS&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia.\n\nNasdaq Composite zwyżkował o 0,63 proc. do 25.187,15 pkt.\n\nIndeks Russell 2000 zyskał 0,47 proc., do 2,701,4 pkt.\n\nNotowania w czwartek były skrócone z powodu Wigilii.\n\nCzwartek historycznie oznacza początek okresu Świętego Mikołaja na Wall Street, kiedy akcje zazwyczaj rosną w ciągu ostatnich pięciu dni handlowych roku i pierwszych dwóch stycznia.\n\nIndeks S&P 500 odnotował średni wzrost o ponad 1 proc. od 1950 roku w ciągu tych siedmiu sesji, chociaż rajd Świętego Mikołaja nie miał miejsca w ciągu ostatnich trzech lat.\n\nTodd Stankiewicz z Sykon Capital powiedział, że wyzwaniem dla indeksu S&P 500 w kontekście rajdu Świętego Mikołaja jest możliwość przekroczenia kluczowego poziomu technicznego, a konkretnie 40-tygodniowej średniej kroczącej. Indeks zamknął się powyżej tego poziomu w czwartek.\n\n„Ten ruch może okazać się bardzo korzystny w przyszłym tygodniu i dać nam większe możliwości” – powiedział dyrektor ds. inwestycji.\n\nOd początku tygodnia Dow Jones i S&P 500 wzrosły o prawie 2 proc., notując drugi z rzędu tygodniowy wzrost. Nasdaq wzrósł o ponad 1 proc. W piątek amerykańskie giełdy będą nieczynne z powodu Świąt Bożego Narodzenia.\n\nAkcje spółek chipowych przewodziły czwartkowym wzrostom, gdyż obawy dotyczące handlu między USA a Chinami osłabły po tym, jak sekretarz skarbu Scott Bessent i przedstawiciel USA ds. handlu Jamieson Greer oświadczyli, że obie strony zgodziły się na sześciomiesięczne przedłużenie rozejmu handlowego.\n\nObok Nvidii również inne akcje technologiczne, w tym Oracle i Microsoft, zyskały na wartości, podobnie jak w przypadku laboratorium AI Anthropic.\n\nAkcje spółek z branży cyberbezpieczeństwa również ponownie zyskały, ponieważ dostawcy technologii nadal obawiają się o standardy szyfrowania i bezpieczeństwo korporacyjne.\n\nAkcje producentów układów scalonych spadły w tym tygodniu po uchwaleniu przez Kongres pakietu ustaw dotyczących kontroli eksportu układów scalonych ze sztuczną inteligencją.\n\nPrezydent Donald Trump sceptycznie odnosił się do podpisania ustawy o szeroko zakrojonej kontroli eksportu. Wcześniej powiedział dziennikowi „The Wall Street Journal”, że ustawa „może spowodować znaczny spadek wartości akcji, co nie jest dla nas korzystne, ponieważ produkujemy chipy”. Później jednak powiedział NBC News, że podpisze ustawę.\n\n„Myślę, że to ustawa, która może spowodować wiele problemów, ale podpiszę ją” – powiedział Trump w czwartek.\n\n„Nie zamierzam stosować weta\" – zapewnił, dodając, że podpisze ustawę „wkrótce, jak tylko zostanie mi przesłana”.\n\nNa rynku ropy kontrakty na WTI na luty zniżkują o 0,81 proc. do 80,63 USD za baryłkę, a lutowe futures na Brent spadają o 0,07 proc. do 90,59 USD/b. (PAP Biznes)",
+      "date_published": "2026-12-24T20:20:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/tygodniowy-przeglad-z-regionu-polityka-i-gospodarka-21-24-grudnia",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/tygodniowy-przeglad-z-regionu-polityka-i-gospodarka-21-24-grudnia",
+      "title": "TYGODNIOWY PRZEGLĄD Z REGIONU: Polityka i gospodarka, 21-24 grudnia",
+      "content_html": "Poniżej przedstawiamy przegląd wiadomości politycznych i makroekonomicznych z Europy Środkowo-Wschodniej oraz Grecji i Turcji z 21-24 grudnia 2026 roku.\n\nTEMAT TYGODNIA: RUMUNIA MA BUDŻET NA 2027 Z WYŻSZYM PKB, NIŻSZYM DEFICYTEM\n\nRząd przyjął projekt ustawy budżetowej na 2027 r. Zakłada w nim wzrost PKB w wysokości 1,9 proc. po spadku o 0,2 proc. oczekiwanym w 2026 r. Deficyt sektora general government ma wynieść 5,3 proc. PKB wobec 5,8 proc. oczekiwanych w 2026 r.\n\n\"Naszym celem jest osiągnięcie deficytu na poziomie 5,3 proc. PKB w 2027 r. i 4,4 proc. w 2028 r. W związku z tym kontynuujemy proces konsolidacji budżetowej w tempie, które pozwala nam wywiązać się z naszych europejskich zobowiązań bez osłabiania potencjału wzrostu gospodarczego. Naszym celem nie jest redukcja deficytu za wszelką cenę, ale osiągnięcie tego bez narażania przyszłości gospodarczej Rumunii. Dlatego musimy zachować środki niezbędne na inwestycje, współfinansowanie projektów europejskich, rozwój infrastruktury, edukację i opiekę zdrowotną\" - powiedział premier Luca Niculescu w parlamencie.\n\nRząd zdecydował się na przyspieszoną procedurę uchwalania ustawy budżetowej, która omija zwyczajową debatę parlamentarną i głosowanie. Zamiast tego opozycja może złożyć wniosek o wotum nieufności wobec rządu.\n\nMinister finansów Alexandru Nazare powiedział, że celem budżetu jest ograniczenie nierównowag fiskalnych, a jednocześnie utrzymanie zdolności do inwestowania i wspierania rozwoju gospodarczego. Zwrócił uwagę, że deficyt na 2027 r. ma być o niemal 4 pp. niższy niż w 2024 r.\n\nW projekcie założono dalszy spadek deficytu general government do 4,4 proc. PKB w 2028 r., 3,4 proc. w 2029 r. i 2,8 proc. w 2030 r.\n\nDług publiczny ma wzrosnąć do 62,8 proc. PKB w 2027 r. z ok. 60 proc. PKB oczekiwanych w 2026 r. (wobec 58,9 proc. PKB na koniec 2025 r.).\n\n\"W budżecie Rumunii na 2027 r. przeznaczono 130,5 mld RON (26 mld USD), czyli 5,7 proc. PKB, na inwestycje, pochodzących głównie z funduszy UE\" - napisała agencja Reuters.\n\nAgencja dodała, że wzrostowi PKB ma pomóc odbicie w konsumpcji krajowej w drugiej połowie roku oraz napływ środków unijnych.\n\nW projekcie założono, że średnioroczna inflacja wyniesie 5,4 proc. w 2027 r. wobec 8,5 proc. szacowanych na 2026 r., na koniec 2027 r. ukształtuje się na poziomie 3,7 proc. rdr.\n\nPremier Luca Niculescu powiedział, że przyjęcie budżetu na rok 2027 przed końcem roku stanowi sygnał stabilności, skierowany przede wszystkim do Rumunów, środowiska biznesowego, partnerów europejskich i międzynarodowych oraz agencji ratingowych.\n\n\"Rok 2027 jest rokiem przejściowym między zakończeniem realizacji Krajowego Planu Odbudowy i Odporności (PNRR) z jednej strony a kolejnymi europejskimi ramami finansowymi z drugiej. To wyjaśnia niektóre korekty dotyczące określonych instytucji, które zrównoważymy poprzez priorytetowe traktowanie inwestycji i identyfikację innych źródeł finansowania. Jeśli jednak porównamy budżety na lata 2026 i 2027, pomijając środki z PNRR, w przyszłym roku będziemy dysponować około 50 mld RON więcej niż w tym roku, co odpowiada około 10 mld euro\" - powiedział Niculescu podczas wieczornego posiedzenia rządu. (źródło: Romania Journal, Reuters, Agerpress, SeeNews, 21-23.12)\n\n* Liczba obywateli krajów pozaunijnych, którzy opuścili Ukrainę z powodu rosyjskiej agresji na ten kraj i uzyskali objęcie ochroną tymczasową w UE wyniosła 4,38 mln na koniec października 2026 r. Oznacza to wzrost o 13.345 osób (+0,3 proc.) mdm. Największa część tych osób przebywała w Niemczech 1.306.865, tj. 29.8 proc. całości), w Polsce (848 285; 19,4 proc.) i w Hiszpanii (276 710; 6,3 proc.). Dane dotyczące Czech za październik nie są dostępne, natomiast na koniec września w kraju tym znajdowało się 391.720 osób z Ukrainy objętych ochroną tymczasową. W przeliczeniu na 1.000 mieszkańców największy odsetek osób objętych ochroną znajdowało się na Słowacji (28,2), na Cyprze (27.5) i w Polsce (23,3) przy średniej unijnej wynoszącej 9,7. (źródło: Eurostat, 22.12",
+      "date_published": "2026-12-24T13:00:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/tygodniowy-przeglad-z-regionu-biznes-i-rynki-21-24-grudnia",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/tygodniowy-przeglad-z-regionu-biznes-i-rynki-21-24-grudnia",
+      "title": "TYGODNIOWY PRZEGLĄD Z REGIONU: Biznes i Rynki, 21-24 grudnia",
+      "content_html": "Poniżej przedstawiamy przegląd wiadomości o spółkach, sektorach gospodarki i rynkach finansowych Europy Środkowo-Wschodniej oraz Grecji i Turcji z okresu 21-24 grudnia 2026 roku.\n\nTEMAT TYGODNIA: CZECHY REZYGNUJĄ Z REGULOWANIA CEN PALIW Z KOŃCEM 2026 R.\n\nRząd Czech zdecydował, że z końcem 2026 r. zniesie regulowanie cen paliw - poinformowała minister finansów Alena Schillerova. Regulowanie cen przywrócono w tym kraju od 1 października.\n\n\"Od października benzyna potaniała o 7,63 CZK, a olej napędowy o 9,20 CZK za litr. Sytuacja na światowych rynkach się stabilizuje, eksport ropy w dużej mierze został przywrócony. Dlatego z końcem roku zniesiemy regulację cen paliw. Obniżka akcyzy kosztowała budżet 7 mld, ale nie żałuję ani jednej korony\" - napisała Schillerova na platformie X.\n\n\"Będziemy nadal uważnie śledzić sytuację i w razie potrzeby oczywiście jesteśmy gotowi ponownie interweniować\" - dodała minister.\n\nCzeski rząd przywrócił limity cen benzyny i oleju napędowego od 1 października. Wcześniej obowiązywały one od początku kwietnia do końca lipca. Limity były aktualizowane codziennie. (źródło: PAP Biznes, 21.12)\n\n* Grecka PPC Group podpisała umowę przejęcia bułgarskiej spółki Mega Eco Energy, posiadającej w regionie Plewen magazyn energii o mocy 150 MW/ 360 MWh. PPC Group zbliża się także do ukończenia magazynu energii o mocy 25 MW/ 55 MWh w regionie Stara Zagora, który będzie wspierać działalność farmy PV o mocy 165 MWp. (źródło: PPC Group, 21.12)\n\n* Amerykański Senat przyjął projekt ustawy Eastern Mediterranean Gateway Act, która m.in. uznaje interkontektor gazowy między Bułgarią a Grecją jako projekt o strategicznym znaczeniu dla bezpieczeństwa energetycznej Europy. Wcześniej projekt został zaakceptowany przez Izbę Reprezentantów, obecnie czeka na podpis prezydenta Donalda Trumpa. W projekcie wśród strategicznych projektów wymieniono także m.in. planowane połączenie w zakresie energii elektrycznej między Grecją a Egiptem, Cyprem i Izraelem oraz regionalne terminale LNG. (źródło: Novinite, 21.12)\n\n* Liczba rejestracji samochodów osobowych ogółem w UE wzrosła o 5,6 proc. rdr do 10.411.358 sztuk w okresie styczeń-listopad 2026 r. Rejestracje aut elektrycznych zwiększyły się o 51,4 proc. do 2.516.499 sztuk; co stanowi 24,2 proc. całości (wobec 16,9 proc. rok wcześniej).\n\nPoniżej dane za w okres styczeń-październik 2026 r. dla poszczególnych krajów regionu\n\n* Rząd Słowacji zatwierdził plan zakupu od Turcji 40 przenośnych systemów obrony powietrznej (MANPADS) typu \"Sungur\", wyprodukowanych przez turecką firmę z branży obronnej Roketsan, za kwotę około 70 mln euro - poinformowało słowackie Ministerstwo Obrony. Według ministerstwa turecka oferta wygrała z polskim zestawem rakietowym Piorun, ponieważ była bardziej zaawansowana technologicznie i znacznie bardziej opłacalna. Wartość kontraktu ma wynieść 69,8 mln euro. (źródło: Pravda.sk, Turkiye Today, 22.12)\n\n* Europejski Bank Centralny (EBC), we współpracy z regulatorami z Austrii, Słowenii i Chorwacji, wyraził zgodę na przejęcie przez Raiffeisen Bank International (RBI) większościowego pakietu Addiko Banku. RBI oczekuje uzyskania pozostałych zgód z Czarnogóry, Bośni i Hercegowiny oraz Serbii w ciągu najbliższych tygodni. Grupa Addiko obsługuje ok. 900.000 klientów w Europie Środkowej i Południowo-Wschodniej. Na koniec trzeciego kwartału 2026 r. jej aktywa wynosiły 6,7 mld euro. (źródło: RBI, 22.12)\n\n* Zavarovalnica Triglav, spółka-matka słoweńskiej Triglav Group, sfinalizowała przejęcie 49-proc. pakietu akcji chorwackiego dostawy usług medycznych Arsano Medical Group od Adriatic Structured Equity Fund (ASEF SCSp), zarządzanego przez Provectus Capital Partners. Provectus Capital Partners pozostanie większościowym akcjonariuszem Arsano Medical Group. (źródło: triglav, 22.12)\n\n* Ceny paliw i smarów stosowanych w transporcie prywatnym w UE wzrosły w listopadzie o 19,7 proc. rdr. (po wzroście o 31,4 proc. we wrześniu i o 29,5 proc. w październiku). Ceny oleju napędowego wzrosły w listopa",
+      "date_published": "2026-12-24T13:00:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu-9243895.html",
@@ -173,12 +197,28 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/dwie-spolki-celowe-rpower-maja-umowe-z-bankiem-pekao-na-767-mln-zl-kredytu",
+      "title": "Dwie spółki celowe R.Power mają umowę z Bankiem Pekao na 76,7 mln zł kredytu",
+      "content_html": "Dwie spółki celowe R.Power zawarły umowę z Bankiem Pekao na łączną kwotę 76,7 mln zł kredytu w formule project finance na budowę elektrowni fotowoltaicznych - poinformował R.Power w komunikacie.\n\nW ramach finansowania spółkom celowym R.Power udostępniono długoterminowe finansowanie inwestycyjne, które zostanie przeznaczone na budowę realizowanych w Polsce elektrowni fotowoltaicznych o łącznej mocy ok. 40,6 MWp, oraz finansowania pomocnicze, w tym na finansowanie podatku VAT od nakładów inwestycyjnych. (PAP Biznes)",
+      "date_published": "2026-12-24T11:48:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/grupa-azoty-zawarla-dlugoterminowa-umowe-restrukturyzacji-zadluzenia_8ybiw7w8-9243894.html",
       "url": "https://www.bankier.pl/wiadomosc/grupa-azoty-zawarla-dlugoterminowa-umowe-restrukturyzacji-zadluzenia_8ybiw7w8-9243894.html",
       "title": "Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi oraz Orlenem - poinformowała w czwartek spółka. Umowa określa m.in. harmonogram spłat zobowiązań oraz reguły współpracy między wierzycielami do końca 2030 roku.",
       "content_html": "",
       "date_published": "2026-12-24T11:40:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/grupa-azoty-zawarla-dlugoterminowa-umowe-restrukturyzacji-zadluzenia",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/grupa-azoty-zawarla-dlugoterminowa-umowe-restrukturyzacji-zadluzenia",
+      "title": "Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia",
+      "content_html": "Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi oraz Orlenem - poinformowała w czwartek spółka. Umowa określa m.in. harmonogram spłat zobowiązań oraz reguły współpracy między wierzycielami do końca 2030 roku.\n\nJak poinformowała spółka, łączna wartość limitów finansowania objętych uzgodnieniami z instytucjami finansującymi to 6,8 mld zł.\n\n„Zawarcie umowy oznacza zamknięcie wielomiesięcznych negocjacji i przejście do realizacji uzgodnionych rozwiązań” - przekazano.\n\nJak dodano, to jeden z najważniejszych elementów procesu przywracania stabilności finansowej Grupy Azoty i tworzenia warunków do odbudowy jej potencjału biznesowego.\n\n„Zawarcie długoterminowej umowy restrukturyzacyjnej to ważny moment w procesie porządkowania sytuacji finansowej Grupy Azoty. Tym samym zamykamy wielomiesięczne negocjacje z instytucjami finansującymi i Orlenem i przechodzimy do realizacji uzgodnionych rozwiązań” - podkreślił cytowany w informacji prasowej prezes Grupy Azoty Marcin Celejewski.\n\nDodał, że jest to efekt pracy wielu zespołów oraz współpracy z partnerami.\n\n„Nie traktujemy jednak tego porozumienia jako celu samego w sobie. Jego znaczenie polega przede wszystkim na stworzeniu stabilniejszych warunków do prowadzenia działalności, konsekwentnej poprawy efektywności i odbudowy konkurencyjności Grupy” - podkreślił.\n\nCelejewski zaznaczył, że wypracowane rozwiązanie porządkuje strukturę zobowiązań Grupy i daje wieloletnią perspektywę zarządzania finansowaniem oraz poprawy efektywności.\n\n„Naszym zadaniem jest teraz wykorzystanie tej przestrzeni do wzmocnienia podstawowego biznesu, odbudowy konkurencyjności i przywrócenia Grupie Azoty zdolności do rozwoju” - powiedział.\n\nGrupa Azoty poinformowała, że umowa przewiduje wydłużenie ostatecznego terminu spłaty objętego nią finansowania do 31 grudnia 2030 roku oraz karencję w spłacie rat kapitałowych do 30 czerwca 2027 roku.\n\nUzgodniony harmonogram zakłada spłatę lub odpowiednią redukcję 25 proc. finansowania przed upływem ostatecznego terminu spłaty, natomiast pozostałe 75 proc. będzie podlegać rozliczeniu w terminie końcowym, zgodnie z uzgodnionymi zasadami refinansowania.\n\n„Umowa obejmuje nie tylko harmonogram spłat, ale również zasady utrzymania finansowania kapitału obrotowego, mechanizm wcześniejszej redukcji zadłużenia z generowanych nadwyżek finansowych oraz wspólne zasady zabezpieczeń i relacji między wierzycielami. Ważnym elementem są także uzgodnienia z Orlenem dotyczące wybranych zobowiązań za dostawy gazu. Z perspektywy operacyjnej oznacza to większą przewidywalność zarządzania płynnością i możliwość koncentrowania się na działalności produkcyjnej, handlowej oraz poprawie efektywności kosztowej” – ocenił wiceprezes Grupy Azoty Jacek Podgórski.\n\nWedług koncernu zawarcie długoterminowej umowy jest kolejnym istotnym krokiem w realizacji kompleksowego procesu naprawczego Grupy Azoty. Równolegle prowadzone są działania związane z reorganizacją działalności, poprawą efektywności operacyjnej, wzmacnianiem struktury kapitałowej oraz procesem dotyczącym Grupy Azoty Polyolefins.\n\nUzgodnione rozwiązania finansowe, w połączeniu z pozostałymi elementami restrukturyzacji, mają stworzyć warunki do stopniowego ograniczania obciążeń finansowych i odbudowy potencjału operacyjnego Grupy Azoty. Priorytetem pozostaje rozwój podstawowych segmentów działalności i umacnianie pozycji konkurencyjnej na europejskim rynku.\n\nGrupa przekazała, że wejście w życie umowy restrukturyzacyjnej uzależnione jest od spełnienia określonych warunków, w tym ustanowienia uzgodnionych zabezpieczeń oraz realizacji przewidzianych działań związanych z podwyższeniem kapitału zakładowego Grupy Azoty.\n\nGrupa Azoty to spółka akcyjna, w której Skarb Państwa posiada 33 proc. akcji. Jest drugim w UE producentem nawozów azotowych i wieloskładnikowych. Jest jedynym producentem melaminy w Polsce. Wytwarza również takie produkty jak: poliamid, alkohole OXO, plastyfikatory czy biel tytanową. (PAP)",
+      "date_published": "2026-12-24T11:35:00+01:00",
+      "source": "PAP Biznes"
     }
   ]
 }
