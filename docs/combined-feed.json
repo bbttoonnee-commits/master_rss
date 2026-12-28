@@ -5,6 +5,30 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/noctiluca-zawarla-z-dwoma-funduszami-umowe-inwestycyjna-o-wartosci-do-ok-20-mln-zl-9244268.html",
+      "url": "https://www.bankier.pl/wiadomosc/noctiluca-zawarla-z-dwoma-funduszami-umowe-inwestycyjna-o-wartosci-do-ok-20-mln-zl-9244268.html",
+      "title": "Noctiluca zawarła z dwoma funduszami umowę inwestycyjną o wartości do ok. 20 mln zł",
+      "content_html": "Noctiluca zawarła z NCBR Investment Fund ASI oraz ASI IGS Investment umowę inwestycyjną o wartości do ok. 20 mln zł - podała spółka w komunikacie.",
+      "date_published": "2026-12-28T16:25:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/sfalszowane-nagrania-i-deepfake-z-marco-rubio-tak-oszukiwano-w-sieci-ws-kuby-9244267.html",
+      "url": "https://www.bankier.pl/wiadomosc/sfalszowane-nagrania-i-deepfake-z-marco-rubio-tak-oszukiwano-w-sieci-ws-kuby-9244267.html",
+      "title": "Sfałszowane nagrania i deepfake z Marco Rubio. Tak oszukiwano w sieci ws. Kuby",
+      "content_html": "Tuż po ataku USA na Kubę w sieci pojawiły się fałszywe nagrania wojskowe – podała w poniedziałek redakcja factcheckingowa VerificaRTVE, należąca do hiszpańskiego nadawcy publicznego. Organizacja Newtral ujawniła z kolei, że w internecie krążyły także sfabrykowane komunikaty kubańskiego MSZ.",
+      "date_published": "2026-12-28T16:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/stany-zjednoczone-uderzyly-na-kube-trump-zniszczylismy-obiekt-wojskowy-i-stocznie-9244150.html",
+      "url": "https://www.bankier.pl/wiadomosc/stany-zjednoczone-uderzyly-na-kube-trump-zniszczylismy-obiekt-wojskowy-i-stocznie-9244150.html",
+      "title": "Kuba zrywa stosunki dyplomatyczne z USA po porannym ataku. Raport IISS nie potwierdził dronów na wyspie",
+      "content_html": "Siły zbrojne Stanów Zjednoczonych przeprowadziły precyzyjne uderzenie militarne na terytorium Kuby - poinformował w poniedziałek prezydent USA Donald Trump. Celem operacji były instalacje wojskowe oraz stocznia w porcie w Hawanie, powiązane według Waszyngtonu z kubańskim programem dronów i pocisków rakietowych. Atak nastąpił po dniach narastających gróźb Białego Domu oraz wzmożonych ruchów amerykańskich wojsk w regionie.",
+      "date_published": "2026-12-28T16:00:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/nocne-naloty-usa-na-kube-waszyngton-ma-faworyta-do-przejecia-wladzy-9244256.html",
       "url": "https://www.bankier.pl/wiadomosc/nocne-naloty-usa-na-kube-waszyngton-ma-faworyta-do-przejecia-wladzy-9244256.html",
       "title": "NYT Nocne naloty USA na Kubę. Waszyngton ma faworyta do przejęcia władzy",
@@ -18,14 +42,6 @@
       "title": "USA Lider Demokratów: Prezydentura to nie licencja na prowadzenie wojen według kaprysu",
       "content_html": "Lider Demokratów w Senacie Chuck Schumer skrytykował w poniedziałek uderzenie na Kubę, nazywając je „lekkomyślnym awanturnictwem”, przestrzegając, że prezydentura nie daje „licencji na prowadzenie wojen według kaprysu”. Atak poparli z kolei m.in. Republikanie o kubańskich korzeniach.",
       "date_published": "2026-12-28T15:31:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/stany-zjednoczone-uderzyly-na-kube-trump-zniszczylismy-obiekt-wojskowy-i-stocznie-9244150.html",
-      "url": "https://www.bankier.pl/wiadomosc/stany-zjednoczone-uderzyly-na-kube-trump-zniszczylismy-obiekt-wojskowy-i-stocznie-9244150.html",
-      "title": "Kuba zrywa stosunki dyplomatyczne z USA po porannym ataku. Raport IISS nie potwierdził dronów na wyspie",
-      "content_html": "Siły zbrojne Stanów Zjednoczonych przeprowadziły precyzyjne uderzenie militarne na terytorium Kuby - poinformował w poniedziałek prezydent USA Donald Trump. Celem operacji były instalacje wojskowe oraz stocznia w porcie w Hawanie, powiązane według Waszyngtonu z kubańskim programem dronów i pocisków rakietowych. Atak nastąpił po dniach narastających gróźb Białego Domu oraz wzmożonych ruchów amerykańskich wojsk w regionie.",
-      "date_published": "2026-12-28T15:30:00+01:00",
       "source": "Bankier.pl"
     },
     {
@@ -59,6 +75,14 @@
       "content_html": "Kontrakty w USA zniżkują, a indeksy w Europie są na plusach. Inwestorzy oceniają doniesienia o ataku wojsk USA na Kubę, a także informacje dot. ustawy o kontroli eksportu chipów USA. Dolar umacnia się.",
       "date_published": "2026-12-28T14:34:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-futures-w-usa-spadaja-po-amerykanskim-ataku-na-kube",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-futures-w-usa-spadaja-po-amerykanskim-ataku-na-kube",
+      "title": "DZIEŃ NA RYNKACH: Futures w USA spadają po amerykańskim ataku na Kubę",
+      "content_html": "Kontrakty w USA zniżkują, a indeksy w Europie są na plusach. Inwestorzy oceniają doniesienia o ataku wojsk USA na Kubę, a także informacje dot. ustawy o kontroli eksportu chipów USA. Dolar umacnia się.\n\nKontrakty na S&P 500 zniżkują o 0,55 proc., na Dow Jones Industrial spadają o 0,41 proc., a na Nasdaq Comp. tracą 0,9 proc.\n\nInwestorzy oceniają informacje dotyczące ataku USA na Kubę.\n\nPrezydent USA Donald Trump poinformował w poniedziałek, że siły amerykańskie przeprowadziły uderzenie rakietowe na Kubę. Trump uzasadniał atak niepotwierdzonymi zarzutami o rozbudowę przez Kubę programu wzmacniania sił dronowych i balistycznych.\n\nAmerykański atak na Kubę został potępiony przez społeczność międzynarodową, zarówno przez przeciwników, jak i sojuszników USA.\n\n„Celem jest przeniesienie uwagi z niepopularnego konfliktu w Iranie na taki, który Stany Zjednoczone mogą łatwo wygrać” – powiedział Marko Papic, główny strateg inwestycyjny w BCA Research.\n\nInwestorzy obawiają się też ograniczeń w eksporcie chipów do Chin przez USA.\n\nPrezydent USA Donald Trump zapowiedział w niedzielę, że pozwoli na wejście w życie ustawy o zaostrzeniu kontroli eksportu chipów.\n\nJednocześnie ocenił, że spowoduje to rozłam w stosunkach z Pekinem i uderzy w amerykańskich rolników. Trump raz kolejny nazwał Tajwan Chinami, podsycając obawy, że pozwoli na ewentualne uderzenie Chin na Tajwan.\n\nWe wpisie na platformie Truth Social prezydent USA zapowiedział, że nie podpisze ustawy o restrykcjach, lecz mimo to pozwoli na jej wejście w życie. Zgodnie z prawem brak podpisu prezydenta po 10 dniach od otrzymania ustawy oznacza wejście nowego prawa w życie.\n\nPrzyjęta jednomyślnie przez Kongres USA ustawa kodyfikuje większość z dotychczasowych regulacji dotyczących regulacji ograniczających eksport zaawansowanych półprzewodników do Chin, a także nakłada presję na sojuszników - Holandię i Japonię - by stosowały ten sam poziom restrykcji dotyczący eksportu maszyn do wytwarzania chipów.\n\nChiny w piątek zapowiedziały odwet. Ustawę krytykowały też Komisja Europejska, Holandia i Japonia.\n\n„Rynek odebrał te przepisy jako wyraźne zaostrzenie ograniczeń dotyczących sektora chipów w Chinach oraz jako istotną barierę polityczną dla producentów układów scalonych” – powiedziała Anna Wu, założycielka Floodlines Research.\n\nAkcje spółek z sektora półprzewodników spadają w handlu przedsesyjnym. Notowania Nvidii i Intela zniżkują odpowiednio o 2 proc. i 2,5 proc., a akcje Micron Technology tracą 3 proc.\n\nSpadki odnotowano również wśród największych spółek IT. Alphabet spada o 1,5 proc. przed sesją, Meta – o 1,5 proc., a Microsoft – o 1 proc.\n\nZ kolei akcje spółek wydobywających metale ziem rzadkich zyskują po ogłoszeniu decyzji przez Trumpa. Notowania MP Materials rosną o 5 proc. przed sesją, Critical Metals – o 14 proc., a USA Rare Earth – o 9,5 proc.\n\nGłówne indeksy na Wall Street zakończyły czwartkowe notowania na plusie, a wszystkie trzy odnotowały wzrosty w tygodniu poprzedzającym Boże Narodzenie, co stanowi początek tzw. rajdu Świętego Mikołaja. Zgodnie z publikacją „Stock Trader's Almanac”, jest to zjawisko sezonowe, w ramach którego indeks S&P 500 zazwyczaj zyskuje na wartości w ciągu ostatnich pięciu sesji grudnia oraz dwóch pierwszych sesji stycznia.\n\nW czwartek Dow Jones Industrial na zamknięciu wzrósł o 0,86 proc. i wyniósł 50.539,15 pkt. S&P 500 na koniec dnia zyskał 0,71 proc. i wyniósł 7.430,93 pkt. Indeks znajduje się obecnie niemal 5 proc. poniżej swojego rekordowego poziomu zamknięcia. Nasdaq Composite zwyżkował o 0,63 proc. do 25.187,15 pkt.\n\nWedług analityków należy jednak spodziewać się niskich wolumenów obrotu w tym skróconym z powodu świąt tygodniu.\n\nNa rynku utrzymują się obawy dotyczące wyższego poziomu stóp procentowych w 2027 roku. Wynika to z danych gospodarczych opublikowanych w tym miesiącu, które wskazują, że inflacja pozostaje na tyle wysoka, iż umacnia oczekiwania co do dalszych podwyżek stóp proc. przez amerykańską Rezerwę Federalną.\n\nW tym tygodniu uwaga in",
+      "date_published": "2026-12-28T14:34:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/koniec-darmowych-operacji-w-pucku-nfz-odbiera-fundusze-na-370-zabiegow-9244242.html",
@@ -173,18 +197,10 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/alarm-na-wschodniej-flance-lotniska-w-rzeszowie-i-lublinie-czasowo-zamkniete-9244195.html",
-      "url": "https://www.bankier.pl/wiadomosc/alarm-na-wschodniej-flance-lotniska-w-rzeszowie-i-lublinie-czasowo-zamkniete-9244195.html",
-      "title": "Alarm na wschodniej flance. Lotniska w Rzeszowie i Lublinie wznowiły operacje lotnicze",
-      "content_html": "Lotniska w Lublinie i Rzeszowie wznowiły operacje lotnicze - poinformowała w poniedziałek Polska Agencja Żeglugi Powietrznej. Wcześniej oba porty czasowo wstrzymały loty w związku z alertem o rosyjskim ataku na terytorium Ukrainy i działaniem w polskiej przestrzeni powietrznej lotnictwa wojskowego.",
-      "date_published": "2026-12-28T12:55:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/wawel-wyplaci-zaliczke-na-poczet-dywidendy-za-2026-r-w-kwocie-35-zl-na-akcje-9244209.html",
       "url": "https://www.bankier.pl/wiadomosc/wawel-wyplaci-zaliczke-na-poczet-dywidendy-za-2026-r-w-kwocie-35-zl-na-akcje-9244209.html",
-      "title": "Wawel wypłaci zaliczkę na poczet dywidendy za 2026 r. w kwocie 35 zł na akcję",
-      "content_html": "Rada nadzorcza spółki Wawel wyraziła zgodę na wypłatę zaliczki na poczet przewidywanej dywidendy za rok obrotowy 2026 w wysokości 35 zł na jedną akcję, tj. łącznie 45,2 mln zł - podała spółka w komunikacie.",
+      "title": "Wawel wypłaci zaliczkę na poczet dywidendy za 2026 r. w kwocie 35 zł na akcję Rada nadzorcza spółki Wawel wyraziła zgodę na wypłatę zaliczki na poczet przewidywanej dywidendy za rok obrotowy 2026 w wysokości 35 zł na jedną akcję, tj. łącznie 45,2 mln zł - podała spółka w komunikacie.",
+      "content_html": "",
       "date_published": "2026-12-28T12:45:00+01:00",
       "source": "Bankier.pl"
     },
@@ -232,7 +248,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/firmy/cena-maksymalna-dla-benzyny-pb95-wyniesie-we-wtorek-592-zll-dla-691-zll",
       "url": "https://biznes.pap.pl/wiadomosci/firmy/cena-maksymalna-dla-benzyny-pb95-wyniesie-we-wtorek-592-zll-dla-691-zll",
       "title": "Cena maksymalna dla benzyny Pb95 wyniesie we wtorek 5,92 zł/l, dla ON 6,91 zł/l",
-      "content_html": "We wtorek 29 grudnia maksymalna cena dla benzyny Pb95 wynosić będzie 5,92 zł/l, dla benzyny Pb98 6,55 zł/l, a dla oleju napędowego 6,91 zł/l - poinformował minister energii w obwieszczeniu ws. maksyma",
+      "content_html": "We wtorek 29 grudnia maksymalna cena dla benzyny Pb95 wynosić będzie 5,92 zł/l, dla benzyny Pb98 6,55 zł/l, a dla oleju napędowego 6,91 zł/l - poinformował minister energii w obwieszczeniu ws. maksymalnych cen paliw.\n\nAktualnie obowiązujące ceny maksymalne to: dla benzyny Pb95 5,93 zł/l, dla benzyny Pb98 6,57 zł/l, a dla oleju napędowego 6,97 zł/l.\n\nRząd przywrócił od początku października do końca 2026 r. pakiet \"Ceny Paliwa Niżej\", tj. obniżył stawki VAT na paliwa z 23 proc. do 8 proc. oraz akcyzę do najniższego dopuszczalnego poziomu w UE, a także przywrócił ogłaszane przez ministra energii ceny maksymalne paliw na stacjach. (PAP Biznes)",
       "date_published": "2026-12-28T11:31:00+01:00",
       "source": "PAP Biznes"
     },
@@ -240,7 +256,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/przemysl/liczba-rejestracji-nowych-samochodow-osobowych-wzrosla-o-8-proc-rdr-do-6267-tys",
       "url": "https://biznes.pap.pl/wiadomosci/przemysl/liczba-rejestracji-nowych-samochodow-osobowych-wzrosla-o-8-proc-rdr-do-6267-tys",
       "title": "Liczba rejestracji nowych samochodów osobowych wzrosła o 8 proc. rdr do 626,7 tys. w 2026 r. - Samar",
-      "content_html": "Liczba rejestracji nowych samochodów osobowych w Polsce od 1 stycznia do 20 grudnia 2026 r. wyniosła 626.735, co oznacza wzrost o 8 proc. rdr, czyli o 46.178 pojazdów – wynika ze wstępnych danych IBRM",
+      "content_html": "Liczba rejestracji nowych samochodów osobowych w Polsce od 1 stycznia do 20 grudnia 2026 r. wyniosła 626.735, co oznacza wzrost o 8 proc. rdr, czyli o 46.178 pojazdów – wynika ze wstępnych danych IBRM Samar.\n\nWzrost liczby rejestracji odnotowano w 10 z 11 pełnych miesięcy 2026 r. W pierwszym półroczu rynek wzrósł o 9,4 proc. rdr, natomiast od lipca do listopada dynamika przyspieszyła do 10,6 proc. rdr. Na wynik całego okresu negatywnie wpłynął słabszy początek grudnia, kiedy liczba rejestracji spadła o 12,9 proc. rdr.\n\nNajlepszym miesiącem był marzec, w którym zarejestrowano 63.900 nowych samochodów osobowych, o 20,4 proc. więcej niż rok wcześniej. Największy spadek odnotowano w styczniu, o 9 proc. rdr.\n\nLiderem rynku pozostała Toyota, która odnotowała 87.998 rejestracji, o 2,4 proc. mniej niż przed rokiem. Drugie miejsce zajęła Skoda z wynikiem 67.526 pojazdów (+5,8 proc. rdr), a trzecie Volkswagen, którego sprzedaż wzrosła o 17,2 proc. rdr, do 49.214 samochodów.\n\nTrzy największe marki odpowiadały łącznie za 32,7 proc. rynku. Spośród 20 najpopularniejszych marek wzrost liczby rejestracji zanotowało 13. Największą dynamikę wzrostu osiągnęła marka Chery (+535,8 proc. rdr), natomiast największy spadek odnotował Ford (-15,7 proc. rdr).\n\nNajpopularniejszym modelem była Toyota Corolla, której zarejestrowano 23.577 egzemplarzy (+2,5 proc. rdr). Kolejne miejsca zajęły Skoda Octavia (22.303) oraz Kia Sportage (16.945).\n\nWśród 20 najpopularniejszych modeli największy wzrost liczby rejestracji odnotował MG ZS (+69,7 proc. rdr), a największy spadek Toyota C-HR (-10,1 proc. rdr).\n\nWedług danych IBRM Samar, udział klientów instytucjonalnych w rejestracjach nowych samochodów osobowych wyniósł 66,2 proc., wobec 68,6 proc. rok wcześniej, co oznacza spadek o 2,4 pkt proc. (PAP Biznes)",
       "date_published": "2026-12-28T11:29:00+01:00",
       "source": "PAP Biznes"
     },
@@ -248,7 +264,7 @@
       "id": "https://biznes.pap.pl/wiadomosci/firmy/dzien-na-gpw-poczatek-sesji-wzrostowy-zyskuja-min-spolki-energetyczne-orlen-i",
       "url": "https://biznes.pap.pl/wiadomosci/firmy/dzien-na-gpw-poczatek-sesji-wzrostowy-zyskuja-min-spolki-energetyczne-orlen-i",
       "title": "DZIEŃ NA GPW: Początek sesji wzrostowy; zyskują m.in. spółki energetyczne, Orlen i banki",
-      "content_html": "Początek poniedziałkowej sesji upływa przy wzrostach głównych indeksów. Najsilniejszy jest WIG20, m.in. dzięki zwyżkom spółek energetycznych, Orlenu i banków. Spadki kontynuują Pepco i KGHM.",
+      "content_html": "Początek poniedziałkowej sesji upływa przy wzrostach głównych indeksów. Najsilniejszy jest WIG20, m.in. dzięki zwyżkom spółek energetycznych, Orlenu i banków. Spadki kontynuują Pepco i KGHM.\n\nOk. godz. 11.10 WIG20 rośnie o 0,8 proc. do ok. 4.149 pkt., WIG zwyżkuje o 0,7 proc. do ok. 158.674 pkt. mWIG40 idzie w górę o 0,3 proc. do ok. 11.067 pkt., a sWIG80 zyskuje 0,3 proc. i wynosi 30.312 pkt.\n\nOd początku sesji indeks mWIG40 był najwyżej na 11.083,81 pkt. co jest nowym historycznym maksimum. W środę 23 grudnia wskaźnik ten pierwszy raz w historii przebił poziom 11.000 pkt.\n\nW poniedziałek jedną z najsilniejszych branż na GPW jest energetyka. WIG Energia rośnie o 3,5 proc. do 5.487 pkt. Wskaźnik ten przez osiem poprzednich sesji rósł prawie bez przerwy i łącznie poszedł do góry o niemal 6 proc.\n\nZ największych spółek energetycznych najmocniej zwyżkuje PGE, o 4,7 proc. Enea zyskuje 3,6 proc., a Tauron 2,4 proc.\n\nOrlen zwyżkuje o ponad 2 proc. Od 14 grudnia do środowego zamknięcia kurs spółki poszedł w górę o ok. 10 proc. Wcześniej jednak spółka spadała, a łącznie od połowy września do 23 grudnia straciła ponad 23 proc.\n\nW poniedziałek dobrze radzi sobie sektor bankowy. Z banków notowanych w WIG20 lub mWIG40 żaden nie spada, a najmocniej rosną PKO BP i Handlowy, po 1,5 proc. Najsłabszy w tym gronie ING Bank Śląski znajduje się w okolicy poziomu odniesienia.\n\nKurs PKO BP w dniu 30 września sięgnął historycznego maksimum na poziomie 125,58 zł, a od tamtej pory do zakończenia środowego zamknięcia spadł o niemal 16 proc. W poniedziałek akcje PKO BP kosztują 106,3 zł.\n\nW WIG20 zwyżkuje większość spółek. Najsilniejsze są PGE, Tauron, Orlen i PKO BP. Dobrze radzi sobie Grupa Kęty, która zyskuje ponad 2 proc.\n\nKurs Kęt w dniach 15-16 grudnia spadł łącznie o 14,5 proc., ale od tamtej pory nadrobił część strat. Obecnie akcje spółki są tańsze o ponad 6 proc. wobec ceny sprzed tamtego spadku.\n\nPo przeciwnej stronie tabeli znajduje się Pepco, które zniżkuje o 1 proc. Kurs spółki obniżał się niemal bez przerwy przez poprzednie dwa tygodnie i łącznie spadł o 11,5 proc.\n\nKGHM lekko traci. Kurs spółki stopniowo obniża się od 10 września, a do środowego zamknięcia poszedł w dół o 37,6 proc.\n\nLPP rośnie o 0,5 proc. Grupa LPP zawarła porozumienie dotyczące opcji put i ceny sprzedaży 5 proc. udziałów w OOO Re Trading z siedzibą w Moskwie. Porozumienie zostało zawarte z General Consulting Services - FZCO (GCS) z siedzibą w Dubaju i pierwotnym nabywcą tych 5 proc. udziałów, w celu uniknięcia potencjalnych ryzyk prawnych.\n\nW indeksie mWIG40 najmocniejsza jest Enea, a następnie JSW, która rośnie o 2,8 proc.\n\nJSW przez poprzednie siedem sesji głównie rosła i łącznie zyskała prawie 9 proc.\n\nGrupa Azoty w poniedziałek zwyżkuje o 1,5 proc. Od 7 września do 23 grudnia akcje spółki staniały o 42,5 proc.\n\nGrupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi oraz Orlenem. Umowa określa m.in. harmonogram spłat zobowiązań oraz reguły współpracy między wierzycielami do końca 2030 roku. Łączna wartość limitów finansowania objętych uzgodnieniami z instytucjami finansującymi to 6,8 mld zł.\n\nWśród średnich spółek najmocniej spada Newag, o ok. 3 proc. Spółka przez cztery poprzednie tygodnie łącznie wzrosła o ponad 28 proc., jednak jeszcze nie odrobiła wcześniejszego spadku, który trwał od drugiej połowy września.\n\nPolimex Mostostal traci 1,7 proc. Spółka od 26 listopada do 23 grudnia zyskała łącznie 38,6 proc.\n\nW indeksie sWIG80 pozytywnie wyróżnia się Bumech Defense Partners, który rośnie o 9,8 proc. Kurs spółki mocno zwyżkował w sierpniu i na początku września tego roku, a od tamtej pory do 23 grudnia spadł o ok. 70 proc.\n\nNajmocniej spada Ryvu Therapeutics, o 3,3 proc.\n\nNa szerokim rynku mocno rośnie m.in. Bumech, o ponad 8 proc. Spółka przez poprzednie dwa tygodnie wzrosła o ponad 70 proc., jednak nie odrobiła jeszcze strat, które trwały od początku września. (PAP Biznes)",
       "date_published": "2026-12-28T11:13:00+01:00",
       "source": "PAP Biznes"
     },
@@ -261,14 +277,6 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/wartosc-kredytow-bankowych-na-nieruchomosci-komercyjne-w-iii-kw-wzrosla-o-186-proc",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/wartosc-kredytow-bankowych-na-nieruchomosci-komercyjne-w-iii-kw-wzrosla-o-186-proc",
-      "title": "Wartość kredytów bankowych na nieruchomości komercyjne w III kw. wzrosła o 18,6 proc. rdr - NBP",
-      "content_html": "Wartość kredytów udzielonych przez banki w Polsce na nabycie lub budowę nieruchomości komercyjnych wyniosła na koniec III kw. 2026 r. 71,4 mld zł, co oznacza wzrost o 18,6 proc. rdr - podał NBP w rapo",
-      "date_published": "2026-12-28T10:35:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/wibor-znika-z-nowych-umow-bank-pocztowy-przechodzi-na-polstr-1m-9244163.html",
       "url": "https://www.bankier.pl/wiadomosc/wibor-znika-z-nowych-umow-bank-pocztowy-przechodzi-na-polstr-1m-9244163.html",
       "title": "WIBOR znika z nowych umów. Bank Pocztowy przechodzi na POLSTR 1M Bank Pocztowy rozpoczął sprzedaż kredytów gotówkowych opartych na nowym wskaźniku referencyjnym POLSTR 1M Stopa Składana, podał bank. Zastąpi on dotychczas stosowany WIBOR 6M we wszystkich nowo zawieranych umowach o kredyt gotówkowy banku ze zmiennym oprocentowaniem. Bank wdraża nowe rozwiązania jeszcze przed terminem przewidzianym w harmonogramie ogólnorynkowej reformy wskaźników referencyjnych, podkreślono.",
@@ -277,12 +285,44 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/dzien-na-fxfi-notowania-zlotego-stabilne-na-poczatku-ostatniego-tygodnia-roku",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/dzien-na-fxfi-notowania-zlotego-stabilne-na-poczatku-ostatniego-tygodnia-roku",
+      "title": "DZIEŃ NA FX/FI: Notowania złotego stabilne na początku ostatniego tygodnia roku",
+      "content_html": "Kurs EUR/PLN pozostaje nieco powyżej 4,42, a USD/PLN rośnie o 0,25 proc. do 4,14 na początku poniedziałkowych notowań. Wobec pustego kalendarza publikacji danych makro rynki analizują informacje o amerykańskim uderzeniu na program dronowy i rakietowy Kuby.\n\nW poniedziałek po godzinie 8.00 czasu polskiego prezydent USA Donald Trump poinformował, że siły amerykańskie przeprowadziły precyzyjne uderzenie na Kubę, aby zniszczyć jej program dronów i pocisków rakietowych.\n\nWedług doniesień CBS siły amerykańskie zaatakowały cztery hale magazynowe w Hawanie, w których przechowywano należące do kubańskiego wojska drony podwodne i powietrzne. CBS, powołując się na amerykańskich urzędników, podało także, że operacja przeciwko Kubie miała ograniczony zakres i obecnie nie są planowane kolejne uderzenia.\n\nTuż po doniesieniach o ataku USA kurs EUR/PLN wzrósł z ok. 4,422 do 4,43, a USD/PLN z 4,135 do 4,147, ale do godz. 9.30 polska waluta oddała całość osłabienia do EUR i stabilizuje się w okolicy 4,422, a kurs USD/PLN obniżył się do ok. 4,14.",
+      "date_published": "2026-12-28T09:30:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/abris-capital-partners-sprzedal-swoja-spolke-portfelowa-wdx",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/abris-capital-partners-sprzedal-swoja-spolke-portfelowa-wdx",
+      "title": "Abris Capital Partners sprzedał swoją spółkę portfelową WDX",
+      "content_html": "Fundusz Abris CEE Mid-Market Fund III, zarządzany przez Abris Capital Partners, podpisał umowę sprzedaży spółki portfelowej WDX, jednego z wiodących w Polsce dostawców kompleksowych rozwiązań dla magazynów i intralogistyki, na rzecz Crown Equipment Corporation - podał fundusz w komunikacie prasowym.\n\nPodano, że WDX od ponad 30 lat oferuje rozwiązania logistyczne, obejmujące projektowanie i montaż zintegrowanych systemów magazynowania i transportu wewnętrznego w magazynach. Portfolio produktowe spółki obejmuje wózki widłowe, regały magazynowe, przenośniki taśmowe i rolkowe. Dostarcza również kompleksowe, projektowane na indywidualne zamówienie rozwiązania z zakresu automatyzacji, wykorzystujące autorskie produkty opracowane przez jej dział badań i rozwoju (R&D).\n\n\"Abris Capital Partners zainwestował w WDX w 2018 r. W okresie jego inwestycji spółka dynamicznie się rozwijała, znacząco rozbudowała zdolności produkcyjne i zautomatyzowała zakład w Zgierzu, uruchomiła nowoczesne centrum serwisowe wózków widłowych oraz istotnie zwiększyła skalę działalności, m.in. poprzez przejęcia spółek Versabox i SPADE Equipments, które poszerzyły ofertę grupy o rozwiązania z zakresu automatyzacji i robotyki mobilnej oraz wzmocniły jej obecność na rynkach zagranicznych\" - napisano.\n\nCrown Equipment Corporation jest jednym z największych na świecie producentów wózków widłowych i urządzeń do transportu wewnętrznego.\n\nFinalizacja transakcji nastąpi po spełnieniu warunków zawieszających, w tym uzyskaniu wymaganych zgód regulacyjnych. Strony nie ujawniają wartości transakcji.\n\nAbris Capital Partners to firma private equity specjalizująca się w transformacji ESG. Swoje środki powierzyło zarządzanym przez nią funduszom wielu międzynarodowych, prestiżowych inwestorów instytucjonalnych (fundacje uniwersyteckie, fundusze emerytalne, firmy ubezpieczeniowe, prywatne fundacje), a aktywa pod zarządem Abris Capital Partners to ponad 1,2 mld euro. (PAP Biznes)",
+      "date_published": "2026-12-28T09:30:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-w-europie-na-gieldach-wahania-indeksow-28",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-w-europie-na-gieldach-wahania-indeksow-28",
+      "title": "DZIEŃ NA RYNKACH: W Europie na giełdach wahania indeksów",
+      "content_html": "Na giełdach w Europie indeksy się wahają. Inwestorzy analizują doniesienia o ataku USA na Kubę i zaostrzeniach w eksporcie do Chin - to zwiększa ryzyka geopolityczne. Na rynku walutowym USD jest mocniejszy do euro i JPY. Bitcoin jest po ok. 47.700 USD. Złoto traci 1,3 proc. - informują maklerzy.\n\nStoxx Europe 600 traci 0,01 proc., a od początku roku zyskał 11,2 proc.\n\nCAC 40 spada o 0,07 proc., a w tym roku zyskał do tej pory 2,8 proc.\n\nDAX idzie wyżej o 0,27 proc. i o +7,7 proc. od początku roku.\n\nIBEX 35 jest bez zmian, a od początku 2026 +12,9 proc.\n\nFTSE MIB idzie w górę o 0,18 proc., a od początku roku +14,0 proc.\n\nW Wielkiej Brytanii w poniedziałek Boxing Day.\n\nASML traci 2,5 proc. pod decyzji prezydenta USA Donalda Trumpa ws. eksportu chipów do Chin.\n\nInwestorzy oceniają informacje dotyczące ataku USA na Kubę.\n\nPrezydent USA Donald Trump poinformował w poniedziałek, że siły amerykańskie przeprowadziły precyzyjne uderzenie na Kubę, aby zniszczyć jej program dornów i pocisków rakietowych.\n\nJeśli Kuba podejmie działania zbrojne wymierzone w USA, wojska amerykańskie wymierzą jej znacznie silniejszy cios - ostrzegł.\n\n\"Na moje polecenie siły zbrojne Stanów Zjednoczonych oraz Południowe Dowództwo Stanów Zjednoczonych przeprowadziły precyzyjny atak na Kubę w celu zlikwidowania jej programu ofensywnych dronów i pocisków rakietowych, który jest znaczący\" - napisał Trump na swojej platformie Truth Social.\n\n\"Zniszczyliśmy obiekt wojskowy oraz stocznię marynarki wojennej w porcie w Hawanie, gdzie kubański reżim zajmował się budową, montażem i testowaniem różnych dronów bojowych – zarówno morskich, jak i powietrznych – które mogłyby stanowić bezpośrednie zagrożenie dla Stanów Zjednoczonych\" - dodał.\n\n\"W administracji prezydenta Donalda Trumpa podobno był sprzeciw wobec działań militarnych przeciwko Kubie\" - powiedział Hiroshi Namioka, główny strateg w T&D Asset Management Co Ltd.\n\nDodał, że uczestnicy rynku nie spodziewali się, że USA posuną się tak daleko.\n\n\"Teraz musimy być świadomi ryzyka nagłego wzrostu zmienności na rynkach\" - ocenił Namioka.\n\n\"Bezpieczne aktywa, jak np. obligacje mogą budzić obecnie większe zainteresowanie wśród inwestorów\" - dodał.\n\nTymczasem gracze obawiają się też ograniczeń w eksporcie chipów do Chin przez USA.\n\nPrezydent USA Donald Trump zapowiedział w niedzielę, że pozwoli na wejście w życie ustawy o zaostrzeniu kontroli eksportu chipów.\n\nJednocześnie ocenił, że spowoduje to rozłam w stosunkach z Pekinem i uderzy w amerykańskich rolników. Po raz kolejny nazwał Tajwan Chinami.\n\nWe wpisie na platformie Truth Social prezydent USA zapowiedział, że nie podpisze ustawy o restrykcjach, lecz mimo to pozwoli na jej wejście w życie.\n\nZgodnie z prawem brak podpisu prezydenta po 10 dniach od otrzymania ustawy oznacza wejście nowego prawa w życie.\n\nMimo rezygnacji z weta, prezydent ostro skrytykował przyjęty jednogłośnie przez Kongres akt, twierdząc, że jest niepotrzebny i że doprowadzi do chińskiego odwetu, który uderzy w amerykańskich rolników.\n\nDonald Trump twierdził, że Chiny miały zamiar podwoić zakup produktów rolnych z USA, lecz teraz to przepadnie, podobnie jak dobre stosunki z ChRL.\n\n\"A wszystko po to, by zademonstrować fałszywą brawurę i pokazać, jak »twardzi« są niektórzy senatorowie\" - napisał prezydent USA.\n\nDonald Trump wskazał, że USA dysponują już przepisami do ochrony sektora półprzewodników i zaznaczył, że obecnie \"niemal wszystkie chipy powstają w Chinach (na Tajwanie!)\".\n\nPrezydent twierdził przy tym, że dzięki nałożonym cłom \"w niedalekiej przyszłości\" USA mogłyby produkować u siebie ponad 50 proc. światowych zasobów chipów.\n\n\"Na tej ustawie ucierpią nasi rolnicy, producenci leków na receptę oraz – w zasadzie – wszyscy inni, w tym amerykański podatnik. Jeszcze tydzień temu mieliśmy najlepsze relacje z Chinami w całej naszej historii. Teraz, z powodu tej wrogiej i obraźliwej ustawy, wszystko to zostało zaprzepaszczone! Rolnicy – i wszyscy inni – będą musieli zapłacić za to bardzo wysoką cenę\" - nap",
+      "date_published": "2026-12-28T09:27:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/polski-gigant-z-wlasnymi-skrzydlami-biuro-podrozy-siegnie-po-samoloty-9244159.html",
       "url": "https://www.bankier.pl/wiadomosc/polski-gigant-z-wlasnymi-skrzydlami-biuro-podrozy-siegnie-po-samoloty-9244159.html",
       "title": "Polski gigant z własnymi skrzydłami. Biuro podróży sięgnie po samoloty? Biuro podróży Rainbow przeprowadziło analizy dotyczące stworzenia własnej czarterowej linii lotniczej. Jak podkreślił w rozmowie z \"Rzeczpospolitą\" prezes firmy Maciej Szczechura, obecnie spółka nie myśli intensywnie o projekcie własnych samolotów, ale wraz ze wzrostem skali działalności takie rozwiązanie będzie miało coraz większy sens.",
       "content_html": "",
       "date_published": "2026-12-28T09:18:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/dzien-na-gpw-poniedzialkowa-sesja-moze-rozpoczac-sie-pozytywnie-1",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/dzien-na-gpw-poniedzialkowa-sesja-moze-rozpoczac-sie-pozytywnie-1",
+      "title": "DZIEŃ NA GPW: Poniedziałkowa sesja może rozpocząć się pozytywnie",
+      "content_html": "W poniedziałek europejskie kontrakty terminowe sugerują pozytywne otwarcie sesji na GPW. Analitycy wskazują, że końcówka roku upłynie pod znakiem ograniczonej płynności i stosunkowo ubogiego kalendarza makroekonomicznego. Na giełdach w Azji indeksy przeważnie idą w dół w reakcji na obawy inwestorów o restrykcje USA dot. eksportu chipów do Chin.\n\n\"W momencie pisania komentarza na giełdach azjatyckich dominuje kolor czerwony. (...) Pozytywnie wyróżnia się indyjski Sensex, który w ostatnich dwóch miesiącach przyzwyczaił inwestorów do dobrego zachowania w warunkach odpływu kapitału z segmentu AI\" - napisał w porannym komentarzu Patryk Pyka, Dyrektor Zespołu Analiz i Doradztwa Inwestycyjnego, DI Xelion.\n\n\"Końcówka roku upłynie pod znakiem ograniczonej płynności i stosunkowo ubogiego kalendarza makroekonomicznego. Najważniejszym wydarzeniem będzie środowa publikacja protokołu z grudniowego posiedzenia Fed. Inwestorzy będą szukać wskazówek dotyczących skali rozbieżności między członkami FOMC w kwestii dalszego kierunku polityki pieniężnej w 2027 r. Obecnie rynkowe wyceny wskazują na wysokie, sięgające 85 proc. prawdopodobieństwo kolejnej podwyżki stóp procentowych na styczniowym posiedzeniu, do przedziału 4,25–4,50 proc.\" - dodał.\n\nZWRÓĆ UWAGĘ (informacje opublikowane po zamknięciu notowań na GPW):\n\n• Robyg - jak poinformowali PAP Biznes przedstawiciele spółki, Robyg zakłada w 2026 r. sprzedaż ok. 2,8 tys. mieszkań, a w 2027 r. chce ten poziom przebić. Rozbudowę oferty planuje przede wszystkim w Warszawie, a na nowym rynku – w Krakowie – ma zakupiony grunt i przygotowuje inwestycje. Robyg podchodzi selektywnie do zakupu nowych gruntów i nie wyklucza przejęć.\n\n• R.Power - dwie spółki celowe R.Power zawarły umowę z Bankiem Pekao na łączną kwotę 76,7 mln zł kredytu w formule project finance na budowę elektrowni fotowoltaicznych.\n\n• Grupa Azoty - grupa zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi oraz Orlenem. Umowa określa m.in. harmonogram spłat zobowiązań oraz reguły współpracy między wierzycielami do końca 2030 roku. Łączna wartość limitów finansowania objętych uzgodnieniami z instytucjami finansującymi to 6,8 mld zł.\n\n• GK Immobile - Focus Hotels, spółka zależna GK Immobile, zawarła ze spółkami z grupy Ghelamco list intencyjny w sprawie kupna 100 proc. udziałów w Ghelamco Hotel, spółce prowadzącej jako najemca dwa hotele w Warszawie.\n\n• LPP - grupa LPP zawarła porozumienie dotyczące opcji put i ceny sprzedaży 5 proc. udziałów w OOO Re Trading z siedzibą w Moskwie. Porozumienie zostało zawarte z General Consulting Services - FZCO (GCS) z siedzibą w Dubaju i pierwotnym nabywcą tych 5 proc. udziałów, w celu uniknięcia potencjalnych ryzyk prawnych. Na mocy porozumienia GCS (i pierwotny nabywca) nieodwołalnie zrzekli się prawa do żądania nabycia przez LPP 5 proc. udziałów w Re Trading (tj. realizacji opcji put) i potwierdzili, że z tego prawa nie skorzystali, a umowa opcji put dotycząca tych udziałów została rozwiązana.\n\n• Astarta Holding - spółka zależna Astarty Holding sfinalizowała sprzedaż Chernihiv Eko Plus, podmiotu prowadzącego działalność rolniczą, obejmującego ok. 4 tys. ha gruntów rolnych wraz z powiązaną infrastrukturą. Jak podano, transakcja wpisuje się w strategię optymalizacji banku ziemi Astarty i pozwoli spółce skoncentrować działalność w kluczowych regionach operacyjnych.\n\n• mPay - NWZ mPay upoważniło zarząd do skupu do 17,4 mln akcji własnych w okresie do 31 grudnia 2030 roku. Cena nabycia akcji ma być nie niższa niż 0,3 zł za sztukę i nie wyższa niż 1 zł za sztukę.\n\n• Prezydent USA Donald Trump poinformował w poniedziałek, że siły amerykańskie przeprowadziły precyzyjne uderzenie na Kubę, aby zniszczyć jej program dornów i pocisków rakietowych. Jeśli Kuba podejmie działania zbrojne wymierzone w USA, wojska amerykańskie wymierzą jej znacznie silniejszy cios - ostrzegł.\n\n• Donald Trump zapowiedział w niedzielę, że pozwoli na wejście w życie ustawy o zaostrzeniu kontroli eksportu ch",
+      "date_published": "2026-12-28T08:41:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-w-azji-na-gieldach-przewazaja-spadki-indeksow-8",
@@ -402,6 +442,14 @@
       "title": "Notowania metali bazowych, węgla i paliw (tabela)",
       "content_html": "Notowania metali bazowych na London Metal Exchange, uprawnień EUA do emisji CO2, ceny węgla energetycznego ARA na przyszły rok oraz ceny paliw.",
       "date_published": "2026-12-28T06:31:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1734",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1734",
+      "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+      "content_html": "Poniżej zamknięcia i zmiany indeksów w USA, Kanadzie, Meksyku, Brazylii i Kolumbii:",
+      "date_published": "2026-12-28T06:30:00+01:00",
       "source": "PAP Biznes"
     },
     {
