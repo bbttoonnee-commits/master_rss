@@ -5,12 +5,44 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/wielki-bat-na-snapchata-350-mln-dolarow-ugody-limity-czasu-i-pelny-wglad-rodzicow-9244728.html",
+      "url": "https://www.bankier.pl/wiadomosc/wielki-bat-na-snapchata-350-mln-dolarow-ugody-limity-czasu-i-pelny-wglad-rodzicow-9244728.html",
+      "title": "Wielki bat na Snapchata. 350 mln dolarów ugody, limity czasu i pełny wgląd rodziców",
+      "content_html": "Firma Snap Inc. ogłosiła w środę, że zawarła ugodę o wartości do 500 mln dolarów z niektórymi stanami USA, które pozwały ją w związku z zarzutami, że jej platformę społecznościową Snapchat zaprojektowano tak, by uzależniała dzieci oraz że wprowadzała opinię publiczną w błąd co do jej bezpieczeństwa.",
+      "date_published": "2026-12-30T19:28:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/fala-cyberatakow-zalewa-francje-parlament-i-skarbowka-na-celowniku-hakerow-9244730.html",
+      "url": "https://www.bankier.pl/wiadomosc/fala-cyberatakow-zalewa-francje-parlament-i-skarbowka-na-celowniku-hakerow-9244730.html",
+      "title": "Fala cyberataków zalewa Francję. Parlament i skarbówka na celowniku hakerów",
+      "content_html": "Francuskie Zgromadzenie Narodowe padło ofiarą cyberataku, do którego doszło w nocy z wtorku na środę - poinformowała agencja AFP. Strona izby niższej parlamentu Francji jest cały czas niedostępna z powodu prac technicznych, których celem jest usunięcie szkód wyrządzonych przez hakerów.",
+      "date_published": "2026-12-30T19:25:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/trump-wieszczy-upadek-kuby-wywiad-usa-studzi-nastroje-kilka-bomb-nie-obali-rezimu-9244731.html",
+      "url": "https://www.bankier.pl/wiadomosc/trump-wieszczy-upadek-kuby-wywiad-usa-studzi-nastroje-kilka-bomb-nie-obali-rezimu-9244731.html",
+      "title": "Trump wieszczy upadek Kuby, wywiad USA studzi nastroje. \"Kilka bomb nie obali reżimu\"",
+      "content_html": "Amerykańskie agencje wywiadowcze oceniają, że kubański reżim pozostaje silnie zakorzeniony i nie wykazuje żadnych oznak wskazujących na możliwy upadek aparatu władzy - podał w środę stacja CNN. Według raportów agencji rządzący uważają, że mogą przetrwać i przeczekać presję ze strony USA.",
+      "date_published": "2026-12-30T19:24:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/diagnostyka-pozyskala-513-mln-zl-dofinansowania-na-proj-platformy-danych-medycznych-i-ai-9244724.html",
       "url": "https://www.bankier.pl/wiadomosc/diagnostyka-pozyskala-513-mln-zl-dofinansowania-na-proj-platformy-danych-medycznych-i-ai-9244724.html",
       "title": "Diagnostyka pozyskała 51,3 mln zł dofinansowania na proj. platformy danych medycznych i AI",
       "content_html": "Diagnostyka zawarła z Polską Agencją Rozwoju Przedsiębiorczości umowę o dofinansowanie dla projektu pn. \"Utworzenie suwerennej platformy wielkoskalowych i wielomodalnych danych medycznych oraz AI dla usług w ochronie zdrowia i life science\" - podała spółka w komunikacie. Całkowita kwota dofinansowania dla projektu wynosi 51,3 mln zł.",
       "date_published": "2026-12-30T19:05:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/diagnostyka-pozyskala-513-mln-zl-dofinansowania-na-proj-platformy-danych",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/diagnostyka-pozyskala-513-mln-zl-dofinansowania-na-proj-platformy-danych",
+      "title": "Diagnostyka pozyskała 51,3 mln zł dofinansowania na proj. platformy danych medycznych i AI",
+      "content_html": "Diagnostyka zawarła z Polską Agencją Rozwoju Przedsiębiorczości umowę o dofinansowanie dla projektu pn. \"Utworzenie suwerennej platformy wielkoskalowych i wielomodalnych danych medycznych oraz AI dla usług w ochronie zdrowia i life science\" - podała spółka w komunikacie. Całkowita kwota dofinansowania dla projektu wynosi 51,3 mln zł.\n\nProjekt jest wybrany do dofinansowania w programie Fundusze Europejskie dla Nowoczesnej Gospodarki (FENG).\n\nZgodnie z wcześniej przekazanymi informacjami całkowita wartość projektu wynosi 102,9 mln zł, a kwota wydatków kwalifikowalnych 102,5 mln zł. (PAP Biznes)",
+      "date_published": "2026-12-30T19:02:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/jurasz-fundacja-rodzinna-zwiekszyla-udzial-w-mangata-holding-powyzej-5-proc-9244721.html",
@@ -21,6 +53,14 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/jurasz-fundacja-rodzinna-zwiekszyla-udzial-w-mangata-holding-powyzej-5-proc",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/jurasz-fundacja-rodzinna-zwiekszyla-udzial-w-mangata-holding-powyzej-5-proc",
+      "title": "Jurasz Fundacja Rodzinna zwiększyła udział w Mangata Holding powyżej 5 proc.",
+      "content_html": "Jurasz Fundacja Rodzinna w wyniku zawarcia w dniu 28 grudnia 2026 r. umowy cywilnoprawnej nabycia akcji Mangata Holding poza systemem obrotu nabył 457.143 akcje spółki stanowiące 6,85 proc. ogólnej liczby głosów na Walnym Zgromadzeniu - podała spółka w komunikacie.\n\nPrzed kupnem akcji Mangata Holding Jurasz Fundacja Rodzinna nie posiadała żadnych akcji spółki. (PAP Biznes)",
+      "date_published": "2026-12-30T18:50:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/poltreg-planuje-emisje-nowych-akcji-i-program-motywacyjny-na-lata-2027-2029-9244718.html",
       "url": "https://www.bankier.pl/wiadomosc/poltreg-planuje-emisje-nowych-akcji-i-program-motywacyjny-na-lata-2027-2029-9244718.html",
       "title": "PolTREG planuje emisję nowych akcji i program motywacyjny na lata 2027-2029",
@@ -29,12 +69,36 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/poltreg-planuje-emisje-nowych-akcji-i-program-motywacyjny-na-lata-2027-2029",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/poltreg-planuje-emisje-nowych-akcji-i-program-motywacyjny-na-lata-2027-2029",
+      "title": "PolTREG planuje emisję nowych akcji i program motywacyjny na lata 2027-2029",
+      "content_html": "PolTREG zamierza pozyskać finansowanie w drodze emisji nowych akcji w kapitale zakładowym spółki oraz ustanowić program motywacyjny na lata 2027 - 2029 dla kluczowego personelu spółki - podał PolTREG w komunikacie.\n\nSpółka zwołała NWZ na 26 stycznia 2027 r. w sprawie podwyższenia kapitału zakładowego w drodze emisji akcji serii R oraz ustanowienia programu motywacyjnego na lata 2027-2029 dla kluczowego personelu.\n\nZamiarem spółki w ramach przedmiotowego podwyższenia jest emisja do 2 mln akcji serii R oraz emisja w ramach Programu Motywacyjnego nie więcej niż 165.510 imiennych warrantów subskrypcyjnych serii S, uprawniających do objęcia takiej samej liczby akcji serii S.\n\nWskazano, że emisja zostanie przeprowadzona w formule przyspieszonej budowy księgi popytu.\n\n\"Przeprowadzenie emisji w formule ABB umożliwi również relatywnie szybkie pozyskanie kapitału, przy ograniczeniu ryzyk związanych z długotrwałym procesem oferowania akcji w ramach prawa poboru\" - napisano.\n\nŚrodki pozyskane w ramach oferty spółka zamierza przeznaczyć na pokrycie kosztów bieżących w tym rozwój programów spółki, w szczególności na program dotyczący cukrzycy typu 1 - autologicznej terapii komórkowej Treg PTG-007, w tym na złożenie do Europejskiej Agencji Leków (EMA) wniosku o dopuszczenie jej do obrotu oraz terapii in vivo PTG-023 opartej na technologii mRNA/LNP, w tym na test kompletnego produktu z partnerem technologicznym.\n\nPozyskany kapitał, wraz ze środkami posiadanymi przez spółkę, umożliwi dalszy rozwój działalności oraz osiągnięcie kluczowych kamieni milowych ww. programów.\n\nJak podano, wdrożenie programu motywacyjnego adresowanego do kluczowego personelu spółki - członka zarządu Mariusza Jabłońskiego oraz dyrektora finansowego Macieja Gamrota podyktowane jest celem powiązania ich wynagrodzenia z realizacją kluczowych celów strategicznych spółki i jej grupy kapitałowej, trwały wzrost wartości Spółki dla wszystkich akcjonariuszy, a także długoterminowe związanie uprawnionych ze Spółką i zapewnienie stabilności zarządzania. (PAP Biznes)",
+      "date_published": "2026-12-30T18:30:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/diagnostyka-zawiaze-na-koniec-26-rezerwe-w-wys-ok-13396-mln-zl-na-poczet-zobowiazan-podatkowych-9244715.html",
       "url": "https://www.bankier.pl/wiadomosc/diagnostyka-zawiaze-na-koniec-26-rezerwe-w-wys-ok-13396-mln-zl-na-poczet-zobowiazan-podatkowych-9244715.html",
       "title": "Diagnostyka zawiąże na koniec '26 rezerwę w wys. ok. 133,96 mln zł na poczet zobowiązań podatkowych",
       "content_html": "Diagnostyka zawiąże na koniec roku 2026 rezerwę w wys. ok. 133,96 mln zł na poczet zobowiązań podatkowych, będących przedmiotem kontroli celno-skarbowej - podała spółka w komunikacie. Organ uznał, że spółka nie wywiązała się z ciążących na niej obowiązków płatnika, jednak Diagnostyka nie zgadza się z wynikiem kontroli.",
       "date_published": "2026-12-30T18:20:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/prezydent-karol-nawrocki-powolal-jaroslawa-kujawskiego-na-czlonka-rpp",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/prezydent-karol-nawrocki-powolal-jaroslawa-kujawskiego-na-czlonka-rpp",
+      "title": "Prezydent Karol Nawrocki powołał Jarosława Kujawskiego na członka RPP",
+      "content_html": "Prezydent Karol Nawrocki powołał z dniem 2 stycznia 2027 r. Jarosława Kujawskiego na członka Rady Polityki Pieniężnej - poinformował w środę rzecznik prezydenta Rafał Leśkiewicz.\n\n„Jarosław Kujawski jest doktorem nauk o zarządzaniu i adiunktem w Katedrze Rachunkowości Uniwersytetu Gdańskiego. Posiada doświadczenie korporacyjne w zarządzaniu środowiskiem rachunkowości zarządczej” - wskazał Leśkiewicz we wpisie na platformie X.\n\nRzecznik prezydenta zaznaczył, że Kujawski był kierownikiem projektu lub głównym konsultantem w kilkudziesięciu projektach audytowych, doradczych i wdrożeniowych controllingu finansowego, budżetowania, rachunku kosztów oraz rachunkowości menedżerskiej. Pracował dla przedsiębiorstw z branż: morskiej, przetwórczej, elektromechanicznej, przesyłowej, teletransmisyjnej, farmaceutycznej, IT, laboratoryjnej i ochrony zdrowia. (PAP)",
+      "date_published": "2026-12-30T18:18:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/diagnostyka-zawiaze-na-koniec-26-rezerwe-w-wys-ok-13396-mln-zl-na-poczet",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/diagnostyka-zawiaze-na-koniec-26-rezerwe-w-wys-ok-13396-mln-zl-na-poczet",
+      "title": "Diagnostyka zawiąże na koniec '26 rezerwę w wys. ok. 133,96 mln zł na poczet zobowiązań podatkowych",
+      "content_html": "Diagnostyka zawiąże na koniec roku 2026 rezerwę w wys. ok. 133,96 mln zł na poczet zobowiązań podatkowych, będących przedmiotem kontroli celno-skarbowej - podała spółka w komunikacie. Organ uznał, że spółka nie wywiązała się z ciążących na niej obowiązków płatnika, jednak Diagnostyka nie zgadza się z wynikiem kontroli.\n\nJak podano, kontrola celno-skarbowa prowadzona przez Naczelnika Małopolskiego Urzędu Celno-Skarbowego w Krakowie miała na celu zbadanie czy spółka zasadnie nie pobrała zryczałtowanego podatku dochodowego od jednej z osób prawnych, będącej wówczas jej udziałowcem (akcjonariuszem), tzw. podatku u źródła, withholding tax - WHT.\n\n\"Zdaniem organu spółka nie wywiązała się z ciążących na niej obowiązków płatnika, tj. nie naliczyła, nie pobrała i nie wpłaciła na rachunek właściwego urzędu skarbowego zryczałtowanego podatku dochodowego wg stawki 19 proc. od kwot wypłaconych na rzecz byłego udziałowca (akcjonariusza) spółki tytułem dywidend\" - napisano.\n\nWedług wyniku kontroli, łączna kwota niepobranego i niewpłaconego podatku w 2021 r. wynosi 37,57 mln zł.\n\nWedle wstępnego szacunku spółki, opartego wyłącznie o wynik Kontroli, potencjalne odsetki podatkowe związane z niewpłaconym podatkiem mogą wynosić na koniec 2026 roku 26,6 mln zł.\n\nJak poinformowała spółka, decyzja o niepobraniu podatku była oparta w szczególności na opinii o stosowaniu zwolnienia, wydanej na wniosek ówczesnego udziałowca (akcjonariusza) przez Naczelnika Małopolskiego Urzędu Skarbowego w Krakowie w kwietniu 2020 r.\n\n\"Wobec powyższego, spółka nie zgadza się z wynikiem kontroli, nie zamierza korygować deklaracji podatkowej i uiszczać podatku. Spółka spodziewa się, że wobec braku korekty deklaracji i zapłaty podatku, Kontrola zostanie przekształcona w postępowanie podatkowe\" - napisano.\n\n\"Spółka stoi na stanowisku, że wypełniła swoje obowiązki w sposób prawidłowy, szczególnie że niepobieranie podatku zostało potwierdzone Opinią Naczelnika Małopolskiego Urzędu Skarbowego w Krakowie\" - dodano.\n\nJak podano, dotychczas spółka nie otrzymała wyniku kontroli celno-skarbowej prowadzonej przez organ w zakresie rzetelności wywiązywania się z obowiązków płatnika podatku dochodowego od osób prawnych, od przychodów za lata 2022, 2023 i 2024 (Kontrola II), która jest w toku.\n\nZ uwagi na stanowisko organu wyrażone w ramach kontroli roku 2021, spółka spodziewa się, że wynik Kontroli II będzie zasadniczo analogiczny.\n\nDiagnostyka szacuje, że kwota niepobranego i niewpłaconego podatku może wynieść za lata 2022-2024 łącznie 46,5 mln zł, a kwota odsetek od powyższych zobowiązań podatkowych, objętych Kontrolą II, może wynieść 23,2 mln zł.\n\n\"Niezależnie od zamiaru obrony swojego stanowiska, przez wzgląd na potrzebę dochowania należytej staranności, spółka podjęła decyzję o zawiązaniu rezerwy na koniec roku 2026 w kwocie 133,96 mln zł na poczet zobowiązań podatkowych, będących przedmiotem obu kontroli\" - napisano.\n\n\"Nie oznacza to konieczności zapłaty podatku na tym etapie. Jak spółka wskazała powyżej, będzie broniła prawidłowości swoich działań zarówno w postępowaniu podatkowym, jak i ewentualnych postępowaniach przed sądami administracyjnymi\" - dodano. (PAP Biznes)",
+      "date_published": "2026-12-30T18:17:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/jest-nowy-czlonek-rady-polityki-pienieznej-prezydent-powolal-jaroslawa-kujawskiego-9244719.html",
@@ -53,6 +117,22 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-gieldy-w-europie-wzrosly-rynki-oczekuja-na-minutes-fedu",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-gieldy-w-europie-wzrosly-rynki-oczekuja-na-minutes-fedu",
+      "title": "DZIEŃ NA RYNKACH: Giełdy w Europie wzrosły; rynki oczekują na minutes Fedu",
+      "content_html": "Indeksy na europejskich giełdach zwyżkowały na koniec sesji w środę. Inwestorzy czekają na środowy protokół z grudniowego posiedzenia Fedu, który może dać wskazówki co do perspektyw dla stóp procentowych.\n\nNa zamknięciu sesji indeks Euro Stoxx 50 zyskał 0,23 proc., niemiecki DAX zwyżkował o 0,35 proc., francuski CAC 40 poszedł w górę o 0,11 proc., a brytyjski FTSE wzrósł o 0,03 proc.\n\nBenchmarkowy indeks Stoxx Europe 600 zwyżkował o 0,16 proc.\n\nInwestorzy czekają na opublikowanie w środę protokołu z grudniowego posiedzenia amerykańskiej Rezerwy Federalnej, który może być źródłem wskazówek co do perspektyw dla stóp procentowych w USA. Protokół zostanie opublikowany o 20.00 czasu polskiego.\n\nNa rynku obecnie wycenia się na niemal 90 proc. prawdopodobieństwo tego, że Fed podwyższy koszt pieniądza o 25 pb. w przyszłym miesiącu, następnie ponownie w kwietniu i być może jeszcze raz w połowie 2027 r.\n\n\"Szerokie poparcie dla dalszych podwyżek stóp mogłoby wesprzeć dolara i rentowności obligacji, podczas gdy oznaki podziałów lub obawy przed nadmiernym zacieśnianiem polityki mogłyby negatywnie wpłynąć na walutę\" – powiedział Ahmed Kamal, dyrektor generalny ICM MENA.\n\nASML spadł o 0,3 proc. po tym, jak spółka SK Hynix podała, że planuje zakupić od ASML sprzęt do litografii głębokiego ultrafioletu (DUV) za ok. 6,53 mld euro, aby wesprzeć produkcję układów pamięci.\n\nRS Group straciła 8 proc. - najmocniej od maja 2024 r. Spółka poinformowała o incydencie dot. cyberbezpieczeństwa, który wpłynął na działalność firmy w regionie EMEA, Azji i Pacyfiku.\n\nAkcje Kering spadły o 2 proc. po tym, jak do wiadomości publicznej przedostało się nagranie z wewnętrznego spotkania pracowników Gucci, na którym dyrektor generalny Luca de Meo użył ostrych słów pod adresem najważniejszych klientów marki. Luca de Meo osoby wydające dziesiątki tysięcy euro rocznie na luksusowe produkty nazwał \"wariatami\", a sposób traktowania najważniejszych klientów porównał do dojenia krów.\n\nReckitt Benckiser wzrósł o 1,5 proc. Firma zapłaci do 425 mln USD, aby rozstrzygnąć większość pozwów dot. jego mleka modyfikowanego dla niemowląt.\n\nIndeks S&P 500 zniżkuje o 0,66 proc., Dow Jones Industrial traci 0,69 proc., a Nasdaq Comp. spada o 0,77 proc.\n\nAkcje Okta rosną o 7,5 proc., a Skydance spadają o 6 proc.\n\nIndeks VIX, miara oczekiwanej zmienności i instrument oceny sentymentu, zniżkuje do 15,67 pkt.\n\nRentowność 10-letnich UST rośnie o 1 pb. do 5,08 proc. Dochodowość 30-letnich UST zwyżkuje o 1 pb. do 5,46 proc.\n\nSpread między dwuletnimi a dziesięcioletnimi UST wynosi +21 pb. Spread między amerykańskimi obligacjami 3-miesięcznymi a 10-letnimi wynosi obecnie +63 pb.\n\nRentowność 10-letnich niemieckich bundów rośnie o 1 pb. do 3,29 proc.\n\nDolar umacnia się o 0,12 proc. wobec koszyka walut do 106,94 pkt.\n\nEurodolar osłabia się o 0,25 proc. do 1,0598.\n\nKwotowanie USD/JPY spada o 0,27 proc. do 162,42.\n\nKurs funta zniżkuje o 0,17 proc. wobec dolara do 1,2704.\n\nNa rynku ropy kontrakty na WTI na luty zniżkują o 2,81 proc. do 76,69 USD za baryłkę, a lutowe futures na Brent spadają o 2,62 proc. do 87,03 USD/b.\n\nBenchmarkowe kontrakty na gaz w Amsterdamie (ICE Endex Dutch TTF) zniżkują o 1 proc. do 63,35 euro za MWh.\n\nSrebro zniżkuje o 2,01 proc. do poziomu 40,67 USD za uncję, a złoto spada o 0,69 proc. do 3.536 USD za uncję. (PAP Biznes)",
+      "date_published": "2026-12-30T18:09:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-europie-tabela-1618",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-europie-tabela-1618",
+      "title": "Zamknięcia na giełdach w Europie (tabela)",
+      "content_html": "Poniżej zamknięcia i zmiany wybranych indeksów giełdowych w Europie.",
+      "date_published": "2026-12-30T18:04:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/tfi-pzu-zmniejszylo-udzial-w-stalexport-autostrady-ponizej-5-proc-9244703.html",
       "url": "https://www.bankier.pl/wiadomosc/tfi-pzu-zmniejszylo-udzial-w-stalexport-autostrady-ponizej-5-proc-9244703.html",
       "title": "TFI PZU zmniejszyło udział w Stalexport Autostrady poniżej 5 proc.",
@@ -67,6 +147,22 @@
       "content_html": "Zdjęcia kubańskich dronów opublikowane przez Biały Dom zostały przekazane przez dysydentów wewnątrz reżimu w Hawanie - podała w środę telewizja Fox News, powołując się na urzędnika administracji prezydenta Donalda Trumpa. Fotografii ma być więcej, lecz nie zostały ujawnione ze względu na klauzulę tajności.",
       "date_published": "2026-12-30T17:46:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/tfi-pzu-zmniejszylo-udzial-w-stalexport-autostrady-ponizej-5-proc",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/tfi-pzu-zmniejszylo-udzial-w-stalexport-autostrady-ponizej-5-proc",
+      "title": "TFI PZU zmniejszyło udział w Stalexport Autostrady poniżej 5 proc.",
+      "content_html": "Fundusze TFI PZU obniżyły łączne zaangażowanie w akcje Stalexport Autostrady do 4,5176 proc. całkowitej liczby głosów na walnym zgromadzeniu spółki - podała spółka w komunikacie.\n\nPrzed sprzedażą akcji Stalexport Autostrady TFI PZU posiadały 12.375.345 akcji, stanowiących 5,0050 proc. kapitału zakładowego spółki. (PAP Biznes)",
+      "date_published": "2026-12-30T17:45:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/w-26-regiony-mialy-do-rozliczenia-ok-8-mld-euro-funduszy-ue-rozliczyly-ok-10",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/w-26-regiony-mialy-do-rozliczenia-ok-8-mld-euro-funduszy-ue-rozliczyly-ok-10",
+      "title": "W '26 regiony miały do rozliczenia ok. 8 mld euro funduszy UE, a rozliczyły ok. 10 mld euro - MFiPR",
+      "content_html": "W 2026 r. w ramach programów regionalnych finansowanych z funduszy UE polskie regiony miały do rozliczenia niecałe 8 mld euro, a rozliczyły już ponad 10 mld euro - poinformował resort funduszy i polit",
+      "date_published": "2026-12-30T17:38:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/berlin-ukryl-przed-afd-kluczowy-plan-kontrwywiad-po-cichu-wywiozl-dokumenty-9244705.html",
@@ -85,12 +181,36 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/stawka-polonia-spadla-w-srode-do-33-proc",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/stawka-polonia-spadla-w-srode-do-33-proc",
+      "title": "Stawka Polonia spadła w środę do 3,3 proc.",
+      "content_html": "Stawka Polonia spadła w środę do 3,3 proc. z 3,37 proc. we wtorek - podał Narodowy Bank Polski.",
+      "date_published": "2026-12-30T17:29:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/poczatek-27-moze-byc-udany-dla-rynku-obligacji-korporacyjnych-dalsze-miesiace",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/poczatek-27-moze-byc-udany-dla-rynku-obligacji-korporacyjnych-dalsze-miesiace",
+      "title": "Początek '27 może być udany dla rynku obligacji korporacyjnych; dalsze miesiące niepewne - Michael / Ström DM",
+      "content_html": "Początek 2027 r. może być udany dla rynku obligacji korporacyjnych, ale kolejne miesiące są niepewne - ocenił w komentarzu Emil Szweda, główny analityk Michael / Ström Domu Maklerskiego. Jego zdaniem,",
+      "date_published": "2026-12-30T17:29:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/nwz-polenergii-upowaznilo-zarzad-do-emisji-do-57914184-nowych-akcji-w-ramach-kapitalu-docelowego-9244695.html",
       "url": "https://www.bankier.pl/wiadomosc/nwz-polenergii-upowaznilo-zarzad-do-emisji-do-57914184-nowych-akcji-w-ramach-kapitalu-docelowego-9244695.html",
       "title": "NWZ Polenergii upoważniło zarząd do emisji do 57.914.184 nowych akcji w ramach kapitału docelowego",
       "content_html": "Nadzwyczajne Walne Zgromadzenie Polenergii upoważniło zarząd do emisji nie więcej niż 57.914.184 nowych akcji w ramach kapitału docelowego, upoważnienie będzie obowiązywać przez trzy lata - wynika z uchwał podjętych przez nadzwyczajne walne zgromadzenie w środę.",
       "date_published": "2026-12-30T17:25:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/nwz-polenergii-upowaznilo-zarzad-do-emisji-do-57914184-nowych-akcji-w-ramach",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/nwz-polenergii-upowaznilo-zarzad-do-emisji-do-57914184-nowych-akcji-w-ramach",
+      "title": "NWZ Polenergii upoważniło zarząd do emisji do 57.914.184 nowych akcji w ramach kapitału docelowego",
+      "content_html": "Nadzwyczajne Walne Zgromadzenie Polenergii upoważniło zarząd do emisji nie więcej niż 57.914.184 nowych akcji w ramach kapitału docelowego, upoważnienie będzie obowiązywać przez trzy lata - wynika z u",
+      "date_published": "2026-12-30T17:23:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/jednoosobowe-mocarstwo-tak-rosja-wymusila-na-elonie-musku-blokade-starlinka-9244693.html",
@@ -133,28 +253,92 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/jsw-na-sprzedaz-za-symboliczna-zlotowke-zarzad-dementuje-nie-sa-prowadzone-zadne-rozmowy-9244679.html",
-      "url": "https://www.bankier.pl/wiadomosc/jsw-na-sprzedaz-za-symboliczna-zlotowke-zarzad-dementuje-nie-sa-prowadzone-zadne-rozmowy-9244679.html",
-      "title": "JSW na sprzedaż za symboliczną złotówkę? Zarząd dementuje: Nie są prowadzone żadne rozmowy",
-      "content_html": "Informacje o rzekomej sprzedaży Jastrzębskiej Spółki Węglowej są nieprawdziwe - poinformował w środowym stanowisku zarząd spółki. 15 grudnia interpelację dot. doniesień o możliwej sprzedaży JSW złożył do resortu aktywów poseł Konfederacji Korony Polskiej Roman Fritz.",
-      "date_published": "2026-12-30T15:54:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/rainbow-tours-chce-dokapitalizowac-spolke-zalezna-white-olive-kwota-do-25-mln-euro-9244661.html",
       "url": "https://www.bankier.pl/wiadomosc/rainbow-tours-chce-dokapitalizowac-spolke-zalezna-white-olive-kwota-do-25-mln-euro-9244661.html",
-      "title": "Rainbow Tours chce dokapitalizować spółkę zależną White Olive kwotą do 2,5 mln euro",
-      "content_html": "Zarząd Rainbow Tours postanowił podwyższyć kapitał greckiej spółki zależnej White Olive o dodatkową kwotę w wysokości do 2,52 mln euro – podała spółka w komunikacie. Razem z kwotą zadeklarowaną 18 grudnia Rainbow przekaże spółce zależnej do 15 mln euro na potrzeby częściowego sfinansowania trzech planowanych projektów inwestycyjnych w Grecji.",
+      "title": "Rainbow Tours chce dokapitalizować spółkę zależną White Olive kwotą do 2,5 mln euro Zarząd Rainbow Tours postanowił podwyższyć kapitał greckiej spółki zależnej White Olive o dodatkową kwotę w wysokości do 2,52 mln euro – podała spółka w komunikacie. Razem z kwotą zadeklarowaną 18 grudnia Rainbow przekaże spółce zależnej do 15 mln euro na potrzeby częściowego sfinansowania trzech planowanych projektów inwestycyjnych w Grecji.",
+      "content_html": "",
       "date_published": "2026-12-30T15:45:00+01:00",
       "source": "Bankier.pl"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/oferta-mirbudu-za-3335-mln-euro-najkorzystniejsza-w-postepowaniu-na-budowe-infrastruktury-drogowej-w-ukrainie-9244660.html",
       "url": "https://www.bankier.pl/wiadomosc/oferta-mirbudu-za-3335-mln-euro-najkorzystniejsza-w-postepowaniu-na-budowe-infrastruktury-drogowej-w-ukrainie-9244660.html",
-      "title": "Oferta Mirbudu została najkorzystniejsza. Polska firma zdobywa na Ukrainie kontrakt wart ponad 33 mln euro",
-      "content_html": "Oferta Mirbudu została wybrana jako najkorzystniejsza w postępowaniu Państwowej Agencji Odbudowy i Rozwoju Infrastruktury Ukrainy na budowę infrastruktury drogowej. Wartość oferty to ok. 33,35 mln euro netto - poinformowała spółka w komunikacie.",
+      "title": "Oferta Mirbudu została najkorzystniejsza. Polska firma zdobywa na Ukrainie kontrakt wart ponad 33 mln euro Oferta Mirbudu została wybrana jako najkorzystniejsza w postępowaniu Państwowej Agencji Odbudowy i Rozwoju Infrastruktury Ukrainy na budowę infrastruktury drogowej. Wartość oferty to ok. 33,35 mln euro netto - poinformowała spółka w komunikacie.",
+      "content_html": "",
       "date_published": "2026-12-30T15:40:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/bgk-planuje-przeprowadzic-w-i-kw-27-r-szesc-przetargow-sprzedazy-obligacji-na",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/bgk-planuje-przeprowadzic-w-i-kw-27-r-szesc-przetargow-sprzedazy-obligacji-na",
+      "title": "BGK planuje przeprowadzić w I kw. '27 r. sześć przetargów sprzedaży obligacji na Fundusz COVID-19",
+      "content_html": "Bank Gospodarstwa Krajowego planuje przeprowadzić w I kw. 2027 r. sześć przetargów sprzedaży obligacji na rzecz Funduszu Przeciwdziałania COVID-19, w dniach: 8 i 22 stycznia, 11 i 25 lutego oraz 11 i ",
+      "date_published": "2026-12-30T15:00:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-futures-w-usa-rosna-minutes-fedu-w-centrum-uwagi",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-futures-w-usa-rosna-minutes-fedu-w-centrum-uwagi",
+      "title": "DZIEŃ NA RYNKACH: Futures w USA rosną; minutes Fedu w centrum uwagi",
+      "content_html": "Kontrakty w USA zwyżkują, podobnie jak indeksy w Europie. Inwestorzy oczekują na publikację protokołu z ostatniego posiedzenia Fedu, a także oceniają perspektywy dla branży AI. Dolar umacnia się, a ob",
+      "date_published": "2026-12-30T14:32:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/w-iii-kw-udzial-chin-w-imporcie-do-polski-wzrosl-do-rekordowych-174-proc-nbp",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/w-iii-kw-udzial-chin-w-imporcie-do-polski-wzrosl-do-rekordowych-174-proc-nbp",
+      "title": "W III kw. udział Chin w imporcie do Polski wzrósł do rekordowych 17,4 proc. - NBP",
+      "content_html": "Dostawy elektroniki oraz urządzeń AGD przyczyniły się w III kw. do wyraźnego zwiększenia importu z Chin i udział tego kraju w imporcie do Polski wzrósł do rekordowego poziomu 17,4 proc. - podał Narodo",
+      "date_published": "2026-12-30T14:26:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/w-iii-kw-sprzet-komputerowy-zw-z-ai-najwazniejsza-pozycja-w-polskim-eksporcie",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/w-iii-kw-sprzet-komputerowy-zw-z-ai-najwazniejsza-pozycja-w-polskim-eksporcie",
+      "title": "W III kw. sprzęt komputerowy zw. z AI najważniejszą pozycją w polskim eksporcie - NBP",
+      "content_html": "W III kw. 2026 r. wartość eksportu sprzętu komputerowego przeznaczonego do zadań sztucznej inteligencji (AI) zwiększyła się ponad dwukrotnie rdr powodując, że stał się on najważniejszą pozycją w ekspo",
+      "date_published": "2026-12-30T14:24:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/przychody-z-tytulu-przekazu-zarobkow-emigrantow-w-iii-kwartale-wyniosly-24-mld-zl",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/przychody-z-tytulu-przekazu-zarobkow-emigrantow-w-iii-kwartale-wyniosly-24-mld-zl",
+      "title": "Przychody z tytułu przekazu zarobków emigrantów w III kwartale wyniosły 2,4 mld zł - NBP",
+      "content_html": "W III kwartale 2026 r. przychody z tytułu przekazu zarobków emigrantów wyniosły 2,4 mld zł - NBP.",
+      "date_published": "2026-12-30T14:17:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/miedzynarodowa-pozycja-inwestycyjna-polski-netto-na-koniec-iii-kw-wyniosla-4",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/miedzynarodowa-pozycja-inwestycyjna-polski-netto-na-koniec-iii-kw-wyniosla-4",
+      "title": "Międzynarodowa pozycja inwestycyjna Polski netto na koniec III kw. wyniosła minus 291.369 mln euro - NBP",
+      "content_html": "Międzynarodowa pozycja inwestycyjna Polski netto na koniec III kw. 2026 r. wyniosła minus 291.369 mln euro wobec minus 282.960 mln euro na koniec II kw. - podał Narodowy Bank Polski. (PAP Biznes)",
+      "date_published": "2026-12-30T14:09:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/zadluzenie-zagraniczne-brutto-polski-spadlo-w-iii-kw-26-do-519418-mln-euro",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/zadluzenie-zagraniczne-brutto-polski-spadlo-w-iii-kw-26-do-519418-mln-euro",
+      "title": "Zadłużenie zagraniczne brutto Polski spadło w III kw. '26 do 519.418 mln euro - NBP",
+      "content_html": "Zadłużenie zagraniczne brutto Polski spadło w III kw. 2026 r. do 519.418 mln euro z 520.896 mln euro w II kw. 2026 r., po korekcie - podał Narodowy Bank Polski.",
+      "date_published": "2026-12-30T14:09:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/deficyt-na-rachunku-biezacym-po-iii-kw-2026-wyniosl-7011-mln-euro-nbp",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/deficyt-na-rachunku-biezacym-po-iii-kw-2026-wyniosl-7011-mln-euro-nbp",
+      "title": "Deficyt na rachunku bieżącym po III kw. 2026 wyniósł 7.011 mln euro - NBP",
+      "content_html": "Deficyt na rachunku bieżącym po III kw. 2026 r. wyniósł 7.011 mln euro wobec deficytu 4.400 mln euro kwartał wcześniej, po korekcie z -6.225 mln euro - podał Narodowy Bank Polski. Deficyt w obrotach t",
+      "date_published": "2026-12-30T14:07:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/bgk-i-efi-w-ramach-future-tech-poland-zainwestowaly-w-26-w-6-funduszy-1833-mln",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/bgk-i-efi-w-ramach-future-tech-poland-zainwestowaly-w-26-w-6-funduszy-1833-mln",
+      "title": "BGK i EFI w ramach Future Tech Poland zainwestowały w '26 w 6 funduszy 183,3 mln euro",
+      "content_html": "Future Tech Poland (FTP) - inicjatywa Banku Gospodarstwa Krajowego (BGK) i Europejskiego Funduszu Inwestycyjnego (EFI) - zaangażował się w kolejne dwa polskie fundusze - Orbit Growth Debt II oraz Move",
+      "date_published": "2026-12-30T13:56:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/kogeneracja-zawarla-z-nfosigw-umowe-o-dofinansowanie-w-formie-pozyczki-9244621.html",
@@ -165,12 +349,60 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/kogeneracja-zawarla-z-nfosigw-umowe-o-dofinansowanie-w-formie-pozyczki",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/kogeneracja-zawarla-z-nfosigw-umowe-o-dofinansowanie-w-formie-pozyczki",
+      "title": "Kogeneracja zawarła z NFOŚiGW umowę o dofinansowanie w formie pożyczki",
+      "content_html": "Kogeneracja zawarła z Narodowym Funduszem Ochrony Środowiska i Gospodarki Wodnej umowę o dofinansowanie programu inwestycyjnego dla Elektrociepłowni we Wrocławiu - budowy jednostki wysokosprawnej koge",
+      "date_published": "2026-12-30T13:52:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/rynki/w-27-liderami-hossy-moga-byc-male-spolki-szansa-dla-gpw-ozywienie-rynku",
+      "url": "https://biznes.pap.pl/wiadomosci/rynki/w-27-liderami-hossy-moga-byc-male-spolki-szansa-dla-gpw-ozywienie-rynku",
+      "title": "W ‘27 liderami hossy mogą być małe spółki; szansą dla GPW ożywienie rynku pierwotnego – Ipopema PI (wywiad)",
+      "content_html": "Po dwóch latach przewagi największych spółek nad małymi, rok 2027 może przynieść zmianę tej tendencji – grupujący małe spółki indeks sWIG80 może wzrosnąć o 20 proc., podczas gdy WIG20 prawdopodobnie p",
+      "date_published": "2026-12-30T13:50:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/dochody-polakow-zblizaja-sie-do-sredniej-ue-maleje-zagrozenie-ubostwem-gus",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/dochody-polakow-zblizaja-sie-do-sredniej-ue-maleje-zagrozenie-ubostwem-gus",
+      "title": "Dochody Polaków zbliżają się do średniej UE, maleje zagrożenie ubóstwem - GUS",
+      "content_html": "Mediana dochodów w Polsce, wyrażona według parytetu siły nabywczej, osiągnęła 88 proc. średniej unijnej, wobec 83 proc. rok wcześniej – wynika z badania EU-SILC 2025 GUS. Realna mediana dochodów wzros",
+      "date_published": "2026-12-30T13:29:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-wyemitowal-obligacje-za-74-mld-zl-przeznaczone-dla-centralnego-portu",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-wyemitowal-obligacje-za-74-mld-zl-przeznaczone-dla-centralnego-portu",
+      "title": "MF wyemitował obligacje za 7,4 mld zł przeznaczone dla Centralnego Portu Komunikacyjnego",
+      "content_html": "Minister Finansów i Gospodarki wyemitował obligacje skarbowe o łącznej wartości nominalnej 7.422 mln zł przeznaczone na podwyższenie kapitału zakładowego Centralnego Portu Komunikacyjnego - podał reso",
+      "date_published": "2026-12-30T13:27:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/tauron-i-onde-zawarly-umowy-dot-rozwoju-ladowych-projektow-wiatrowych-o-mocy-do-260-mw-9244608.html",
       "url": "https://www.bankier.pl/wiadomosc/tauron-i-onde-zawarly-umowy-dot-rozwoju-ladowych-projektow-wiatrowych-o-mocy-do-260-mw-9244608.html",
       "title": "Tauron i Onde zawarły umowy dot. rozwoju lądowych projektów wiatrowych o mocy do 260 MW Spółka Tauron Zielona Energia zawarła z Onde dwie umowy zakupu udziałów w spółkach rozwijających projekty OZE za cenę bazową ok. 2,6 mln euro. Moc zainstalowana projektów w ramach wspólnego przedsięwzięcia może wynieść do 260 MW - podały spółki w komunikatach. Transakcja zamyka przegląd opcji strategicznych Onde w zakresie rozwoju portfela projektów OZE.",
       "content_html": "",
       "date_published": "2026-12-30T13:25:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/cena-maksymalna-dla-benzyny-pb95-wyniesie-w-czwartek-592-zll-dla-682-zll",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/cena-maksymalna-dla-benzyny-pb95-wyniesie-w-czwartek-592-zll-dla-682-zll",
+      "title": "Cena maksymalna dla benzyny Pb95 wyniesie w czwartek 5,92 zł/l, dla ON 6,82 zł/l",
+      "content_html": "W czwartek 31 grudnia maksymalna cena dla benzyny Pb95 wynosić będzie 5,92 zł/l, dla benzyny Pb98 6,55 zł/l, a dla oleju napędowego 6,82 zł/l - poinformował minister energii w obwieszczeniu ws. maksym",
+      "date_published": "2026-12-30T13:25:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/tauron-i-onde-zawarly-umowy-dot-rozwoju-ladowych-projektow-wiatrowych-o-mocy-do",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/tauron-i-onde-zawarly-umowy-dot-rozwoju-ladowych-projektow-wiatrowych-o-mocy-do",
+      "title": "Tauron i Onde zawarły umowy dot. rozwoju lądowych projektów wiatrowych o mocy do 260 MW",
+      "content_html": "Spółka Tauron Zielona Energia zawarła z Onde dwie umowy zakupu udziałów w spółkach rozwijających projekty OZE za cenę bazową ok. 2,6 mln euro. Moc zainstalowana projektów w ramach wspólnego przedsięwz",
+      "date_published": "2026-12-30T13:23:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/develia-kupila-we-wroclawiu-nieruchomosci-na-ktorych-planuje-zrealizowac-projekt-na-ok-555-lokali-9244599.html",
@@ -181,12 +413,44 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/develia-kupila-we-wroclawiu-nieruchomosci-na-ktorych-planuje-zrealizowac-projekt",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/develia-kupila-we-wroclawiu-nieruchomosci-na-ktorych-planuje-zrealizowac-projekt",
+      "title": "Develia kupiła we Wrocławiu nieruchomości, na których planuje zrealizować projekt na ok. 555 lokali",
+      "content_html": "Spółka współzależna od Develii kupiła we Wrocławiu nieruchomości za łącznie 84,1 mln zł netto, na których zamierza zrealizować wieloetapową inwestycję z szacowaną ilością ok. 555 lokali mieszkalnych -",
+      "date_published": "2026-12-30T13:07:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/sad-oddalil-zadania-dobieslaw-wind-invest-dotyczace-zaplaty-odszkodowania-przez-tauron-9244584.html",
       "url": "https://www.bankier.pl/wiadomosc/sad-oddalil-zadania-dobieslaw-wind-invest-dotyczace-zaplaty-odszkodowania-przez-tauron-9244584.html",
       "title": "Tauron wygrał w sądzie. Chodziło o odszkodowanie liczone w setkach milionów złotych Sąd Okręgowy w Katowicach oddalił żądania Dobiesław Wind Invest dotyczące zapłaty odszkodowania przez Tauron PE w związku z wypowiedzeniem długoterminowych umów na zakup energii i praw majątkowych - podał Tauron w komunikacie.",
       "content_html": "",
       "date_published": "2026-12-30T12:50:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/sad-oddalil-zadania-dobieslaw-wind-invest-dotyczace-zaplaty-odszkodowania-przez",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/sad-oddalil-zadania-dobieslaw-wind-invest-dotyczace-zaplaty-odszkodowania-przez",
+      "title": "Sąd oddalił żądania Dobiesław Wind Invest dotyczące zapłaty odszkodowania przez Tauron",
+      "content_html": "Sąd Okręgowy w Katowicach oddalił żądania Dobiesław Wind Invest dotyczące zapłaty odszkodowania przez Tauron PE w związku z wypowiedzeniem długoterminowych umów na zakup energii i praw majątkowych - p",
+      "date_published": "2026-12-30T12:48:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/koszt-czesciowego-przedluzenia-pakietu-ceny-paliwa-nizej-do-31-stycznia-ponad",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/koszt-czesciowego-przedluzenia-pakietu-ceny-paliwa-nizej-do-31-stycznia-ponad",
+      "title": "Koszt częściowego przedłużenia pakietu „Ceny Paliwa Niżej” do 31 stycznia to ponad 1,2 mld zł - MF",
+      "content_html": "Ministerstwo Finansów szacuje, że koszt częściowego przedłużenia pakietu „Ceny Paliwa Niżej” do 31 stycznia 2027 r. wyniesie ponad 1,2 mld zł - poinformowało PAP Biznes biuro prasowe resortu finansów.",
+      "date_published": "2026-12-30T12:01:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/ponad-37-gw-mocy-wielkoskalowych-bateryjnych-magazynow-energii-na-koniec-28-bgk",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/ponad-37-gw-mocy-wielkoskalowych-bateryjnych-magazynow-energii-na-koniec-28-bgk",
+      "title": "Ponad 3,7 GW mocy wielkoskalowych bateryjnych magazynów energii na koniec '28 - BGK",
+      "content_html": "Moc wielkoskalowych bateryjnych magazynów energii (BESS) w Polsce na koniec 2028 r. może wzrosnąć do ponad 3,7 GW - podał BGK w analizie dot. finansowania magazynów energii. Bank wskazał, że finansowa",
+      "date_published": "2026-12-30T11:53:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/nwz-xtb-zdecyduje-ws-upowaznienia-do-skupu-akcji-za-max-49-mln-zl-na-potrzeby-programow-motywacyjnych-9244564.html",
@@ -197,12 +461,52 @@
       "source": "Bankier.pl"
     },
     {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/nwz-xtb-zdecyduje-ws-upowaznienia-do-skupu-akcji-za-max-49-mln-zl-na-potrzeby",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/nwz-xtb-zdecyduje-ws-upowaznienia-do-skupu-akcji-za-max-49-mln-zl-na-potrzeby",
+      "title": "NWZ XTB zdecyduje ws. upoważnienia do skupu akcji za max. 49 mln zł na potrzeby programów motywacyjnych",
+      "content_html": "Nadzwyczajne Walne Zgromadzenie akcjonariuszy XTB zdecyduje w sprawie upoważnienia zarządu do nabycia do 980 tys. akcji własnych na potrzeby programów motywacyjnych. Łączna maksymalna cena nabycia akc",
+      "date_published": "2026-12-30T11:45:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/polskim-firmom-w-wejsciu-na-niemiecki-rynek-moga-sprzyjac-min-inwestycje-federalne",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/polskim-firmom-w-wejsciu-na-niemiecki-rynek-moga-sprzyjac-min-inwestycje-federalne",
+      "title": "Polskim firmom w wejściu na niemiecki rynek mogą sprzyjać m.in. Inwestycje federalne i luka podażowa - BGK",
+      "content_html": "Luka podażowa, inwestycje federalne, odbicie zamówień w przemyśle, restrukturyzacja i luka sukcesyjna to czynniki, które mogą sprzyjać polskim firmom w wejściu na niemiecki rynek — ocenia w raporcie B",
+      "date_published": "2026-12-30T11:24:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/biedronka-przeznaczy-w-27-na-podwyzki-dla-pracownikow-381-mln-zl",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/biedronka-przeznaczy-w-27-na-podwyzki-dla-pracownikow-381-mln-zl",
+      "title": "Biedronka przeznaczy w '27 na podwyżki dla pracowników 381 mln zł",
+      "content_html": "Od 1 stycznia 2027 r. pracownicy sklepów i centrów dystrybucyjnych Biedronki otrzymają podwyżki wynagrodzeń. Podwyżki obejmą 89.689 pracowników, a na realizację tych zmian w 2027 r. firma przeznaczy 3",
+      "date_published": "2026-12-30T11:17:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/firmy/dzien-na-gpw-na-gieldzie-mala-zmiennosc-wig-przebil-historyczne-maksimum",
+      "url": "https://biznes.pap.pl/wiadomosci/firmy/dzien-na-gpw-na-gieldzie-mala-zmiennosc-wig-przebil-historyczne-maksimum",
+      "title": "DZIEŃ NA GPW: Na giełdzie mała zmienność; WIG przebił historyczne maksimum",
+      "content_html": "W środę główne indeksy GPW zmieniają się w niewielkim zakresie, przy czym tuż po otwarciu sesji indeks WIG znalazł się na najwyższym poziomie w historii. Silne są spółki z segmentu odzieżowego i Alleg",
+      "date_published": "2026-12-30T11:02:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/2026-rok-na-gieldach-w-azji-zyski-w-tokio-seulu-i-tajpej-zapasc-w-chinach-9244548.html",
       "url": "https://www.bankier.pl/wiadomosc/2026-rok-na-gieldach-w-azji-zyski-w-tokio-seulu-i-tajpej-zapasc-w-chinach-9244548.html",
       "title": "2026 rok na giełdach w Azji. Zyski w Tokio, Seulu i Tajpej, zapaść w Chinach 30 grudnia odbyła się ostatnia sesja 2026 roku na giełdach w Japonii i Korei Południowej. Oba rynki kończą rok na wyraźnym plusie. Za rocznymi stopami zwrotu kryje się jednak potężna zmienność, wahania nastrojów i setki tysięcy wyzerowanych rachunków maklerskich. 31 grudnia handel zamkną Tajwan, Chiny i Hongkong. O ile pierwszy rynek zmierza po wysokie zyski, dla dwóch pozostałych był to najgorszy rok od czasu pandemii.",
       "content_html": "",
       "date_published": "2026-12-30T11:00:00+01:00",
       "source": "Bankier.pl"
+    },
+    {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/podwyzka-akcyzy-na-paliwa-od-stycznia-moze-podbic-inflacje-o-ok-03-pkt-proc",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/podwyzka-akcyzy-na-paliwa-od-stycznia-moze-podbic-inflacje-o-ok-03-pkt-proc",
+      "title": "Podwyżką akcyzy na paliwa od stycznia może podbić inflację o ok. 0,3 pkt. proc. - mBank (opinia)",
+      "content_html": "Podwyżką akcyzy na paliwa od stycznia może podbić inflację w Polsce o ok. 0,3 pkt. proc. - szacują ekonomiści mBanku. Na początku roku wskaźnik CPI może znaleźć się blisko górnej granicy celu NBP, tj.",
+      "date_published": "2026-12-30T10:45:00+01:00",
+      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/oki-w-malzenstwie-jak-legalnie-zyskac-200-tys-zl-limitu-w-jednym-gospodarstwie-domowym-9244117.html",
