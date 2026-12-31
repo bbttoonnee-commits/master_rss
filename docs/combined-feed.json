@@ -5,6 +5,22 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/euro-w-ebc-10585-usd-i-17211-jpy",
+      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/euro-w-ebc-10585-usd-i-17211-jpy",
+      "title": "Euro w EBC: 1,0585 USD i 172,11 JPY",
+      "content_html": "Europejski Bank Centralny (EBC) ustalił kurs euro 1,0585 USD i 172,11 JPY - podał bank na swojej stronie internetowej.",
+      "date_published": "2026-12-31T17:38:00+01:00",
+      "source": "PAP Biznes"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/strach-w-hawanie-na-ulicach-zolnierze-i-wozy-opancerzone-a-rezim-zaprzecza-rozmowom-z-trumpem-9244903.html",
+      "url": "https://www.bankier.pl/wiadomosc/strach-w-hawanie-na-ulicach-zolnierze-i-wozy-opancerzone-a-rezim-zaprzecza-rozmowom-z-trumpem-9244903.html",
+      "title": "Strach w Hawanie? Na ulicach żołnierze i wozy opancerzone, a reżim zaprzecza rozmowom z Trumpem",
+      "content_html": "Na ulicach Hawany, w wielu strategicznych punktach, pojawili się w czwartek żołnierze i pojazdy opancerzone. Jak komentuje Reuters, kubańskie siły zbrojne manifestują swą obecność w mieście po poniedziałkowym ataku Stanów Zjednoczonych.",
+      "date_published": "2026-12-31T16:36:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/pkp-cargo-ma-umowe-z-pge-energetyka-kolejowa-o-wartosci-106-mld-zl-netto-9244893.html",
       "url": "https://www.bankier.pl/wiadomosc/pkp-cargo-ma-umowe-z-pge-energetyka-kolejowa-o-wartosci-106-mld-zl-netto-9244893.html",
       "title": "PKP Cargo ma umowę z PGE Energetyka Kolejowa o wartości 1,06 mld zł netto",
@@ -25,6 +41,14 @@
       "url": "https://www.bankier.pl/wiadomosc/euvic-chce-przejac-kontrole-nad-spolka-yarrl-oglosi-wezwanie-9244885.html",
       "title": "Euvic chce przejąć kontrolę nad spółką yarrl, ogłosi wezwanie",
       "content_html": "Euvic zamierza przekroczyć 50 proc. udziału w głosach i kapitale zakładowym spółki yarrl, złożył do prezesa UOKiK wniosek o wyrażenie zgody na koncentrację - podał Euvic w komunikacie. Spółka planuje ogłosić wezwanie na akcje yarrl.",
+      "date_published": "2026-12-31T15:45:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/wszystkie-piec-najwiekszych-rafinerii-i-samolot-a-50-tak-ukraina-uderzala-w-rosyjska-machine-wojenna-9244904.html",
+      "url": "https://www.bankier.pl/wiadomosc/wszystkie-piec-najwiekszych-rafinerii-i-samolot-a-50-tak-ukraina-uderzala-w-rosyjska-machine-wojenna-9244904.html",
+      "title": "Wszystkie pięć największych rafinerii i samolot A-50. Tak Ukraina uderzała w rosyjską machinę wojenną",
+      "content_html": "W 2026 r. ukraińskie Siły Obrony wyłączały z użytku ponad 45 proc. rosyjskich mocy przerobu ropy naftowej, atakowały ponad 30 zakładów zbrojeniowych i uderzały w cele w co najmniej 43 regionach Rosji – ogłosił w czwartek Sztab Generalny Sił Zbrojnych Ukrainy.",
       "date_published": "2026-12-31T15:45:00+01:00",
       "source": "Bankier.pl"
     },
@@ -189,14 +213,6 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/internity-chce-wyplacic-026-zl-dywidendy-na-akcje",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/internity-chce-wyplacic-026-zl-dywidendy-na-akcje",
-      "title": "Internity chce wypłacić 0,26 zł dywidendy na akcję",
-      "content_html": "Internity chce przeznaczyć na dywidendę, z kwoty przeniesionej z kapitału rezerwowego spółki, do ok. 2,04 mln zł, co daje 0,26 zł na akcję - wynika z projektów uchwał na NWZ, zwołanego na 28 stycznia.\n\nProponowany dzień ustalenia prawa do dywidendy to 4 lutego, a dzień wypłaty dywidendy to 10 lutego 2027 roku. (PAP Biznes)",
-      "date_published": "2026-12-31T13:07:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/rosjanie-wracaja-do-kultury-burza-wokol-slynnego-koncertu-noworocznego-w-wiedniu-9244847.html",
       "url": "https://www.bankier.pl/wiadomosc/rosjanie-wracaja-do-kultury-burza-wokol-slynnego-koncertu-noworocznego-w-wiedniu-9244847.html",
       "title": "Rosjanie wracają \"do kultury\". Burza wokół słynnego koncertu noworocznego w Wiedniu",
@@ -239,17 +255,9 @@
     {
       "id": "https://www.bankier.pl/wiadomosc/medicalgorithmics-zebral-zapisy-na-ponad-80-proc-akcji-serii-r-o-wartosci-1687-mln-zl-9244829.html",
       "url": "https://www.bankier.pl/wiadomosc/medicalgorithmics-zebral-zapisy-na-ponad-80-proc-akcji-serii-r-o-wartosci-1687-mln-zl-9244829.html",
-      "title": "Medicalgorithmics pozyskało 16,8 mln zł od inwestorów z nowej emisji akcji",
-      "content_html": "Medicalgorithmics zebrał zapisy na ponad 80 proc. akcji serii R o wartości 16,87 mln zł - podała spółka w komunikacie.",
+      "title": "Medicalgorithmics pozyskało 16,8 mln zł od inwestorów z nowej emisji akcji Medicalgorithmics zebrał zapisy na ponad 80 proc. akcji serii R o wartości 16,87 mln zł - podała spółka w komunikacie.",
+      "content_html": "",
       "date_published": "2026-12-31T12:15:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/rzad-wyemituje-obligacje-za-nawet-95-mld-zl-mf-przedstawia-plany-na-i-kwartal-2027-r-9244828.html",
-      "url": "https://www.bankier.pl/wiadomosc/rzad-wyemituje-obligacje-za-nawet-95-mld-zl-mf-przedstawia-plany-na-i-kwartal-2027-r-9244828.html",
-      "title": "Rząd wyemituje obligacje za nawet 95 mld zł. MF przedstawia plany na I kwartał 2027 r.",
-      "content_html": "W I kw. 2027 r. Ministerstwo Finansów planuje przeprowadzenie ośmiu przetargów sprzedaży obligacji z łączną podażą 70-95 mld zł - podał resort finansów w komunikacie. W I kw. MF planuje ponadto jeden przetarg zamiany obligacji. Możliwe są też emisje publiczne obligacji na rynkach zagranicznych.",
-      "date_published": "2026-12-31T12:00:00+01:00",
       "source": "Bankier.pl"
     },
     {
@@ -397,17 +405,17 @@
       "source": "PAP Biznes"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/grupa-azoty-przedluzyla-kontrakty-gazowe-z-orlenem-do-2030-r-9244749.html",
-      "url": "https://www.bankier.pl/wiadomosc/grupa-azoty-przedluzyla-kontrakty-gazowe-z-orlenem-do-2030-r-9244749.html",
-      "title": "Grupa Azoty przedłużyła kontrakty gazowe z Orlenem do 2030 r. Grupa Azoty i jej spółki zależne przedłużyły umowy z Orlenem na dostawy gazu ziemnego do końca 2030 r. Łączna szacowana wartość kontraktów w całym okresie ich obowiązywania wynosi około 25 mld zł netto - podała Grupa Azoty w komunikacie.",
+      "id": "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html",
+      "url": "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html",
+      "title": "TYLKO U NAS 12 najważniejszych wydarzeń w świecie pieniądza w 2026 roku To mógł być przełomowy rok w świecie finansów. Jeszcze 12 miesięcy temu system petrodolara balansował na krawędzi upadku. Ważyły się też losy długu suwerennego największych państw Zachodu. Systemowy upadek raz jeszcze udało się odwlec.",
       "content_html": "",
       "date_published": "2026-12-31T06:10:00+01:00",
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html",
-      "url": "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html",
-      "title": "TYLKO U NAS 12 najważniejszych wydarzeń w świecie pieniądza w 2026 roku To mógł być przełomowy rok w świecie finansów. Jeszcze 12 miesięcy temu system petrodolara balansował na krawędzi upadku. Ważyły się też losy długu suwerennego największych państw Zachodu. Systemowy upadek raz jeszcze udało się odwlec.",
+      "id": "https://www.bankier.pl/wiadomosc/grupa-azoty-przedluzyla-kontrakty-gazowe-z-orlenem-do-2030-r-9244749.html",
+      "url": "https://www.bankier.pl/wiadomosc/grupa-azoty-przedluzyla-kontrakty-gazowe-z-orlenem-do-2030-r-9244749.html",
+      "title": "Grupa Azoty przedłużyła kontrakty gazowe z Orlenem do 2030 r. Grupa Azoty i jej spółki zależne przedłużyły umowy z Orlenem na dostawy gazu ziemnego do końca 2030 r. Łączna szacowana wartość kontraktów w całym okresie ich obowiązywania wynosi około 25 mld zł netto - podała Grupa Azoty w komunikacie.",
       "content_html": "",
       "date_published": "2026-12-31T06:10:00+01:00",
       "source": "Bankier.pl"
@@ -515,14 +523,6 @@
       "content_html": "Prezydent Karol Nawrocki powołał z dniem 2 stycznia 2027 r. Jarosława Kujawskiego na członka Rady Polityki Pieniężnej - poinformował w środę rzecznik prezydenta Rafał Leśkiewicz.\n\n„Jarosław Kujawski jest doktorem nauk o zarządzaniu i adiunktem w Katedrze Rachunkowości Uniwersytetu Gdańskiego. Posiada doświadczenie korporacyjne w zarządzaniu środowiskiem rachunkowości zarządczej” - wskazał Leśkiewicz we wpisie na platformie X.\n\nRzecznik prezydenta zaznaczył, że Kujawski był kierownikiem projektu lub głównym konsultantem w kilkudziesięciu projektach audytowych, doradczych i wdrożeniowych controllingu finansowego, budżetowania, rachunku kosztów oraz rachunkowości menedżerskiej. Pracował dla przedsiębiorstw z branż: morskiej, przetwórczej, elektromechanicznej, przesyłowej, teletransmisyjnej, farmaceutycznej, IT, laboratoryjnej i ochrony zdrowia. (PAP)",
       "date_published": "2026-12-30T18:18:00+01:00",
       "source": "PAP Biznes"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/tfi-pzu-zmniejszylo-udzial-w-stalexport-autostrady-ponizej-5-proc-9244703.html",
-      "url": "https://www.bankier.pl/wiadomosc/tfi-pzu-zmniejszylo-udzial-w-stalexport-autostrady-ponizej-5-proc-9244703.html",
-      "title": "TFI PZU zmniejszyło udział w Stalexport Autostrady poniżej 5 proc. Fundusze TFI PZU obniżyły łączne zaangażowanie w akcje Stalexport Autostrady do 4,5176 proc. całkowitej liczby głosów na walnym zgromadzeniu spółki - podał Bloober Team w komunikacie.",
-      "content_html": "",
-      "date_published": "2026-12-30T17:50:00+01:00",
-      "source": "Bankier.pl"
     }
   ]
 }
