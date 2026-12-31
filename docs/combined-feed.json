@@ -5,11 +5,27 @@
   "home_page_url": "https://www.bankier.pl",
   "items": [
     {
+      "id": "https://www.bankier.pl/wiadomosc/ropa-mocno-drozeje-po-doniesieniach-z-usa-dot-iranu-9244773.html",
+      "url": "https://www.bankier.pl/wiadomosc/ropa-mocno-drozeje-po-doniesieniach-z-usa-dot-iranu-9244773.html",
+      "title": "Ropa mocno drożeje po doniesieniach z USA dot. Iranu",
+      "content_html": "Ceny ropy na świecie mocno rosną w czwartek w reakcji na doniesienia o możliwych ponownych atakach militarnych USA na Iran, co zwiększa napięcie geopolityczne - podają maklerzy.",
+      "date_published": "2026-12-31T07:40:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
       "id": "https://www.bankier.pl/wiadomosc/kryzys-w-gucci-szef-kering-o-klientach-krowy-do-dojenia-9244535.html",
       "url": "https://www.bankier.pl/wiadomosc/kryzys-w-gucci-szef-kering-o-klientach-krowy-do-dojenia-9244535.html",
       "title": "Kryzys w Gucci. Szef Kering o klientach: „krowy do dojenia”",
       "content_html": "W biznesie dóbr luksusowych marża budowana jest na emocjach, prestiżu i zaufaniu. Najnowszy wyciek nagrań ze spotkania pracowniczego Gucci we Włoszech pokazuje jednak, co dzieje się w momencie, gdy kulisy myślenia zarządu stają się publiczne – i jak łatwo podważyć fundamenty marki odpowiadającej za ponad 40% sprzedaży całej grupy Kering.",
       "date_published": "2026-12-31T07:27:00+01:00",
+      "source": "Bankier.pl"
+    },
+    {
+      "id": "https://www.bankier.pl/wiadomosc/od-memow-tuska-do-list-wyborczych-marek-woch-idzie-do-sejmu-zlikwidowac-nfz-i-zus-9244772.html",
+      "url": "https://www.bankier.pl/wiadomosc/od-memow-tuska-do-list-wyborczych-marek-woch-idzie-do-sejmu-zlikwidowac-nfz-i-zus-9244772.html",
+      "title": "Od memów Tuska do list wyborczych. Marek Woch idzie do Sejmu zlikwidować NFZ i ZUS",
+      "content_html": "Likwidacja NFZ, dobrowolny ZUS i dziedziczenie składek, wybory na marszałków, starostów i sędziów - postuluje Marek Woch, lider Bezpartyjnych Samorządowców. W sprawie paktu senackiego polityk prowadził rozmowy z Jarosławem Kaczyńskim i Grzegorzem Braunem, ale do Sejmu chce wystawić własne listy.",
+      "date_published": "2026-12-31T07:00:00+01:00",
       "source": "Bankier.pl"
     },
     {
@@ -61,44 +77,12 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/w-chinach-indeks-pmi-w-uslugach-w-xii-500-pkt-konsensus-497-pkt",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/w-chinach-indeks-pmi-w-uslugach-w-xii-500-pkt-konsensus-497-pkt",
-      "title": "W Chinach indeks PMI w usługach w XII: 50,0 pkt. Konsensus: 49,7 pkt.",
-      "content_html": "Indeks PMI, określający koniunkturę w sektorze usług Chin w grudniu wyniósł 50,0 pkt. wobec 49,7 pkt. w poprzednim miesiącu - podano w wyliczeniach biura statystycznego i Federacji Logistyki i Zakupów. Analitycy spodziewali się wskaźnika PMI na poziomie 49,7 pkt.\n\nComposite wyniósł 50,4 pkt. wobec 50,0 pkt. miesiąc wcześniej.\n\nWartość wskaźnika PMI powyżej 50 punktów oznacza ożywienie w sektorze. (PAP Biznes)",
-      "date_published": "2026-12-31T06:50:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/indeks-pmi-w-chinach-w-przemysle-w-xii-495-pkt-konsensus-495-pkt",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/indeks-pmi-w-chinach-w-przemysle-w-xii-495-pkt-konsensus-495-pkt",
-      "title": "Indeks PMI w Chinach w przemyśle w XII: 49,5 pkt. Konsensus: 49,5 pkt.",
-      "content_html": "Indeks PMI, określający koniunkturę w sektorze przemysłowym Chin, w grudniu wyniósł 49,5 pkt. wobec 49,4 pkt. miesiąc wcześniej - podano w wyliczeniach biura statystycznego i Federacji Logistyki. Analitycy szacowali PMI na 49,5 pkt.\n\nWartość wskaźnika PMI powyżej 50 punktów oznacza ożywienie w sektorze, a poniżej - kurczenie się branży. (PAP Biznes)",
-      "date_published": "2026-12-31T06:49:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/1450-weglarek-wegla-mniej-wiatr-przyniosl-polsce-milionowe-oszczednosci-9244762.html",
       "url": "https://www.bankier.pl/wiadomosc/1450-weglarek-wegla-mniej-wiatr-przyniosl-polsce-milionowe-oszczednosci-9244762.html",
       "title": "1450 węglarek węgla mniej. Wiatr przyniósł Polsce milionowe oszczędności",
       "content_html": "Dzięki wysokiej generacji energii z farm wiatrowych we wtorek nie spalono w Polsce węgla kamiennego za 26,5 mln zł - oszacował w środę prezes Polskich Sieci Elektroenergetycznych Grzegorz Onichimowski.",
       "date_published": "2026-12-31T06:45:00+01:00",
       "source": "Bankier.pl"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1337",
-      "url": "https://biznes.pap.pl/wiadomosci/rynki/rentownosci-obligacji-wybranych-panstw-tabela-1337",
-      "title": "Rentowności obligacji wybranych państw (tabela)",
-      "content_html": "Poniżej zestawienie rentowności obligacji wybranych państw. W tabeli kolejno rentowność aktualna, rentowność dzień wcześniej, pięć dni wcześniej, miesiąc wcześniej, trzy miesiące wcześniej i dwanaście miesięcy wcześniej (w proc.)\n\nRentowności dla typowych obligacji, podane za agencją Bloomberg.(PAP Biznes)",
-      "date_published": "2026-12-31T06:42:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1985",
-      "url": "https://biznes.pap.pl/wiadomosci/rynki/notowania-metali-bazowych-wegla-i-paliw-tabela-1985",
-      "title": "Notowania metali bazowych, węgla i paliw (tabela)",
-      "content_html": "Notowania metali bazowych na London Metal Exchange, uprawnień EUA do emisji CO2, ceny węgla energetycznego ARA na przyszły rok oraz ceny paliw.",
-      "date_published": "2026-12-31T06:41:00+01:00",
-      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/kuba-na-celowniku-usa-sojusznicy-trumpa-deklaruja-solidarnosc-z-waszyngtonem-9244760.html",
@@ -115,22 +99,6 @@
       "content_html": "Inżynierowie SpaceX Elona Muska przez ponad rok potajemnie wykorzystywali konkurencyjny model AI, Claude'a firmy Anthropic, do rozwoju własnego modelu, Groka - poinformował w środę „New York Times”. Anthropic wprowadził ograniczenia dostępu dla pracowników firmy Muska.",
       "date_published": "2026-12-31T06:40:00+01:00",
       "source": "Bankier.pl"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/rynki/najwazniejsze-indeksy-gieldowe-w-azji-874",
-      "url": "https://biznes.pap.pl/wiadomosci/rynki/najwazniejsze-indeksy-gieldowe-w-azji-874",
-      "title": "Najważniejsze indeksy giełdowe w Azji",
-      "content_html": "Poniżej aktualne indeksy wybranych giełd w Azji:\n\nIndeks Nikkei 225 zamyka się o 7.30 czasu polskiego, KOSPI o 7.05, Shanghai Composite Index o 8.00, Hang Seng o 09.00, a Sensex o 11.45.",
-      "date_published": "2026-12-31T06:40:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1768",
-      "url": "https://biznes.pap.pl/wiadomosci/rynki/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela-1768",
-      "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
-      "content_html": "Poniżej zamknięcia i zmiany indeksów w USA, Kanadzie, Meksyku, Brazylii i Kolumbii:",
-      "date_published": "2026-12-31T06:38:00+01:00",
-      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/rzad-milczy-o-euro-rosati-ostrzega-przed-straceniem-kolejnych-lat-9244768.html",
@@ -157,14 +125,6 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/przemysl/trump-podpisal-ustawe-zakazujaca-sprzedazy-chinskich-samochodow",
-      "url": "https://biznes.pap.pl/wiadomosci/przemysl/trump-podpisal-ustawe-zakazujaca-sprzedazy-chinskich-samochodow",
-      "title": "Trump podpisał ustawę zakazującą sprzedaży chińskich samochodów",
-      "content_html": "Prezydent USA Donald Trump podpisał ustawę zakazującą sprzedaży, importu i produkcji chińskich samochodów w USA co najmniej do 2042 roku - poinformowała w środę agencja Reutera, powołując się na przedstawiciela Białego Domu.\n\nAgencja podała, że przepisy pozwolą ministerstwu handlu przedłużać zakaz bezterminowo i mogą w praktyce zamknąć chińskim pojazdom dostęp do rynku USA.\n\nWedług przedstawiciela Białego, Domu Trump podpisał ustawę w środę. Wcześniej prezydent nie wypowiadał się w tej sprawie konsekwentnie. Z jednej strony twierdził, że nieprawdą jest, że jest gotowy na dopuszczenie chińskich aut na amerykański rynek, a z drugiej wyrażał gotowość, by je dopuścić pod warunkiem budowy przez chińskich producentów fabryk w USA.\n\nReuters ocenił podpisanie tej ustawy jako jedno z najważniejszych posunięć Waszyngtonu w sektorze motoryzacyjnym od wielu lat.\n\nUstawodawcy argumentują, że chińscy producenci samochodów mogliby zdobyć znaczący udział w amerykańskim rynku, wymuszając zamykanie fabryk i zagrażając bezpieczeństwu narodowemu USA, ponieważ ich auta zbierają dane od amerykańskich kierowców.\n\nW USA chińskie auta praktycznie nie były dotąd obecne, m.in. ze względu na zaporowe, 100-procentowe cła wprowadzone jeszcze przez administrację prezydenta Joe Bidena.\n\nKrytycy twierdzą, że ustawa zablokuje dostęp do tanich, wysokiej jakości pojazdów elektrycznych w czasie, gdy amerykańskie firmy rezygnują z modeli elektrycznych. Przepisy wywołały ostry sprzeciw Chin, które uważają eksport samochodów za kluczowy filar wzrostu gospodarczego.",
-      "date_published": "2026-12-31T06:25:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/odkrycie-badaczy-ai-zagraza-zabezpieczeniom-sieci-kluczowe-algorytmy-do-pilnej-wymiany-9244765.html",
       "url": "https://www.bankier.pl/wiadomosc/odkrycie-badaczy-ai-zagraza-zabezpieczeniom-sieci-kluczowe-algorytmy-do-pilnej-wymiany-9244765.html",
       "title": "Odkrycie badaczy AI zagraża zabezpieczeniom sieci. Kluczowe algorytmy do pilnej wymiany",
@@ -181,12 +141,12 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/grupa-azoty-przedluzyla-kontrakty-gazowe-z-orlenem-do-2030-r",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/grupa-azoty-przedluzyla-kontrakty-gazowe-z-orlenem-do-2030-r",
-      "title": "Grupa Azoty przedłużyła kontrakty gazowe z Orlenem do 2030 r.",
-      "content_html": "Grupa Azoty i jej spółki zależne przedłużyły umowy z Orlenem na dostawy gazu ziemnego do końca 2030 r. Łączna szacowana wartość kontraktów w całym okresie ich obowiązywania wynosi około 25 mld zł netto - podała Grupa Azoty w komunikacie.\n\nUmowy uwzględniają warunki handlowe do końca 2030 r. i zabezpieczą co najmniej 90 proc. zapotrzebowania spółek.\n\nŁączna szacowana wartość kontraktów indywidualnych dla całej grupy kapitałowej wynosi około 25 mld zł netto w okresie ich obowiązywania, czyli od 1 października 2023 r. do 31 grudnia 2030 r.\n\n\"Przedłużenie kontraktów z Orlenem zapewnia długoterminową stabilność dostaw kluczowego dla nas surowca. Zawarta umowa rozpoczyna normalizację naszej współpracy, która ma charakter strategiczny dla obu spółek. To kolejny ważny krok w procesie odbudowy Grupy Azoty, jej konkurencyjności i pozycji na europejskim rynku nawozów\" - powiedział, cytowany w komunikacie prasowym, prezes Grupy Azoty Marcin Celejewski.\n\nUmowa ramowa zawarta została 13 kwietnia 2016 r. na czas nieoznaczony i reguluje jednakowy dla odbiorców tryb zawierania i wypowiadania kontraktów indywidualnych, w tym opis procesów związanych z realizacją umowy. Zawarty aneks do umowy m.in. dostosowuje ją do zmieniających się regulacji prawnych.\n\nJak podano, ostateczny wpływ uzgodnionych warunków handlowych na koszty zakupu gazu będzie zależał od sytuacji rynkowej oraz rzeczywistych wolumenów zakupów.\n\n\"Ustalone warunki handlowe zwiększają naszą elastyczność zakupową i możliwości poprawy ekonomiki zakupu gazu. Biorąc pod uwagę skalę jego zużycia i znaczenie dla naszej działalności produkcyjnej, przedłużenie kontraktów na zmienionych zasadach było jednym z kluczowych procesów w obszarze zakupów, wymagającym dużego zaangażowania po stronie grupy. Efektywne zarządzanie zakupami w skali całej grupy jest jednym z fundamentów odbudowy naszej konkurencyjności i dalszego rozwoju\" – dodała wiceprezes Grupy Azoty Małgorzata Królak. (PAP Biznes)",
-      "date_published": "2026-12-31T06:08:00+01:00",
-      "source": "PAP Biznes"
+      "id": "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html",
+      "url": "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html",
+      "title": "TYLKO U NAS 12 najważniejszych wydarzeń w świecie pieniądza w 2026 roku To mógł być przełomowy rok w świecie finansów. Jeszcze 12 miesięcy temu system petrodolara balansował na krawędzi upadku. Ważyły się też losy długu suwerennego największych państw Zachodu. Systemowy upadek raz jeszcze udało się odwlec.",
+      "content_html": "",
+      "date_published": "2026-12-31T06:10:00+01:00",
+      "source": "Bankier.pl"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/niemiecka-policja-w-polsce-ukrainska-prowokacja-falszywe-zdjecia-7-tematow-dezinformacji-w-2026-r-9244568.html",
@@ -205,30 +165,6 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://www.bankier.pl/wiadomosc/przejeto-55-tys-petard-z-polski-szwedzkie-sluzby-ostrzegaja-przed-surowymi-karami-9244766.html",
-      "url": "https://www.bankier.pl/wiadomosc/przejeto-55-tys-petard-z-polski-szwedzkie-sluzby-ostrzegaja-przed-surowymi-karami-9244766.html",
-      "title": "Przejęto 55 tys. petard z Polski. Szwedzkie służby ostrzegają przed surowymi karami",
-      "content_html": "Szwedzki Urząd Celny w mijającym roku zarekwirował rekordową ilość fajerwerków o dużej mocy, które są w Szwecji zabronione. Tego rodzaju materiały pirotechniczne są zamawiane głównie w Polsce, gdzie są legalne.",
-      "date_published": "2026-12-31T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/wegry-wskazuja-mozliwy-termin-przyjecia-euro-deklaracja-ministra-9244761.html",
-      "url": "https://www.bankier.pl/wiadomosc/wegry-wskazuja-mozliwy-termin-przyjecia-euro-deklaracja-ministra-9244761.html",
-      "title": "Węgry wskazują możliwy termin przyjęcia euro. Deklaracja ministra",
-      "content_html": "Minister finansów Węgier Andras Karman stwierdził w opublikowanym w środę wywiadzie dla tygodnika „HVG”, że euro mogłoby stać się oficjalnym środkiem płatniczym na Węgrzech już w 2032 roku.",
-      "date_published": "2026-12-31T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html",
-      "url": "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html",
-      "title": "TYLKO U NAS 12 najważniejszych wydarzeń w świecie pieniądza w 2026 roku To mógł być przełomowy rok w świecie finansów. Jeszcze 12 miesięcy temu system petrodolara balansował na krawędzi upadku. Ważyły się też losy długu suwerennego największych państw Zachodu. Systemowy upadek raz jeszcze udało się odwlec.",
-      "content_html": "",
-      "date_published": "2026-12-31T06:00:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/na-wall-street-spadki-trzeci-dzien-z-rzedu-w-centrum-uwagi-sektor-big-tech-9244755.html",
       "url": "https://www.bankier.pl/wiadomosc/na-wall-street-spadki-trzeci-dzien-z-rzedu-w-centrum-uwagi-sektor-big-tech-9244755.html",
       "title": "Na Wall Street spadki trzeci dzień z rzędu, w centrum uwagi sektor big tech W środę akcje na amerykańskich giełdach spadły trzeci dzień z rzędu, głównie za sprawą akcji kluczowych spółek technologicznych. W centrum uwagi była publikacja protokołu z grudniowego posiedzenia Rezerwy Federalnej.",
@@ -237,44 +173,12 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-gieldy-w-usa-w-dol-trzeci-dzien-w-centrum-uwagi-sektor-big-tech",
-      "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-gieldy-w-usa-w-dol-trzeci-dzien-w-centrum-uwagi-sektor-big-tech",
-      "title": "DZIEŃ NA RYNKACH: Giełdy w USA w dół trzeci dzień, w centrum uwagi sektor big tech",
-      "content_html": "W środę akcje na amerykańskich giełdach spadły trzeci dzień z rzędu, głównie za sprawą akcji kluczowych spółek technologicznych. W centrum uwagi była publikacja protokołu z grudniowego posiedzenia Rezerwy Federalnej.\n\nDow Jones Industrial na zamknięciu spadł o 0,98 proc. i wyniósł 49.962,51 pkt.\n\nS&P 500 na koniec dnia stracił 0,84 proc. i wyniósł 7.331,44 pkt.\n\nNasdaq Composite zniżkował o 0,83 proc. do 24.729,82 pkt.\n\nIndeks Russell 2000 spada o 1,53 proc. i wynosi 2.645,18 pkt.\n\nVIX zyskuje 8,17 proc. i wynosi 16,82 pkt.\n\nW czwartek sesja na amerykańskich giełdach będzie skrócona, a w piątek Wall Street będzie nieczynne z okazji Nowego Roku.\n\nAkcje SpaceX spadły w środę o 3 proc. po tym, jak „The New York Times” poinformował, że pracownicy firmy, a także Tesli, zostali odcięci od dostępu do Anthropic po odkryciu, że inżynierowie SpaceX potajemnie używali tych modeli do trenowania chatbota Grok.\n\nInni również ponieśli straty. Nvidia, ulubieniec inwestorów liczących na hossę związaną ze sztuczną inteligencją, spadła o prawie 2 proc., podobnie jak platforma Meta Platforms należąca do „Wspaniałej Siódemki”. Alphabet i Apple spadły po ponad 1 proc. Micron Technology i Qualcomm straciły po około 1 proc.\n\nJasnym punktem okazały się akcje spółek z branży cyberbezpieczeństwa. CrowdStrike, Palo Alto i Fortinet zanotowały wzrosty notowań odpowiednio o prawie 6, prawie 5 i ponad 5 proc.\n\nNiemal wszyscy członkowie FOMC oceniają dalsze podwyżki stóp proc. w USA za właściwe – wynika z protokołu z ostatniego posiedzenia Fedu. Z minutes wynika też, że kilkoro członków Fedu uważa podwyżkę stóp większą niż 25 pb. za zasadną, jeśli dane inflacyjne okażą się niekorzystne.\n\n\"Jeśli chodzi o perspektywy polityki pieniężnej po obecnym posiedzeniu, niemal wszyscy uczestnicy uznali, że w ramach ich scenariuszy bazowych prawdopodobnie zasadne będą dalsze podwyżki przedziału docelowego stopy funduszy federalnych. Niektórzy uczestnicy posiedzenia wskazali, że podnieśli swoje oceny właściwej ścieżki dla stóp proc. w porównaniu z danymi przedstawionymi we wrześniowych prognozach, co wynika z silniejszej aktywności gospodarczej, szerszej i bardziej utrwalonej presji inflacyjnej oraz ryzyka dla wzrostu inflacji\" - napisano w protokole z posiedzenia Rezerwy Federalnej USA 8-9 grudnia.\n\nZ dokumentu wynika, iż kilku uczestników posiedzenia oceniło, że jeśli inflacja nie zacznie w przekonujący sposób zbliżać się do poziomu 2 proc., zasadne może okazać się podniesienie przedziału docelowego o więcej niż 25 pb.\n\n\"Uczestnicy posiedzenia zwrócili uwagę na znaczną niepewność co do tego, w jakim stopniu niższe ceny energii lub wyhamowanie inwestycji związanych z budową centrów danych mogą przyczynić się do ograniczenia inflacji. Wskazano również na ryzyka dla wzrostu PKB, wynikające z rewizji perspektyw sektora IT, zmienności na rynkach finansowych lub wydarzeń geopolitycznych\" - napisano.\n\n\"Kilku uczestników posiedzenia zauważyło, że utrzymanie polityki pieniężnej na poziomie wystarczająco restrykcyjnym, aby w odpowiednim czasie osiągnąć cel inflacyjny na poziomie 2 proc., może wiązać się z pewnym osłabieniem warunków na rynku pracy. Wielu uczestników posiedzenia podkreśliło ponadto, że incydenty związane z cyberbezpieczeństwem mogłyby nasilić inne zagrożenia, zwracając jednocześnie uwagę na znaczenie gotowości operacyjnej oraz wzmożonego monitorowania danych dotyczących systemów płatniczych. (...) Kilku uczestników posiedzenia wskazało, że rozważało zasadność podniesienia stóp proc. o 50 pb., jednak ostatecznie uznali, że na tym posiedzeniu właściwym krokiem będzie podwyżka o 25 pb.\" - dodano.\n\nW minutes napisano, że według członków FOMC w ostatnim czasie brakuje postępów w walce z inflacją.\n\nNa rynku obecnie wycenia się na niemal 90 proc. prawdopodobieństwo tego, że Fed podwyższy koszt pieniądza o 25 pb. w przyszłym miesiącu, następnie ponownie w kwietniu i być może jeszcze raz w połowie 2027 r.\n\n\"Szerokie poparcie dla dalszych podwyżek stóp mogłoby wesprzeć dolar",
-      "date_published": "2026-12-30T22:19:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-sroda-30-grudnia-2100",
-      "url": "https://biznes.pap.pl/wiadomosci/ekonomia-biznes-i-finanse/skrot-wiadomosci-sroda-30-grudnia-2100",
-      "title": "Skrót wiadomości - środa, 30 grudnia, 21.00",
-      "content_html": "Przegląd najważniejszych wiadomości gospodarczych, krajowych i ze świata.\n\nPrawie wszyscy członkowie Fedu uznali dalsze podwyżki stóp za właściwe – wynika z protokołu z ostatniego posiedzenia Fedu. Z minutes wynika też, że kilkoro członków Fedu uważa podwyżkę stóp większą niż 25 pb. za zasadną, jeśli dane inflacyjne okażą się niekorzystne.\n\nPrezydent Karol Nawrocki powołał z dniem 2 stycznia 2027 r. Jarosława Kujawskiego na członka Rady Polityki Pieniężnej - poinformował w środę rzecznik prezydenta Rafał Leśkiewicz.\n\nDeficyt na rachunku bieżącym po III kw. 2026 r. wyniósł 7.011 mln euro wobec deficytu 4.400 mln euro kwartał wcześniej, po korekcie z -6.225 mln euro - podał Narodowy Bank Polski. Deficyt w obrotach towarowych wyniósł po III kw. 6.600 mln euro wobec deficytu 4.616 mln euro w poprzednim kwartale po korekcie z 4.628 mln euro.\n\nZadłużenie zagraniczne brutto Polski spadło w III kw. 2026 r. do 519.418 mln euro z 520.896 mln euro w II kw. 2026 r., po korekcie - podał Narodowy Bank Polski.\n\nW III kwartale 2026 r. przychody z tytułu przekazu zarobków emigrantów wyniosły 2,4 mld zł - NBP.\n\nW III kw. 2026 r. wartość eksportu sprzętu komputerowego przeznaczonego do zadań sztucznej inteligencji (AI) zwiększyła się ponad dwukrotnie rdr powodując, że stał się on najważniejszą pozycją w eksporcie, wyprzedzając pod względem wartości części samochodowe - podał Narodowy Bank Polski.\n\nDostawy elektroniki oraz urządzeń AGD przyczyniły się w III kw. do wyraźnego zwiększenia importu z Chin i udział tego kraju w imporcie do Polski wzrósł do rekordowego poziomu 17,4 proc. - podał Narodowy Bank Polski. Po raz pierwszy import spoza Unii Europejskiej był wyższy niż z UE.\n\nMediana dochodów w Polsce, wyrażona według parytetu siły nabywczej, osiągnęła 88 proc. średniej unijnej, wobec 83 proc. rok wcześniej - wynika z badania EU-SILC 2025 GUS. Realna mediana dochodów wzrosła w Polsce o 13 proc., wobec 4,4 proc. w UE.\n\nPonad połowa wartości polskiego PKB w 2025 r. została wytworzona w pięciu regionach: warszawskim stołecznym, śląskim, wielkopolskim, małopolskim i dolnośląskim - podał Główny Urząd Statystyczny.\n\nWskaźnik Rynku Pracy (WRP), informujący z wyprzedzeniem o przyszłych zmianach bezrobocia rejestrowanego, spadł w Polsce w grudniu 2026 r. o 0,4 pkt wobec listopada i znajduje się na poziomie zbliżonym do notowanego przed rokiem - podało Biuro Inwestycji i Cykli Ekonomicznych (BIEC).\n\nIndeks aktywności sektora wytwórczego (PMI) w rejonie Chicago spadł w grudniu do 53,9 pkt. z 57,4 pkt. w poprzednim miesiącu - podał MNI, dostawca danych.\n\nMinisterstwo Finansów szacuje, że koszt częściowego przedłużenia pakietu „Ceny Paliwa Niżej\" do 31 stycznia 2027 r. wyniesie ponad 1,2 mld zł - poinformowało PAP Biznes biuro prasowe resortu finansów.\n\nBank Gospodarstwa Krajowego planuje przeprowadzić w I kw. 2027 r. sześć przetargów sprzedaży obligacji na rzecz Funduszu Przeciwdziałania COVID-19, w dniach: 8 i 22 stycznia, 11 i 25 lutego oraz 11 i 24 marca - podał bank w komunikacie.\n\nMinister Finansów i Gospodarki wyemitował obligacje skarbowe o łącznej wartości nominalnej 7.422 mln zł przeznaczone na podwyższenie kapitału zakładowego Centralnego Portu Komunikacyjnego - podał resort finansów w komunikacie. Wyemitowane obligacje zostały przekazane 30 grudnia 2026 roku.\n\nMinister Finansów i Gospodarki wyemitował obligacje skarbowe o łącznej wartości nominalnej 100 mln złotych przeznaczone na podwyższenie kapitału zakładowego Agencji Rozwoju Przemysłu - podał resort finansów w komunikacie. Wyemitowane obligacje zostały przekazane 30 grudnia 2026 roku.\n\nPZU planuje z początkiem 2027 roku formalne połączenie dwóch swoich spółek ubezpieczeniowych, w wyniku którego marka Link 4 stanie się częścią PZU. Rok 2028 będzie okresem pełnej integracji technologicznej i operacyjnej, ale pierwsze efekty fuzji pojawią się już w 2027 roku - poinformowała PAP Biznes członek zarządu PZU SA Elżbieta Häuser-Schöneich.\n\nOrlen sfinalizował transakcję nabycia wszystkich pozostałyc",
-      "date_published": "2026-12-30T21:00:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/prawie-wszyscy-czlonkowie-fedu-uznali-dalsze-podwyzki-stop-za-wlasciwe",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/prawie-wszyscy-czlonkowie-fedu-uznali-dalsze-podwyzki-stop-za-wlasciwe",
-      "title": "Prawie wszyscy członkowie Fedu uznali dalsze podwyżki stóp za właściwe - minutes Fed (opis)",
-      "content_html": "Niemal wszyscy członkowie FOMC oceniają dalsze podwyżki stóp proc. w USA za właściwe – wynika z protokołu z ostatniego posiedzenia Fedu. Z minutes wynika też, że kilkoro członków Fedu uważa podwyżkę stóp większą niż 25 pb. za zasadną, jeśli dane inflacyjne okażą się niekorzystne.\n\n\"Jeśli chodzi o perspektywy polityki pieniężnej po obecnym posiedzeniu, niemal wszyscy uczestnicy uznali, że w ramach ich scenariuszy bazowych prawdopodobnie zasadne będą dalsze podwyżki przedziału docelowego stopy funduszy federalnych. Niektórzy uczestnicy posiedzenia wskazali, że podnieśli swoje oceny właściwej ścieżki dla stóp proc. w porównaniu z danymi przedstawionymi we wrześniowych prognozach, co wynika z silniejszej aktywności gospodarczej, szerszej i bardziej utrwalonej presji inflacyjnej oraz ryzyka dla wzrostu inflacji\" - napisano w protokole z posiedzenia Rezerwy Federalnej USA 8-9 grudnia.\n\nZ dokumentu wynika, iż kilku uczestników posiedzenia oceniło, że jeśli inflacja nie zacznie w przekonujący sposób zbliżać się do poziomu 2 proc., zasadne może okazać się podniesienie przedziału docelowego o więcej niż 25 pb.\n\n\"Uczestnicy posiedzenia zwrócili uwagę na znaczną niepewność co do tego, w jakim stopniu niższe ceny energii lub wyhamowanie inwestycji związanych z budową centrów danych mogą przyczynić się do ograniczenia inflacji. Wskazano również na ryzyka dla wzrostu PKB, wynikające z rewizji perspektyw sektora IT, zmienności na rynkach finansowych lub wydarzeń geopolitycznych\" - napisano.\n\n\"Kilku uczestników posiedzenia zauważyło, że utrzymanie polityki pieniężnej na poziomie wystarczająco restrykcyjnym, aby w odpowiednim czasie osiągnąć cel inflacyjny na poziomie 2 proc., może wiązać się z pewnym osłabieniem warunków na rynku pracy. Wielu uczestników posiedzenia podkreśliło ponadto, że incydenty związane z cyberbezpieczeństwem mogłyby nasilić inne zagrożenia, zwracając jednocześnie uwagę na znaczenie gotowości operacyjnej oraz wzmożonego monitorowania danych dotyczących systemów płatniczych. (...) Kilku uczestników posiedzenia wskazało, że rozważało zasadność podniesienia stóp proc. o 50 pb., jednak ostatecznie uznali, że na tym posiedzeniu właściwym krokiem będzie podwyżka o 25 pb.\" - dodano.\n\nW minutes napisano, że według członków FOMC w ostatnim czasie brakuje postępów w walce z inflacją.\n\n\"Większość uczestników posiedzenia oceniła, że postępy w obniżaniu inflacji do celu na poziomie 2 proc., uległy zahamowaniu. Wielu uczestników posiedzenia zauważyło, że presja cenowa utrzymuje się, a niektórzy wskazali, że w ostatnim czasie stała się ona bardziej powszechna w różnych sektorach gospodarki. Wielu uczestników posiedzenia odnotowało, że warunki finansowe uległy pewnemu zaostrzeniu od czasu poprzedniego posiedzenia FOMC, jednak, biorąc wszystko pod uwagę, nie ograniczają one zagregowanego popytu. Prawie wszyscy uczestnicy posiedzenia uznali, że w świetle najbardziej prawdopodobnych scenariuszy rozwoju sytuacji konieczne jest zaostrzenie polityki pieniężnej\" - wynika z minutes.\n\n\"Niektórzy z nich ocenili również, że podniesienie stóp proc. jest działaniem rozważnym, zważywszy na ryzyko, iż szeroka presja inflacyjna może okazać się bardziej trwała, niż przewidywano. Kilku uczestników posiedzenia podkreśliło, że restrykcyjna polityka pieniężna pomoże ograniczyć presję popytową oraz zmniejszy ryzyko, że popyt przewyższy podaż, co mogłoby przyczynić się do nasilenia inflacji. Część uczestników posiedzenia stwierdziła, że wyższe stopy proc. pomogą ograniczyć ryzyko utrwalenia się podwyższonej inflacji, a tym samym zmniejszą niebezpieczeństwo odkotwiczenia długoterminowych oczekiwań inflacyjnych. Niektórzy uczestnicy posiedzenia zwrócili również uwagę, że zaostrzenie polityki może pomóc ograniczyć ryzyko, iż wzrosty cen wywołane szokami podażowymi staną się bardziej trwałe lub rozprzestrzenią się na inne obszary gospodarki, napędzając ogólną inflację\" - dodano.\n\nZ protokołu wynika, że większość członków Fedu uznała ryzyka dla perspektyw inflacji ",
-      "date_published": "2026-12-30T20:43:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/diagnostyka-pozyskala-513-mln-zl-dofinansowania-na-proj-platformy-danych-medycznych-i-ai-9244724.html",
       "url": "https://www.bankier.pl/wiadomosc/diagnostyka-pozyskala-513-mln-zl-dofinansowania-na-proj-platformy-danych-medycznych-i-ai-9244724.html",
       "title": "Diagnostyka pozyskała 51,3 mln zł dofinansowania na proj. platformy danych medycznych i AI Diagnostyka zawarła z Polską Agencją Rozwoju Przedsiębiorczości umowę o dofinansowanie dla projektu pn. \"Utworzenie suwerennej platformy wielkoskalowych i wielomodalnych danych medycznych oraz AI dla usług w ochronie zdrowia i life science\" - podała spółka w komunikacie. Całkowita kwota dofinansowania dla projektu wynosi 51,3 mln zł.",
       "content_html": "",
       "date_published": "2026-12-30T19:05:00+01:00",
       "source": "Bankier.pl"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/diagnostyka-pozyskala-513-mln-zl-dofinansowania-na-proj-platformy-danych",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/diagnostyka-pozyskala-513-mln-zl-dofinansowania-na-proj-platformy-danych",
-      "title": "Diagnostyka pozyskała 51,3 mln zł dofinansowania na proj. platformy danych medycznych i AI",
-      "content_html": "Diagnostyka zawarła z Polską Agencją Rozwoju Przedsiębiorczości umowę o dofinansowanie dla projektu pn. \"Utworzenie suwerennej platformy wielkoskalowych i wielomodalnych danych medycznych oraz AI dla usług w ochronie zdrowia i life science\" - podała spółka w komunikacie. Całkowita kwota dofinansowania dla projektu wynosi 51,3 mln zł.\n\nProjekt jest wybrany do dofinansowania w programie Fundusze Europejskie dla Nowoczesnej Gospodarki (FENG).\n\nZgodnie z wcześniej przekazanymi informacjami całkowita wartość projektu wynosi 102,9 mln zł, a kwota wydatków kwalifikowalnych 102,5 mln zł. (PAP Biznes)",
-      "date_published": "2026-12-30T19:02:00+01:00",
-      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/jurasz-fundacja-rodzinna-zwiekszyla-udzial-w-mangata-holding-powyzej-5-proc-9244721.html",
@@ -341,36 +245,12 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/orlen-sfinalizowal-nabycie-akcji-grupy-azoty-polyolefins-opis",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/orlen-sfinalizowal-nabycie-akcji-grupy-azoty-polyolefins-opis",
-      "title": "Orlen sfinalizował nabycie akcji Grupy Azoty Polyolefins (opis)",
-      "content_html": "Orlen sfinalizował transakcję nabycia wszystkich pozostałych akcji spółki Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki. Zaangażowanie Orlenu w uregulowanie zobowiązań wynosi ok. 1,35 mld zł - podał Orlen w komunikacie.\n\nW efekcie transakcji Orlen zwiększył swój udział w Grupie Azoty Polyolefins z 17,3 proc. do 100 proc.\n\nOrlen podał, że zaangażowanie w uregulowanie zobowiązań wynikających z postępowania o zawarciu częściowego układu oraz porozumień pozaukładowych Grupy Azoty Polyolefins wynosi około 1,35 mld zł.\n\nJak wskazano oznacza to, że Orlen przejął Grupę Azoty Polyolefins bez zadłużenia wobec zewnętrznych wierzycieli. Sama transakcja zakupu akcji GAP wyniosła symboliczne 4 zł. Jej warunki przewidują również możliwość dodatkowych płatności w formule earn-out na rzecz kluczowych wierzycieli. Zostaną one jednak wypłacone dopiero po uprzednim odzyskaniu przez Orlen środków zaangażowanych w GAP.\n\n\"Otwieramy nowy rozdział w rozwoju naszej petrochemii i zwiększamy możliwości polskiego przemysłu. Budujemy Grupę ORLEN, która będzie skutecznie konkurować ze światowymi liderami rynku petrochemicznego. W trakcie prac nad transakcją zidentyfikowaliśmy szereg wyzwań i obciążeń związanych ze sposobem powstawania tej inwestycji, wiemy jak im podołać\" - powiedział cytowany w komunikacie prasowym Ireneusz Fąfara, prezes Orlenu.\n\n\"Priorytetem na dzisiaj jest rozwój produkcji w Policach oraz utrzymanie miejsc pracy związanych z tym zakładem\" – dodał.\n\nPrzejęcie instalacji poliolefin w Policach pozwala koncernowi zwiększyć zdolności produkcyjne polipropylenu o ok. 440 tys. ton rocznie, co pozwoli Grupie Orlen na uzyskanie około 8,5 proc. europejskich mocy produkcyjnych tego tworzywa. Instalacja zapewnia również dostęp do nowych technologii i możliwość bardziej elastycznego zarządzania ofertą produktów. Ułatwia także optymalizację logistyki i dostaw.\n\n\"Korzyści biznesowe wiążą się również z lepszym wykorzystaniem i rozwojem infrastruktury portowej w Policach. Kluczową rolę odegra tu Morski Terminal Gazowy Grupy Azoty Polyolefins, który obsługuje dostawy propanu i etylenu drogą morską na potrzeby zakładu Polimery Police\" - napisano.\n\n\"Na sąsiednich terenach powstanie terminal ekspedycyjny, połączony z istniejącą infrastrukturą. Umożliwi on transport propanu koleją i samochodami do pozostałych terminali Orlen Paliwa w Polsce\" - dodano.\n\nWskazano, że inwestycja zwiększy możliwości przeładunkowe i logistyczne Morskiego Terminala Gazowego Grupy Azoty Polyolefins oraz pozwoli lepiej wykorzystać jego infrastrukturę. Jej realizacja może również przyczynić się do powstania nowych miejsc pracy i pobudzić lokalną gospodarkę, zwiększając zapotrzebowanie na usługi transportowe, logistyczne i serwisowe.\n\nJak podano, transakcja wpisuje się w realizację Strategii Orlen 2035 w zakresie selektywnych inwestycji w łańcuch wartości polimerów i produktów petrochemicznych.\n\nFinalizacja transakcji jest ważnym krokiem w procesie odbudowy Grupy Azoty.\n\n\"Dzięki tej transakcji robimy kolejny, ważny krok w procesie odbudowy Grupy Azoty, zamykając niezwykle trudny rozdział w historii spółki. Błędne decyzje związane z realizacją projektu Polimery Police doprowadziły do ogromnego zadłużenia i zagroziły przyszłości całej Grupy Azoty\" - powiedział cytowany Marcin Celejewski, prezes Grupy Azoty.\n\n\"Przeprowadziliśmy skuteczną restrukturyzację i pozyskaliśmy dla projektu inwestora, dysponującego potencjałem i kompetencjami do jego dalszego rozwoju. Dziś możemy skoncentrować się na odbudowie stabilności finansowej, konkurencyjności i zdolności inwestycyjnej Grupy Azoty oraz wzmacnianiu naszej pozycji na europejskim rynku nawozów i chemii\" – dodał.\n\nPrzed Grupą pozostają kolejne zadania związane z długoterminową stabilizacją finansową, poprawą rentowności i wzmacnianiem pozycji na europejskim rynku nawozów i chemii. (PAP Biznes)",
-      "date_published": "2026-12-30T16:16:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/euro-w-ebc-10597-usd-i-17223-jpy",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/euro-w-ebc-10597-usd-i-17223-jpy",
-      "title": "Euro w EBC: 1,0597 USD i 172,23 JPY",
-      "content_html": "Europejski Bank Centralny (EBC) ustalił kurs euro 1,0597 USD i 172,23 JPY - podał bank na swojej stronie internetowej.",
-      "date_published": "2026-12-30T16:08:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/orlen-sfinalizowal-nabycie-akcji-grupy-azoty-polyolefins-i-stanie-sie-jedynym-wlascicielem-spolki-9244672.html",
       "url": "https://www.bankier.pl/wiadomosc/orlen-sfinalizowal-nabycie-akcji-grupy-azoty-polyolefins-i-stanie-sie-jedynym-wlascicielem-spolki-9244672.html",
       "title": "Wielki ruch Orlenu. Koncern przeznaczy 1,35 mld zł na układ z Grupą Azoty Orlen sfinalizował transakcję nabycia wszystkich pozostałych akcji spółki Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki. Zaangażowanie Orlenu w uregulowanie zobowiązań wynosi ok. 1,35 mld zł - podał Orlen w komunikacie.",
       "content_html": "",
       "date_published": "2026-12-30T16:00:00+01:00",
       "source": "Bankier.pl"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/orlen-sfinalizowal-nabycie-akcji-grupy-azoty-polyolefins-i-stanie-sie-jedynym",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/orlen-sfinalizowal-nabycie-akcji-grupy-azoty-polyolefins-i-stanie-sie-jedynym",
-      "title": "Orlen sfinalizował nabycie akcji Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki",
-      "content_html": "Orlen sfinalizował transakcję nabycia wszystkich pozostałych akcji spółki Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki. Zaangażowanie Orlenu w uregulowanie zobowiązań wynosi ok. 1,35 mld zł - podał Orlen w komunikacie.\n\nOrlen podał, że zaangażowanie w uregulowanie zobowiązań wynikających z postępowania o zawarciu częściowego układu oraz porozumień pozaukładowych Grupy Azoty Polyolefins, wynosi około 1,35 mld zł.\n\nJak podano, transakcja wpisuje się w realizację Strategii Orlen 2035 w zakresie selektywnych inwestycji w łańcuch wartości polimerów i produktów petrochemicznych. (PAP Biznes)",
-      "date_published": "2026-12-30T15:55:00+01:00",
-      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/jsw-na-sprzedaz-za-symboliczna-zlotowke-zarzad-dementuje-nie-sa-prowadzone-zadne-rozmowy-9244679.html",
@@ -389,116 +269,12 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/energia/pse-powolaly-rade-rynku-bilansujacego-do-dialogu-z-rynkiem",
-      "url": "https://biznes.pap.pl/wiadomosci/energia/pse-powolaly-rade-rynku-bilansujacego-do-dialogu-z-rynkiem",
-      "title": "PSE powołały Radę Rynku Bilansującego do dialogu z rynkiem",
-      "content_html": "Polskie Sieci Elektroenergetyczne powołały Radę Rynku Bilansującego, stałe forum dialogu operatora systemu przesyłowego z uczestnikami rynku energii elektrycznej - poinformowały PSE. Priorytetem nowej rady na 2027 r. ma być identyfikacja barier na rynku bilansującym.\n\n\"Polskie Sieci Elektroenergetyczne powołały Radę Rynku Bilansującego, stałe forum dialogu operatora systemu przesyłowego z uczestnikami rynku energii elektrycznej. Rada będzie wspierać rozwój rynku bilansującego, w szczególności poprzez identyfikację barier ograniczających udział zasobów w tym rynku oraz wypracowywanie rekomendacji dotyczących poprawy efektywności jego funkcjonowania\" - napisał operator na swojej stronie internetowej.\n\nPodał, że pierwsze posiedzenie rady odbyło się 16 grudnia, a podczas posiedzenia uzgodniono program prac na 2027 rok.\n\n\"Pierwszym priorytetem będzie identyfikacja barier ograniczających aktywne uczestnictwo zasobów w rynku bilansującym oraz poszukiwanie rozwiązań umożliwiających zwiększenie konkurencyjności i płynności tego rynku\" - napisały PSE.\n\nPrace obejmą m.in. ocenę wymagań kwalifikacyjnych i doświadczeń uczestników rynku związanych z procesem kwalifikacji, analizę barier technicznych, organizacyjnych i ekonomicznych oraz możliwości zwiększenia udziału magazynów energii, odnawialnych źródeł energii, jednostek hybrydowych, odbiorców świadczących usługi redukcji zapotrzebowania (DSR) i mniejszych uczestników rynku.\n\n\"Ważnym obszarem prac będzie również analiza mechanizmów funkcjonowania rynku bilansującego, w tym sygnałów cenowych, oraz ich wpływu na zachowania uczestników rynku. Rada będzie także omawiać kierunki rozwoju rynku bilansującego w kontekście zmian zachodzących na krajowym i europejskim rynku energii\" - dodano.\n\nW skład Rady wchodzą przedstawiciele PSE, trzech operatorów rynku energii elektrycznej (NEMO) działających w Polsce: Towarowej Giełdy Energii, EPEX SPOT i Nord Pool, oraz organizacji branżowych reprezentujących różne grupy uczestników rynku i technologie: Towarzystwa Gospodarczego Polskie Elektrownie (TGPE), Towarzystwa Obrotu Energią (TOE), Polskiego Stowarzyszenia Magazynowania Energii (PSME), Polskiego Stowarzyszenia Energetyki Wiatrowej (PSEW), Polskiego Stowarzyszenia Energetyki Słonecznej (PSES), Stowarzyszenia Energii Odnawialnej (SEO), Forum Odbiorców Energii Elektrycznej i Gazu (FOEEiG), Polskiego Towarzystwa Przesyłu i Rozdziału Energii Elektrycznej (PTPiREE), Ogólnopolskiego Stowarzyszenia Dystrybutorów Niezależnych Energii Elektrycznej (OSDnEE).\n\n\"Rada ma charakter konsultacyjno-doradczy. Wypracowywane przez nią opinie i rekomendacje będą wspierać rozwój rynku bilansującego, ale nie będą stanowić decyzji dotyczących zasad jego funkcjonowania\" - wskazano.\n\nRynek bilansujący ma zapewniać równowagę pomiędzy wytwarzaniem a zużyciem energii elektrycznej w Krajowym Systemie Elektroenergetycznym (KSE).\n\nReforma rynku bilansującego wdrożona w czerwcu 2024 r. wprowadziła istotne zmiany w zasadach jego funkcjonowania, w tym mechanizmy wzmacniające zachęty do bilansowania handlowego.\n\n\"Dalszy rozwój rynku wymaga zarówno doskonalenia istniejących rozwiązań, jak i tworzenia warunków do szerszego udziału różnych technologii i zasobów w świadczeniu usług bilansujących\" - napisały PSE. (PAP Biznes)",
-      "date_published": "2026-12-30T15:43:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/oferta-mirbudu-za-3335-mln-euro-najkorzystniejsza-w-postepowaniu-na-budowe-infrastruktury-drogowej-w-ukrainie-9244660.html",
       "url": "https://www.bankier.pl/wiadomosc/oferta-mirbudu-za-3335-mln-euro-najkorzystniejsza-w-postepowaniu-na-budowe-infrastruktury-drogowej-w-ukrainie-9244660.html",
       "title": "Oferta Mirbudu została najkorzystniejsza. Polska firma zdobywa na Ukrainie kontrakt wart ponad 33 mln euro Oferta Mirbudu została wybrana jako najkorzystniejsza w postępowaniu Państwowej Agencji Odbudowy i Rozwoju Infrastruktury Ukrainy na budowę infrastruktury drogowej. Wartość oferty to ok. 33,35 mln euro netto - poinformowała spółka w komunikacie.",
       "content_html": "",
       "date_published": "2026-12-30T15:40:00+01:00",
       "source": "Bankier.pl"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/rainbow-tours-chce-dokapitalizowac-spolke-zalezna-white-olive-kwota-do-25-mln-euro",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/rainbow-tours-chce-dokapitalizowac-spolke-zalezna-white-olive-kwota-do-25-mln-euro",
-      "title": "Rainbow Tours chce dokapitalizować spółkę zależną White Olive kwotą do 2,5 mln euro",
-      "content_html": "Zarząd Rainbow Tours postanowił podwyższyć kapitał greckiej spółki zależnej White Olive o dodatkową kwotę w wysokości do 2,52 mln euro – podała spółka w komunikacie. Razem z kwotą zadeklarowaną 18 grudnia Rainbow przekaże spółce zależnej do 15 mln euro na potrzeby częściowego sfinansowania trzech planowanych projektów inwestycyjnych w Grecji.\n\nJak wskazano, zarząd White Olive będzie mógł dzielić środki między inwestycje według potrzeb płynnościowych i terminarza płatności w ramach wskazanej łącznej kwoty do 15 mln euro i w ramach dopuszczonych wypłat zaliczek na poczet opłacenia podwyższenia kapitału zakładowego White Olive, wypłacanych w ratach.\n\nSzczegółowe warunki operacji Rainbow Tours uzgodni z Funduszem Ekspansji Zagranicznej, zarządzanym przez PFR TFI, który ma 16,93 proc. White Olive (Rainbow Tours - 83,07 proc.). Jeśli dokapitalizowanie okaże się istotną transakcją z podmiotem powiązanym, będzie wymagało zgody rady nadzorczej.\n\nPierwszy projekt inwestycyjny dot. nabycia 100 proc. udziałów w nowo zakładanej spółce prawa greckiego, posiadającej docelowo tytuł prawny do nieruchomości hotelowej położonej na wyspie Kreta.\n\nDrugi projekt inwestycyjny dot. nabycia 100 proc. akcji spółki Emmanouil K. Kostaridakis Hotel and Tourism, właściciela czterogwiazdkowego hotelu Selini Suites w Kamisianie koło Chanii na Krecie i parku wodnego działającego jako część funkcjonalna przedmiotowego kompleksu hotelowego. Łączna cena wynosi 22,5 mln euro i obejmuje też zakup od jednego z akcjonariuszy działki, na której działa aquapark.\n\nDodano, że warunkiem przeprowadzenia transakcji jest przeprowadzenie wymaganych czynności technicznych, urzędowych i restrukturyzacyjnych przez sprzedającego.\n\nDo końca letniego sezonu 2027 r. kompleksem będzie zarządzał dotychczasowy właściciel. White Olive zamierza przejąć go po 31 października 2027 r. Po przejęciu spółka planuje rozbudowę hotelu, a także tzw. \"rebranding\". Nakłady na ten cel szacuje na 2,7 mln euro netto.\n\nTrzeci projekt inwestycyjny zakłada rozbudowę przez White Olive własnego hotelu na Rodos.\n\n\"W ramach dotychczasowych, wstępnych prac przygotowawczych zrealizowano m.in. prace obejmujące przygotowania w zakresie projektów, dokumentacji i uzyskiwania stosownych zezwoleń związanych z budową, przygotowanie działek pod dalsze prace budowlane, przygotowanie i zawarcie stosownych umów, złożenie zamówień na materiały budowlane)\" - napisano.\n\nDodano, że w ramach następnego etapu projektu planowane są właściwe prace budowlane, do realizacji przed rozpoczęciem sezonu turystycznego \"Lato 2027\".\n\nProjekty inwestycyjne 2 i 3 mają być finansowane częściowo ze źródeł zewnętrznych, a częściowo ze środków własnych greckiej spółki.\n\nSieć White Olive obejmuje obecnie pięć hoteli: dwa na Zakynthos oraz po jednym na Krecie, Rodos i Kos. (PAP Biznes)\n\nZarząd Rainbow Tours informuje, że w związku z rozpoczęciem i kontynuacją realizacji przez spółkę zależną od Emitenta, tj. White Olive niżej wskazanych trzech projektów inwestycyjnych dotyczących rozwoju segmentu prowadzonej działalności w zakresie usług turystycznych w hotelach stanowiących własność lub zarządzanych przez spółki z Grupy Kapitałowej Rainbow Tours, tj.:\n\n1. \"Projektu Inwestycyjnego # 1\" obejmującego rozpoczęcie w dniu 18.12.2026 r. procesu nabycia przez White Olive A.E. 100% akcji w nowo zakładanej spółce prawa greckiego, posiadającej docelowo tytuł prawny do nieruchomości hotelowej położonej na wyspie Kreta wraz z infrastrukturą\n\n2) \"Projektu Inwestycyjnego # 2\" obejmującego rozpoczęcie w dniu 30.12.2026 r. procesu nabycia przez White Olive A.E. 100% akcji w spółce akcyjnej prawa greckiego pod firmą EMMANOUIL K. KOSTARIDAKIS HOTEL AND TOURISM A.E., posiadającej tytuł prawny do nieruchomości hotelowej położonej na wyspie Kreta (Kamisiana/Chania), i parku wodnego działającego jako część funkcjonalna przedmiotowego kompleksu hotelowego, a także zawarcie przez White Olive z akcjonariuszami przedmiotowej spółki akcyjnej prawa greckiego warunkowej umow",
-      "date_published": "2026-12-30T15:40:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/rynki/po-otwarciu-sesji-dji-spada-o-001-proc-sp500-traci-004-proc",
-      "url": "https://biznes.pap.pl/wiadomosci/rynki/po-otwarciu-sesji-dji-spada-o-001-proc-sp500-traci-004-proc",
-      "title": "Po otwarciu sesji DJI spada o 0,01 proc., a S&P500 traci 0,04 proc.",
-      "content_html": "Po otwarciu sesji w USA Dow Jones Industrial spada o 0,01 proc. do 50.448 pkt., S&P500 traci 0,04 proc. i wynosi 7.390 pkt.\n\nNasdaq Comp. idzie w dół o 0,04 proc. do poziomu 24.927 pkt. (PAP Biznes)",
-      "date_published": "2026-12-30T15:36:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/oferta-mirbudu-za-3335-mln-euro-najkorzystniejsza-w-postepowaniu-na-budowe",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/oferta-mirbudu-za-3335-mln-euro-najkorzystniejsza-w-postepowaniu-na-budowe",
-      "title": "Oferta Mirbudu za 33,35 mln euro najkorzystniejsza w postępowaniu na budowę infrastruktury drogowej w Ukrainie",
-      "content_html": "Oferta Mirbudu została wybrana jako najkorzystniejsza w postępowaniu Państwowej Agencji Odbudowy i Rozwoju Infrastruktury Ukrainy na budowę infrastruktury drogowej. Wartość oferty to ok. 33,35 mln euro netto - poinformowała spółka w komunikacie.\n\nZamówienie publiczne dotyczy budowy wielopoziomowego węzła komunikacyjnego na skrzyżowaniu dróg M-06 Kijów-Czop, km 372+400 oraz M-19 Domanowe (w kierunku Brześcia) - Kowel - Czerniowce - Tereblecze (w kierunku Bukaresztu), obwód rówieński. (PAP Biznes)",
-      "date_published": "2026-12-30T15:34:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/bgk-planuje-przeprowadzic-w-i-kw-27-r-szesc-przetargow-sprzedazy-obligacji-na",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/bgk-planuje-przeprowadzic-w-i-kw-27-r-szesc-przetargow-sprzedazy-obligacji-na",
-      "title": "BGK planuje przeprowadzić w I kw. '27 r. sześć przetargów sprzedaży obligacji na Fundusz COVID-19",
-      "content_html": "Bank Gospodarstwa Krajowego planuje przeprowadzić w I kw. 2027 r. sześć przetargów sprzedaży obligacji na rzecz Funduszu Przeciwdziałania COVID-19, w dniach: 8 i 22 stycznia, 11 i 25 lutego oraz 11 i 24 marca - podał bank w komunikacie.\n\nPo przetargach sprzedaży obligacje mogą być oferowane w ramach sprzedaży dodatkowej po minimalnej cenie zaakceptowanych ofert.\n\n\"Dalsze informacje odnośnie do planowanych przetargów, w tym planowana wartość podaży, będą podawane przez Bank Gospodarstwa Krajowego w kolejnych komunikatach publikowanych na stronie internetowej Banku zgodnie z postanowieniami odpowiednich listów emisyjnych i w terminach tam przewidzianych\" - napisał w komunikacie BGK.\n\nBGK zaznacza, że w zależności od sytuacji rynkowej i zapotrzebowania funduszu na środki możliwe są modyfikacje przedstawionego kalendarza.\n\nW I kwartale 2027 r. możliwe są także emisje obligacji na rynkach zagranicznych.\n\nSzczegóły podaży na I kw. 2027 r. znajdują się w załączniku. (PAP Biznes)",
-      "date_published": "2026-12-30T15:00:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-futures-w-usa-rosna-minutes-fedu-w-centrum-uwagi",
-      "url": "https://biznes.pap.pl/wiadomosci/rynki/dzien-na-rynkach-futures-w-usa-rosna-minutes-fedu-w-centrum-uwagi",
-      "title": "DZIEŃ NA RYNKACH: Futures w USA rosną; minutes Fedu w centrum uwagi",
-      "content_html": "Kontrakty w USA zwyżkują, podobnie jak indeksy w Europie. Inwestorzy oczekują na publikację protokołu z ostatniego posiedzenia Fedu, a także oceniają perspektywy dla branży AI. Dolar umacnia się, a obligacje osłabiają się.\n\nKontrakty na S&P 500 zwyżkują o 0,14 proc., na Dow Jones Industrial rosną o 0,04 proc., a na Nasdaq Comp. zyskują 0,5 proc.\n\nInwestorzy czekają na opublikowanie w środę protokołu z grudniowego posiedzenia amerykańskiej Rezerwy Federalnej, który może być źródłem wskazówek co do perspektyw dla stóp procentowych w USA. Protokół zostanie opublikowany o 20.00 czasu polskiego.\n\nNa rynku obecnie wycenia się na niemal 90 proc. prawdopodobieństwo tego, że Fed podwyższy koszt pieniądza o 25 pb. w przyszłym miesiącu, następnie ponownie w kwietniu i być może jeszcze raz w połowie 2027 r.\n\n\"Szerokie poparcie dla dalszych podwyżek stóp mogłoby wesprzeć dolara i rentowności obligacji, podczas gdy oznaki podziałów lub obawy przed nadmiernym zacieśnianiem polityki mogłyby negatywnie wpłynąć na walutę\" – powiedział Ahmed Kamal, dyrektor generalny ICM MENA.\n\nPerspektywa większej kontroli regulacyjnej nad sztuczną inteligencją, w tym amerykańskie regulacje ograniczające eksport układów scalonych do Chin, rzuca cień na prognozy dla sektora AI, który w 2026 r. napędzał wzrosty cen akcji na świecie.\n\nNajnowszym wstrząsem dla sektora sztucznej inteligencji stało się wtorkowe informacje od Alphabet. Spółka podała, że w ataku hakerskim wykradziono kod źródłowy dwóch modeli AI z rodziny Gemini. Według ekspertów jest to pierwszy ujawniony przypadek kradzieży technologii sztucznej inteligencji z dużego przedsiębiorstwa z Doliny Krzemowej. W handlu przedsesyjnym akcje spółki rosną o 0,2 proc.\n\n\"Biorąc pod uwagę napływ informacji z ostatnich miesięcy, doprawdy trudno nie rozważać prawdopodobieństwa, że szykuje się poważny kryzys\" – ocenił Tony Pasquariello, globalny szef działu obsługi funduszy hedgingowych w Goldman Sachs, odnosząc się do zagrożeń cybernetycznych.\n\nZ kolei akcje firm z branży cyberbezpieczeństwa zyskują przed sesją. Notowania CrowdStrike oraz Palo Alto Networks rosną po 3,5 proc., a akcje Fortinetu zwyżkują o 3 proc.\n\nSpadki podczas ostatnich dwóch sesji osłabiły perspektywy na tzw. rajd Świętego Mikołaja, zjawisko, w ramach którego indeks S&P 500 zazwyczaj rośnie w ciągu ostatnich pięciu sesji giełdowych roku oraz dwóch pierwszych sesji roku kolejnego.\n\n\"Akcje kontynuują odbicie od minimów osiągniętych podczas niedawnej korekty, a w ciągu ostatnich dwóch tygodni dynamika tego ruchu wyraźnie wzrosła. Udział w odbiciu stał się bardziej powszechny, podczas gdy w sektorach półprzewodników i technologii widać oznaki kapitulacji. Czas pokaże, czy »Święty Mikołaj« przyniesie prezent, ale ewentualne wzrosty stanowiłyby kolejny pozytywny sygnał historyczny w kontekście nadchodzącego 2027 r.” – powiedział Adam Turnquist, główny strateg ds. różnych klas aktywów w LPL Financial.\n\nOracle rośnie o 1 proc. przed sesją. Jak podał serwis The Information, firma Oracle zawarła umowę, na mocy której może pożyczyć od Broadcomu do 15,7 mld dolarów z przeznaczeniem na zakup zaprojektowanych na zamówienie układów scalonych do centrów danych, stworzonych przez OpenAI. Według analityków może to ponownie wywołać pytania dotyczące zjawiska finansowania cyrkularnego w sektorze AI.\n\nMeta spada o 0,1 proc. przed sesją. Dyrektor ds. technologii i inżynier AI Alexandr Wang z firmy Meta przeprosił za swoje wypowiedzi podczas prywatnego spotkania dla przedsiębiorców z branży technologicznej. Stało się to po tym, jak \"New York Times” opisał incydent, w trakcie którego ten menedżer odpowiedzialny za rozwój AI użył obraźliwego określenia, by umniejszyć wartość ludzkiej inteligencji, dodając, że już niedługo ludzie zostaną całkowicie zastąpieni przez maszyny.\n\nWe wtorek Dow Jones Industrial na zamknięciu spadł o 0,05 proc. i wyniósł 50.456,00 pkt. S&P 500 na koniec dnia stracił 0,34 proc. i wyniósł 7.393,40 pkt. Nasdaq Composite zniżkował o 0,62 proc. do 24",
-      "date_published": "2026-12-30T14:32:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/w-iii-kw-udzial-chin-w-imporcie-do-polski-wzrosl-do-rekordowych-174-proc-nbp",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/w-iii-kw-udzial-chin-w-imporcie-do-polski-wzrosl-do-rekordowych-174-proc-nbp",
-      "title": "W III kw. udział Chin w imporcie do Polski wzrósł do rekordowych 17,4 proc. - NBP",
-      "content_html": "Dostawy elektroniki oraz urządzeń AGD przyczyniły się w III kw. do wyraźnego zwiększenia importu z Chin i udział tego kraju w imporcie do Polski wzrósł do rekordowego poziomu 17,4 proc. - podał Narodowy Bank Polski. Po raz pierwszy import spoza Unii Europejskiej był wyższy niż z UE.\n\nW III kwartale 2026 r. wartość importowanych do Polski towarów zwiększyła się o 16,0 proc. rdr.\n\nNajwiększe wzrosty wartości obserwowane były w imporcie paliw oraz dóbr inwestycyjnych i trwałych towarów konsumpcyjnych. Na szybki wzrost importu sprzętu komputerowego i podzespołów wpływał rosnący eksport urządzeń informatycznych. Wysoka dynamika w III kwartale 2026 r. kontynuowana była również w imporcie elektronicznych układów scalonych oraz silników lotniczych. Dostawy elektroniki oraz urządzeń gospodarstwa domowego przyczyniły się do wyraźnego zwiększenia importu z Chin. Udział tego kraju w imporcie do Polski wzrósł do rekordowego poziomu 17,4 proc.\" - napisał NBP.\n\nWedług danych banku centralnego rosnące dostawy z Chin i wysokie ceny paliw sprawiły, że po raz pierwszy import spoza Unii Europejskiej był wyższy niż z UE. Jednocześnie w III kwartale 2026 r. ujemne saldo w handlu z Chinami osiągnęło rekordowy poziom. (PAP Biznes)",
-      "date_published": "2026-12-30T14:26:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/w-iii-kw-sprzet-komputerowy-zw-z-ai-najwazniejsza-pozycja-w-polskim-eksporcie",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/w-iii-kw-sprzet-komputerowy-zw-z-ai-najwazniejsza-pozycja-w-polskim-eksporcie",
-      "title": "W III kw. sprzęt komputerowy zw. z AI najważniejszą pozycją w polskim eksporcie - NBP",
-      "content_html": "W III kw. 2026 r. wartość eksportu sprzętu komputerowego przeznaczonego do zadań sztucznej inteligencji (AI) zwiększyła się ponad dwukrotnie rdr powodując, że stał się on najważniejszą pozycją w eksporcie, wyprzedzając pod względem wartości części samochodowe - podał Narodowy Bank Polski.\n\n\"Obok paliw, które mają tylko niewielki udział w eksporcie, najwyższą dynamiką (w III kw. - PAP) charakteryzował się eksport dóbr inwestycyjnych, na co wpłynął silny wzrost eksportu sprzętu komputerowego przeznaczonego do zadań sztucznej inteligencji (AI). W omawianym okresie jego wartość zwiększyła się ponad dwukrotnie, powodując, że stał się on najważniejszą pozycją w eksporcie, wyprzedzając pod względem wartości części samochodowe\" - napisano w raporcie o bilansie płatniczym Polski za III kw.\n\nPodobnie jak w poprzednich kwartałach, duży wzrost nastąpił także w eksporcie silników lotniczych, miedzi rafinowanej oraz surowego srebra. Wśród pozycji o największych wzrostach znalazły się także turbiny wiatrowe oraz akumulatory elektryczne.\n\n\"Tendencje stagnacyjne charakteryzowały natomiast eksport większości pozycji z branży motoryzacyjnej oraz trwałych towarów konsumpcyjnych. Niekorzystny wpływ na eksport tej ostatniej kategorii miał zwłaszcza dalszy spadek sprzedaży zagranicznej mebli\" - dodano.\n\nW III kwartale 2026 r. wartość eksportu towarów w złotych zwiększyła się o 13,9 proc. rdr (wobec 7,4 proc. w II kwartale 2026 r.).\n\n\"Zgodnie z tendencjami obserwowanymi w handlu międzynarodowym przyspieszenie nominalnej dynamiki eksportu wynikało z szybszego wzrostu cen. Obok paliw dwucyfrowy wzrost cen odnotowano w kategoriach obejmujących dobra inwestycyjne oraz towary zaopatrzeniowe. W III kwartale 2026 r. ceny transakcyjne w eksporcie wzrosły o 8,9 proc. rdr wobec 4,3 proc. w II kwartale (był to największy wzrost od I kw. 2023 r.). Natomiast wolumen eksportu zwiększył się o 4,2 proc., a więc w podobnej skali jak w II kw.\" - napisał NBP. (PAP Biznes)",
-      "date_published": "2026-12-30T14:24:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/przychody-z-tytulu-przekazu-zarobkow-emigrantow-w-iii-kwartale-wyniosly-24-mld-zl",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/przychody-z-tytulu-przekazu-zarobkow-emigrantow-w-iii-kwartale-wyniosly-24-mld-zl",
-      "title": "Przychody z tytułu przekazu zarobków emigrantów w III kwartale wyniosły 2,4 mld zł - NBP",
-      "content_html": "W III kwartale 2026 r. przychody z tytułu przekazu zarobków emigrantów wyniosły 2,4 mld zł - NBP.\n\nNBP podał, że środki te pochodziły głównie z Niemiec, Holandii, Wielkiej Brytanii i Norwegii. (PAP Biznes)",
-      "date_published": "2026-12-30T14:17:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/miedzynarodowa-pozycja-inwestycyjna-polski-netto-na-koniec-iii-kw-wyniosla-4",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/miedzynarodowa-pozycja-inwestycyjna-polski-netto-na-koniec-iii-kw-wyniosla-4",
-      "title": "Międzynarodowa pozycja inwestycyjna Polski netto na koniec III kw. wyniosła minus 291.369 mln euro - NBP",
-      "content_html": "Międzynarodowa pozycja inwestycyjna Polski netto na koniec III kw. 2026 r. wyniosła minus 291.369 mln euro wobec minus 282.960 mln euro na koniec II kw. - podał Narodowy Bank Polski. (PAP Biznes)\n\nZadłużenie zagraniczne brutto Polski spadło w III kw. 2026 r. do 519.418 mln euro z 520.896 mln euro w II kw. 2026 r., po korekcie - podał Narodowy Bank Polski.\n\nDeficyt na rachunku bieżącym po III kw. 2026 r. wyniósł 7.011 mln euro wobec deficytu 4.400 mln euro kwartał wcześniej, po korekcie z -6.225 mln euro - podał Narodowy Bank Polski. Deficyt w obrotach towarowych wyniósł po III kw. 6.600 mln euro wobec deficytu 4.616 mln euro w poprzednim kwartale po korekcie z 4.628 mln euro.\n\nWedług najnowszej ankiety NBP wśród profesjonalnych prognostów inflacja CPI w Polsce w 2027 r. wyniesie 3,3 proc., a w 2028 r. 2,8 proc. Z kolei PKB Polski może wzrosnąć w 2027 r. o 3,0 proc., a w 2028 r. o 2,9 proc. Ankietowani widzą stabilizację stóp NBP w 2027 r. i jedną obniżkę w 2028 r.\n\ntel. (+48 22) 509 22 25dystrybucja@pap.pl",
-      "date_published": "2026-12-30T14:09:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/zadluzenie-zagraniczne-brutto-polski-spadlo-w-iii-kw-26-do-519418-mln-euro",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/zadluzenie-zagraniczne-brutto-polski-spadlo-w-iii-kw-26-do-519418-mln-euro",
-      "title": "Zadłużenie zagraniczne brutto Polski spadło w III kw. '26 do 519.418 mln euro - NBP",
-      "content_html": "Zadłużenie zagraniczne brutto Polski spadło w III kw. 2026 r. do 519.418 mln euro z 520.896 mln euro w II kw. 2026 r., po korekcie - podał Narodowy Bank Polski.\n\nZadłużenie sektora rządowego spadło do 219.087 mln euro z 220.970 mln euro, po korekcie.\n\nZadłużenie pozostałych sektorów wzrosło do 98.022 mln euro z 96.211 mln euro, po korekcie. (PAP Biznes)",
-      "date_published": "2026-12-30T14:09:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/deficyt-na-rachunku-biezacym-po-iii-kw-2026-wyniosl-7011-mln-euro-nbp",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/deficyt-na-rachunku-biezacym-po-iii-kw-2026-wyniosl-7011-mln-euro-nbp",
-      "title": "Deficyt na rachunku bieżącym po III kw. 2026 wyniósł 7.011 mln euro - NBP",
-      "content_html": "Deficyt na rachunku bieżącym po III kw. 2026 r. wyniósł 7.011 mln euro wobec deficytu 4.400 mln euro kwartał wcześniej, po korekcie z -6.225 mln euro - podał Narodowy Bank Polski. Deficyt w obrotach towarowych wyniósł po III kw. 6.600 mln euro wobec deficytu 4.616 mln euro w poprzednim kwartale po korekcie z 4.628 mln euro.",
-      "date_published": "2026-12-30T14:07:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/bgk-i-efi-w-ramach-future-tech-poland-zainwestowaly-w-26-w-6-funduszy-1833-mln",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/bgk-i-efi-w-ramach-future-tech-poland-zainwestowaly-w-26-w-6-funduszy-1833-mln",
-      "title": "BGK i EFI w ramach Future Tech Poland zainwestowały w '26 w 6 funduszy 183,3 mln euro",
-      "content_html": "Future Tech Poland (FTP) - inicjatywa Banku Gospodarstwa Krajowego (BGK) i Europejskiego Funduszu Inwestycyjnego (EFI) - zaangażował się w kolejne dwa polskie fundusze - Orbit Growth Debt II oraz Movens Fund II, a łącznie w 2026 r. FTP przeznaczył na 6 inwestycji w fundusze 183,3 mln euro, czyli ok. 820 mln zł - podał BGK w komunikacie.\n\nBGK i EFI uruchomiły Future Tech Poland na początku 2026 r. i do tej pory zainwestowały (wraz z koinwestycjami EFI) w sześć funduszy 183,3 mln euro, czyli prawie 820 mln zł z deklarowanych 1,5 mld zł.\n\n\"Fundusze, w które zaangażował się FTP, przeznaczyły na rozwój polskich spółek technologicznych już ponad 50 mln euro. (...) Kolejne 12 miesięcy poświęcimy na skompletowanie i zamknięcie naszego portfela. Szacujemy, że pula środków wygenerowana przez zwiększenie skali funduszy w wysokości ok. 5 mld zł trafi do 150-200 innowacyjnych spółek, z czego znacząca część - do polskich projektów. Kluczowe dla dalszego rozwoju infrastruktury finansowania będzie zaangażowanie inwestorów prywatnych, stąd (...) odnotowujemy aktywność innych instytucji, takich jak banki i ubezpieczyciele\" - powiedział cytowany w komunikacie członek zarządu BGK Jarosław Dąbrowski.\n\nNajnowsze inwestycje FTP to zaangażowanie w Orbit Growth Debt II oraz Movens Fund II, oba fundusze mają zasięg regionalny.\n\n\"Orbit Growth Debt II, zarządzany przez Orbit Capital, to fundusz typu venture debt udzielający spółkom technologicznym finansowania dłużnego. Zaangażowanie FTP w Orbit Growth Debt II, obejmujące wcześniejszą koinwestycję z EIF oraz finansowanie z BGK, wynosi 20,9 mln euro. EIF przeznaczył ponadto na rzecz tego funduszu dodatkowe środki, niezależnie od FTP\" - napisano w komunikacie BGK.\n\nInwestycja w Orbit Capital jest pierwszą alokacją Future Tech Poland w obszarze venture debt.\n\nCytowany w komunikacie partner w Orbit Capital Wiktor Namysł wskazał, iż fundusz chce wspierać spółki technologiczne oraz projekty konsolidacyjne (AI roll-up) osiągające przychody na poziomie co najmniej 3 mln euro i 30 proc. dynamikę wzrostu. Orbit Capital oferuje finansowanie w wysokości od 3 do 15 mln euro, umożliwiając realizację planów rozwojowych przy jednoczesnym zachowaniu większej kontroli nad strukturą właścicielską.\n\nZ kolei Movens Fund II, zarządzany przez Movens Capital, to fundusz VC wspierający międzynarodową ekspansję innowacyjnych firm od etapu pre-seed do Series A+. W Movens Fund II FTP zainwestował 30 mln euro.\n\nCytowany w komunikacie partner Movens Capital Artur Banach wskazał, że zaangażowanie EIF i BGK w ramach FTP, zwiększające kapitalizację funduszu do 75 mln euro, pozwoli wesprzeć łącznie ponad 30 spółek technologicznych oraz zwiększyć wartość inwestycji w najlepiej rozwijające się z nich do 5 mln euro.\n\nZasilone również wcześniej przez FTP fundusze – łącznie z Cogito Fund II, Expeditions Fund II, Balnord Fund I i Inovo.vc – angażują się w przedsięwzięcia od wczesnej fazy rozwoju przez etap ekspansji aż po venture debt, m.in w sektory AI, obronny i kosmiczny oraz głębokie technologie.\n\nFuture Tech Poland to wspólna inicjatywa BGK i EFI oraz jeden z filarów programu Innovate Poland. FTP działa w formule funduszu funduszy zarządzanego przez EFI. Wartość wkładu BGK w realizację inicjatywy wynosi 1 mld zł, a EFI - 500 mln zł. Celem FTP jest wzmocnienie polskiego ekosystemu funduszy inwestycyjnych i pobudzenie inwestycji w polskie spółki. Kapitał FTP wspiera w ten sposób rozwój innowacji w m.in. obszarze sztucznej inteligencji, fintech, cyberbezpieczeństwa, czy dual-use i obronności. Alokacja środków w fundusze portfelowe ma nastąpić do końca 2027 roku. (PAP Biznes)",
-      "date_published": "2026-12-30T13:56:00+01:00",
-      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/kogeneracja-zawarla-z-nfosigw-umowe-o-dofinansowanie-w-formie-pozyczki-9244621.html",
@@ -509,46 +285,6 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/kogeneracja-zawarla-z-nfosigw-umowe-o-dofinansowanie-w-formie-pozyczki",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/kogeneracja-zawarla-z-nfosigw-umowe-o-dofinansowanie-w-formie-pozyczki",
-      "title": "Kogeneracja zawarła z NFOŚiGW umowę o dofinansowanie w formie pożyczki",
-      "content_html": "Kogeneracja zawarła z Narodowym Funduszem Ochrony Środowiska i Gospodarki Wodnej umowę o dofinansowanie programu inwestycyjnego dla Elektrociepłowni we Wrocławiu - budowy jednostki wysokosprawnej kogeneracji - poinformowała spółka w komunikacie.\n\nJak podano, dofinansowanie udzielane jest w ramach programu priorytetowego NFOŚiGW \"Kogeneracja dla Ciepłownictwa. Część 1) Budowa lub/i przebudowa jednostek wytwórczych o łącznej mocy zainstalowanej nie mniejszej niż 10 MW\".\n\nJak podano, przedmiotem umowy jest dofinansowanie udzielone Kogeneracji w formie pożyczki ze środków NFOŚiGW zgromadzonych na rachunku Funduszu Modernizacyjnego do kwoty 300 mln zł wypłacanej w transzach zgodnie z harmonogramem.\n\nPożyczka będzie udzielona na okres od 1 lipca 2027 r. do 31 marca 2041 r. Spłata pożyczki przewidziana jest w 42 ratach począwszy od grudnia 2030 r. (PAP Biznes)",
-      "date_published": "2026-12-30T13:52:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/rynki/w-27-liderami-hossy-moga-byc-male-spolki-szansa-dla-gpw-ozywienie-rynku",
-      "url": "https://biznes.pap.pl/wiadomosci/rynki/w-27-liderami-hossy-moga-byc-male-spolki-szansa-dla-gpw-ozywienie-rynku",
-      "title": "W ‘27 liderami hossy mogą być małe spółki; szansą dla GPW ożywienie rynku pierwotnego – Ipopema PI (wywiad)",
-      "content_html": "Po dwóch latach przewagi największych spółek nad małymi, rok 2027 może przynieść zmianę tej tendencji – grupujący małe spółki indeks sWIG80 może wzrosnąć o 20 proc., podczas gdy WIG20 prawdopodobnie pozostanie stabilny lub lekko wzrośnie – uważa Sobiesław Kozłowski z Ipopema PI. Jego zdaniem, w przyszłym roku szansą dla GPW może być ożywienie rynku pierwotnego.\n\n\"Po dwóch latach wyraźnej przewagi największych spółek nad małymi 2027 rok może przynieść zmianę liderów hossy na warszawskiej giełdzie\" - powiedział w wywiadzie z PAP Biznes Sobiesław Kozłowski, dyrektor departamentu doradztwa inwestycyjnego w Ipopema Private Investments.\n\n\"W przypadku WIG20 zakładam stabilizację notowań z możliwością niewielkiego wzrostu. Dla mWIG40 widziałbym przestrzeń do zwyżki rzędu 10 proc., z odchyleniem o kilka punktów procentowych w obie strony. Największy potencjał dostrzegam w segmencie małych spółek, gdzie w sprzyjającym otoczeniu makroekonomicznym i przy poprawie wyników finansowych wzrost sWIG80 mógłby sięgnąć nawet 20 proc.\" - dodał.\n\nJak poinformował, w przypadku sWIG80 wskaźnik ceny do prognozowanego zysku (forward P/E) kształtuje się według części szacunków w okolicach 12x.\n\n\"Po dwóch latach wyraźnej relatywnej słabości tego segmentu rynku szczególnie interesujące wydają się spółki, w przypadku których obserwujemy pierwsze oznaki poprawy wyników finansowych, a których perspektywy nie znalazły jeszcze pełnego odzwierciedlenia w notowaniach\" - powiedział Sobiesław Kozłowski.\n\n\"Połączenie poprawy wyników finansowych ze wzrostem mnożników wyceny może być szczególnie korzystne dla inwestorów. W takim scenariuszu nie wykluczałbym wzrostów notowań wybranych spółek nawet o 50–100 proc. Częściowo dyskontowanie tego scenariusza można już dostrzec podczas ostatnich sesji 2026 roku\" - dodał.\n\nJak ocenia, indeks MSCI Poland znajduje się na relatywnie wysokich poziomach, a potencjał do dalszej dynamicznej poprawy wyników spółek z WIG20 wydaje się ograniczony.\n\n\"Wsparciem dla krajowego rynku akcji byłoby osłabienie dolara i umocnienie złotego, co stwarzałoby przestrzeń do pozytywnego zaskoczenia pod względem stopy zwrotu z WIG20 wyrażonej w dolarze amerykańskim czy też z indeksu MSCI Poland\" - powiedział.\n\nSZANSĄ DLA RYNKU OŻYWIENIE RYNKU PIERWOTNEGO\n\nJego zdaniem, jedną z większych szans na 2027 rok może być ożywienie na rynku pierwotnym.\n\n\"W 2026 roku na głównym rynku GPW mieliśmy 10 debiutów, z czego pięć stanowiły przejścia z NewConnect, a dwa były efektem wydzielenia działalności z już notowanych przedsiębiorstw. Zaledwie trzy debiuty były połączone z ofertą publiczną akcji. Tymczasem od początku roku indeks WIG zyskał ok. 45 tys. punktów. Dysproporcja pomiędzy koniunkturą na rynku wtórnym a aktywnością rynku pierwotnego pozostaje bardzo duża\" - powiedział Sobiesław Kozłowski.\n\nJak ocenia, pozytywnym sygnałem jest wezwanie na akcje Żabki po cenie 32 zł, oznaczającej blisko 49-proc. premię względem ceny z IPO.\n\n\"Być może wraz z poprawą mnożników wyceny dużych spółek pojawi się przestrzeń do kolejnych wezwań ze strony inwestorów strategicznych, oferujących istotne premie względem cen z ofert publicznych. Mogłoby to zachęcić właścicieli przedsiębiorstw dotychczas nienotowanych na giełdzie do rozważenia ich upublicznienia\" - powiedział.\n\n\"W ten sposób mielibyśmy szansę na dawno niewidziany efekt pozytywnego sprzężenia zwrotnego na krajowym rynku kapitałowym. Dzięki mocnemu rynkowi wtórnemu rynek pierwotny mógłby przyciągać kapitał, ponieważ atrakcyjne stopy zwrotu z IPO zachęcają inwestorów do uczestnictwa w kolejnych ofertach publicznych\" - dodał Sobiesław Kozłowski.\n\nJego zdaniem, perspektywa obniżenia stóp zwrotu z klas aktywów alternatywnych wobec akcji otwiera okno możliwości dla rynku pierwotnego.\n\n\"Tym bardziej, że jest kilka kategorii spółek, które mogłyby zostać bardzo dobrze przyjęte przez inwestorów. Zaliczyłbym do nich przedsiębiorstwa związane z przemysłem kosmicznym, spółki dual-use, wytwarzające produkty o zastosowaniu zarówno milit",
-      "date_published": "2026-12-30T13:50:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/dochody-polakow-zblizaja-sie-do-sredniej-ue-maleje-zagrozenie-ubostwem-gus",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/dochody-polakow-zblizaja-sie-do-sredniej-ue-maleje-zagrozenie-ubostwem-gus",
-      "title": "Dochody Polaków zbliżają się do średniej UE, maleje zagrożenie ubóstwem - GUS",
-      "content_html": "Mediana dochodów w Polsce, wyrażona według parytetu siły nabywczej, osiągnęła 88 proc. średniej unijnej, wobec 83 proc. rok wcześniej – wynika z badania EU-SILC 2025 GUS. Realna mediana dochodów wzrosła w Polsce o 13 proc., wobec 4,4 proc. w UE.\n\nPrzeciętny roczny dochód do dyspozycji mieszkańca Polski wyniósł 67,1 tys. zł, wobec 57,7 tys. zł w poprzedniej edycji badania. Mediana wzrosła do 62,0 tys. zł z 52,9 tys. zł. Realny wzrost przeciętnego dochodu wyniósł 12,3 proc.\n\nZmniejszyły się nierówności dochodowe. Współczynnik Giniego spadł do 24,9 z 26,7, a wskaźnik S80/S20 do 3,6 z 4,0.\n\nZagrożenie ubóstwem relatywnym obniżyło się do 13,2 proc. z 15,1 proc., a ubóstwem lub wykluczeniem społecznym do 15,0 proc. z 17,2 proc.\n\nWszystkie cztery wskaźniki ubóstwa i wykluczenia społecznego były w Polsce niższe niż średnio w UE. Zagrożenie ubóstwem dzieci wynosiło 13,7 proc., wobec 19,6 proc. w UE. (PAP Biznes)",
-      "date_published": "2026-12-30T13:29:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-wyemitowal-obligacje-za-100-mln-zl-przeznaczone-dla-agencji-rozwoju",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-wyemitowal-obligacje-za-100-mln-zl-przeznaczone-dla-agencji-rozwoju",
-      "title": "MF wyemitował obligacje za 100 mln zł przeznaczone dla Agencji Rozwoju Przemysłu",
-      "content_html": "Minister Finansów i Gospodarki wyemitował obligacje skarbowe o łącznej wartości nominalnej 100 mln złotych przeznaczone na podwyższenie kapitału zakładowego Agencji Rozwoju Przemysłu - podał resort finansów w komunikacie. Wyemitowane obligacje zostały przekazane 30 grudnia 2026 roku.\n\nPrzekazane obligacje zostały zarejestrowane w Krajowym Depozycie Papierów Wartościowych pod kodem następujących obligacji sprzedawanych na przetargach (kwoty wg wartości nominalnej): OK0129 – 15 mln zł, PS1031 – 40 mln zł, NZ0332 – 25 mln zł, DS0436 – 20 mln zł. (PAP Biznes)",
-      "date_published": "2026-12-30T13:28:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-wyemitowal-obligacje-za-74-mld-zl-przeznaczone-dla-centralnego-portu",
-      "url": "https://biznes.pap.pl/wiadomosci/gospodarka/mf-wyemitowal-obligacje-za-74-mld-zl-przeznaczone-dla-centralnego-portu",
-      "title": "MF wyemitował obligacje za 7,4 mld zł przeznaczone dla Centralnego Portu Komunikacyjnego",
-      "content_html": "Minister Finansów i Gospodarki wyemitował obligacje skarbowe o łącznej wartości nominalnej 7.422 mln zł przeznaczone na podwyższenie kapitału zakładowego Centralnego Portu Komunikacyjnego - podał resort finansów w komunikacie. Wyemitowane obligacje zostały przekazane 30 grudnia 2026 roku.\n\nPrzekazane obligacje zostały zarejestrowane w Krajowym Depozycie Papierów Wartościowych pod kodem następujących obligacji sprzedawanych na przetargach (kwoty wg wartości nominalnej): OK0129 – 1.113,3 mln zł, PS1031 – 2.968,8 mln zł, NZ0332 – 1.855,5 mln zł, DS0436 – 1.484,4 mln zł. (PAP Biznes)",
-      "date_published": "2026-12-30T13:27:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/tauron-i-onde-zawarly-umowy-dot-rozwoju-ladowych-projektow-wiatrowych-o-mocy-do-260-mw-9244608.html",
       "url": "https://www.bankier.pl/wiadomosc/tauron-i-onde-zawarly-umowy-dot-rozwoju-ladowych-projektow-wiatrowych-o-mocy-do-260-mw-9244608.html",
       "title": "Tauron i Onde zawarły umowy dot. rozwoju lądowych projektów wiatrowych o mocy do 260 MW Spółka Tauron Zielona Energia zawarła z Onde dwie umowy zakupu udziałów w spółkach rozwijających projekty OZE za cenę bazową ok. 2,6 mln euro. Moc zainstalowana projektów w ramach wspólnego przedsięwzięcia może wynieść do 260 MW - podały spółki w komunikatach. Transakcja zamyka przegląd opcji strategicznych Onde w zakresie rozwoju portfela projektów OZE.",
@@ -557,36 +293,12 @@
       "source": "Bankier.pl"
     },
     {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/cena-maksymalna-dla-benzyny-pb95-wyniesie-w-czwartek-592-zll-dla-682-zll",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/cena-maksymalna-dla-benzyny-pb95-wyniesie-w-czwartek-592-zll-dla-682-zll",
-      "title": "Cena maksymalna dla benzyny Pb95 wyniesie w czwartek 5,92 zł/l, dla ON 6,82 zł/l",
-      "content_html": "W czwartek 31 grudnia maksymalna cena dla benzyny Pb95 wynosić będzie 5,92 zł/l, dla benzyny Pb98 6,55 zł/l, a dla oleju napędowego 6,82 zł/l - poinformował minister energii w obwieszczeniu ws. maksymalnych cen paliw.\n\nAktualnie obowiązujące ceny maksymalne to: dla benzyny Pb95 5,92 zł/l, dla benzyny Pb98 6,55 zł/l, a dla oleju napędowego 6,91 zł/l.\n\nRząd przywrócił od początku października do końca 2026 r. pakiet \"Ceny Paliwa Niżej\", tj. obniżył stawki VAT na paliwa z 23 proc. do 8 proc. oraz akcyzę do najniższego dopuszczalnego poziomu w UE, a także przywrócił ogłaszane przez ministra energii ceny maksymalne paliw na stacjach.\n\nWe wtorek rząd zdecydował o częściowym przedłużeniu pakietu \"Ceny Paliwa Niżej\" do końca stycznia 2027 r. W styczniu na stacjach obowiązywać będzie obniżony VAT i gwarantująca sztywną marżę cena maksymalna. Akcyza zaś wróci do poprzednich stawek. (PAP Biznes)",
-      "date_published": "2026-12-30T13:25:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/tauron-i-onde-zawarly-umowy-dot-rozwoju-ladowych-projektow-wiatrowych-o-mocy-do",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/tauron-i-onde-zawarly-umowy-dot-rozwoju-ladowych-projektow-wiatrowych-o-mocy-do",
-      "title": "Tauron i Onde zawarły umowy dot. rozwoju lądowych projektów wiatrowych o mocy do 260 MW",
-      "content_html": "Spółka Tauron Zielona Energia zawarła z Onde dwie umowy zakupu udziałów w spółkach rozwijających projekty OZE za cenę bazową ok. 2,6 mln euro. Moc zainstalowana projektów w ramach wspólnego przedsięwzięcia może wynieść do 260 MW - podały spółki w komunikatach. Transakcja zamyka przegląd opcji strategicznych Onde w zakresie rozwoju portfela projektów OZE.\n\nNa mocy umowy Tauron nabył 50 proc. udziałów w trzech spółkach zależnych Onde rozwijających trzy projekty elektrowni wiatrowych o łącznej planowanej mocy ok. 260 MW, za cenę bazową ok. 2,6 mln euro oraz wynagrodzenie dodatkowe w kwocie 1,3 mln euro, należne w przypadku osiągnięcia przez projekty kolejnych etapów rozwoju - tj. decyzji środowiskowej i miejscowego planu zagospodarowania przestrzennego. Łączna maksymalna cena zakupu udziałów i wynagrodzenia dodatkowego może wynieść ok. 3,9 mln euro.\n\nZawarta została także umowa inwestycyjna regulująca prawa i obowiązki stron w ramach wspólnego przedsięwzięcia obejmującego SPV, którego celem jest wspólny rozwój projektów do etapu gotowości do budowy, a następnie ich zakup przez Tauron Zielona Energia lub podmiot trzeci.\n\nOnde poinformowało w komunikacie prasowym, że gdy projekty będą gotowe do budowy, Tauron Zielona Energia będzie mógł odkupić od Onde pozostałe 50 proc. udziałów. Drugą opcją jest wspólna sprzedaż 100 proc. udziałów inwestorowi zewnętrznemu.\n\nUmowa inwestycyjna zapewnia Onde także realizację budowy projektów w formule BoP, z zastrzeżeniem procedury oceny rynkowości oferty.\n\nPrzed zawarciem transakcji strony uzyskały zgodę Prezesa UOKiK na koncentrację.\n\nSpółka poinformowała, że transakcja zamyka przegląd opcji strategicznych w zakresie rozwoju portfela projektów OZE, który Onde prowadzi od czerwca 2022 r.\n\n\"Kończymy przegląd opcji strategicznych pozyskaniem jednego z największych inwestorów w zieloną energię w Polsce. Zawarta umowa dotyczy największego w historii Onde portfela projektów sprzedawanego w formule joint venture i potwierdza wartość budowanego przez nas od lat zaplecza deweloperskiego. Część wartości naszego portfela deweloperskiego zamieniamy na gotówkę już na wczesnym etapie. Zachowujemy jednocześnie udział w dalszym wzroście wartości projektów, który przychodzi wraz z kolejnymi etapami dewelopmentu. Chcielibyśmy być, zgodnie z naszą strategią, również wykonawcą instalacji, gdy uzyskają status +ready to build+\" – powiedział, cytowany w komunikacie prasowym, prezes Onde Paweł Przybylski.\n\nJak podano, przewidywana moc zainstalowana wszystkich projektów farm wiatrowych w ramach wspólnego przedsięwzięcia może wynieść maksymalnie 260 MW.\n\nWłasny portfel projektów OZE Onde ma obecnie potencjał ponad 1,85 GW, z czego ok. 70 proc. to projekty wiatrowe. (PAP Biznes)",
-      "date_published": "2026-12-30T13:23:00+01:00",
-      "source": "PAP Biznes"
-    },
-    {
       "id": "https://www.bankier.pl/wiadomosc/develia-kupila-we-wroclawiu-nieruchomosci-na-ktorych-planuje-zrealizowac-projekt-na-ok-555-lokali-9244599.html",
       "url": "https://www.bankier.pl/wiadomosc/develia-kupila-we-wroclawiu-nieruchomosci-na-ktorych-planuje-zrealizowac-projekt-na-ok-555-lokali-9244599.html",
       "title": "Develia szykuje nową inwestycję we Wrocławiu. Powstanie około 555 mieszkań Spółka współzależna od Develii kupiła we Wrocławiu nieruchomości za łącznie 84,1 mln zł netto, na których zamierza zrealizować wieloetapową inwestycję z szacowaną ilością ok. 555 lokali mieszkalnych - poinformowała spółka w komunikacie.",
       "content_html": "",
       "date_published": "2026-12-30T13:10:00+01:00",
       "source": "Bankier.pl"
-    },
-    {
-      "id": "https://biznes.pap.pl/wiadomosci/firmy/develia-kupila-we-wroclawiu-nieruchomosci-na-ktorych-planuje-zrealizowac-projekt",
-      "url": "https://biznes.pap.pl/wiadomosci/firmy/develia-kupila-we-wroclawiu-nieruchomosci-na-ktorych-planuje-zrealizowac-projekt",
-      "title": "Develia kupiła we Wrocławiu nieruchomości, na których planuje zrealizować projekt na ok. 555 lokali",
-      "content_html": "Spółka współzależna od Develii kupiła we Wrocławiu nieruchomości za łącznie 84,1 mln zł netto, na których zamierza zrealizować wieloetapową inwestycję z szacowaną ilością ok. 555 lokali mieszkalnych - poinformowała spółka w komunikacie.\n\nPlanowany termin rozpoczęcia sprzedaży w ramach tego projektu inwestycyjnego to pierwszy kwartał 2027 r.\n\nNabycie nieruchomości nastąpiło w związku z realizacją umowy w przedmiocie współpracy w ramach joint venture z PFI Global. (PAP Biznes)",
-      "date_published": "2026-12-30T13:07:00+01:00",
-      "source": "PAP Biznes"
     },
     {
       "id": "https://www.bankier.pl/wiadomosc/sad-oddalil-zadania-dobieslaw-wind-invest-dotyczace-zaplaty-odszkodowania-przez-tauron-9244584.html",
@@ -634,22 +346,6 @@
       "title": "Neuca zwiększyła kwotę skupu akcji do 180 mln zł Neuca zwiększyła kwotę skupu akcji do 180 mln zł, z dotychczasowych 120 mln zł - wynika z podjętych uchwał. NWZ spółki upoważniło zarząd do nabycia do 180 tys. akcji własnych do 28 grudnia 2028 roku.",
       "content_html": "",
       "date_published": "2026-12-30T08:30:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/map-szykuje-zmiany-w-panstwowych-spolkach-ruszyl-przeglad-calego-portfela-9244510.html",
-      "url": "https://www.bankier.pl/wiadomosc/map-szykuje-zmiany-w-panstwowych-spolkach-ruszyl-przeglad-calego-portfela-9244510.html",
-      "title": "MAP szykuje zmiany w państwowych spółkach. Ruszył przegląd całego portfela Minister aktywów państwowych powołał zespół, którego zadaniem będzie analiza portfela spółek z udziałem Skarbu Państwa nadzorowanych przez resort oraz opracowanie programu zwiększenia ich efektywności, w tym ewentualnych zmian w strukturze właścicielskiej spółek - wynika z zarządzenia ministra.",
-      "content_html": "",
-      "date_published": "2026-12-30T07:54:00+01:00",
-      "source": "Bankier.pl"
-    },
-    {
-      "id": "https://www.bankier.pl/wiadomosc/ropa-mocno-tanieje-po-znaczacym-wzroscie-jej-zapasow-w-usa_tbgrltnb-9244509.html",
-      "url": "https://www.bankier.pl/wiadomosc/ropa-mocno-tanieje-po-znaczacym-wzroscie-jej-zapasow-w-usa_tbgrltnb-9244509.html",
-      "title": "Ropa mocno tanieje po znaczącym wzroście jej zapasów w USA Ceny ropy na świecie mocno spadają po znaczącym wzroście zapasów tego surowca w USA. W tej sytuacji inwestorzy nie zwracają już tak uwagi na falę ataków na tankowce na Bliskim Wschodzie - podają maklerzy.",
-      "content_html": "",
-      "date_published": "2026-12-30T07:50:00+01:00",
       "source": "Bankier.pl"
     }
   ]
